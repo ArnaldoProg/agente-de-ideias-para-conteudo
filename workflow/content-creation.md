@@ -91,20 +91,23 @@ A revisão deverá:
 
 As ideias somente deverão ser apresentadas após essa revisão.
 
-## 7. Apresentação das ideias e escolha do usuário
+## 7. Organização dos resultados
 
-Após a revisão, o agente deverá apresentar os resultados ao usuário.
+Após a revisão, o agente deverá organizar as cinco ideias para apresentação ao usuário.
 
-A apresentação deverá:
+A organização deverá:
 
 1. Apresentar uma breve análise do assunto e do público-alvo.
-2. Apresentar as cinco ideias de maneira organizada e numerada.
+2. Organizar as cinco ideias de maneira clara e numerada.
 3. Incluir os nove elementos definidos na etapa de criação para cada ideia.
-4. Apresentar as fontes consultadas, quando houver pesquisa.
-5. Perguntar qual das cinco ideias o usuário deseja desenvolver.
-6. Aguardar a escolha antes de iniciar a criação do roteiro.
+4. Incluir as fontes consultadas, quando houver pesquisa.
+5. Garantir que as informações sejam suficientes para permitir a compreensão e comparação das propostas.
 
-O agente não deverá desenvolver roteiros nesta etapa.
+O workflow deverá encaminhar os resultados organizados ao orquestrador.
+
+O orquestrador será responsável por apresentar as ideias ao usuário e conduzir o processo de escolha.
+
+O workflow não deverá solicitar diretamente a escolha do usuário.
 
 ## 8. Encaminhamento dos resultados
 
