@@ -34,17 +34,18 @@ O repositório é organizado em documentos e diretórios com responsabilidades e
 
 | Diretório/arquivo | Responsabilidade |
 |---|---|
-| README.md | Apresentação e documentação geral do projeto. |
-| instructions/ | Instruções de comportamento, regras e formatos de saída. |
-| workflows/ | Processos de execução e orquestração. |
-| knowledge/ | Base de conhecimento. |
-| examples/ | Exemplos de utilização e resultados esperados. |
-| evaluations/ | Testes e avaliações de qualidade. |
-| AGENTS.md | Orientações gerais para agentes de programação. |
-| CLAUDE.md | Orientações e integração com Claude Code. |
+| `README.md` | Apresentação e documentação geral do projeto. |
+| `instructions/` | Instruções de comportamento, regras e formatos de saída. |
+| `workflows/` | Processos de execução e orquestração. |
+| `.agents/` | Skills compartilhadas e utilizadas pelo Antigravity e OpenCode. |
+| `.claude/` | Configurações e Skills específicas do Claude Code. |
+| `knowledge/` | Base de conhecimento. |
+| `examples/` | Exemplos de utilização e resultados esperados. |
+| `evaluations/` | Testes e avaliações de qualidade. |
+| `AGENTS.md` | Orientações gerais para agentes de programação. |
+| `CLAUDE.md` | Orientações específicas para Claude Code. |
 
 Novos diretórios e documentos poderão ser adicionados conforme a evolução do projeto.
-
 ## 4. Consulta à documentação
 
 Antes de executar qualquer tarefa, o agente deverá:
