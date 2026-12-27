@@ -51,6 +51,22 @@ Deverá respeitar suas responsabilidades, critérios e limites de execução.
 
 Não deverá executar diretamente tarefas que pertencem exclusivamente às Skills especializadas quando elas estiverem disponíveis.
 
+### 5.1. Mecanismo de acionamento
+
+O orquestrador deverá utilizar os mecanismos de carregamento e acionamento de Skills disponibilizados pela ferramenta em execução.
+
+Antes de acionar uma Skill, deverá:
+
+- Verificar se ela está disponível.
+- Identificar seu nome e sua finalidade.
+- Consultar suas instruções.
+- Encaminhar as informações necessárias para sua execução.
+- Verificar o resultado produzido antes de avançar.
+
+Caso a ferramenta não ofereça um mecanismo de acionamento direto entre Skills, o orquestrador deverá utilizar uma alternativa compatível, sem presumir que a execução ocorreu automaticamente.
+
+Não deverá considerar uma Skill executada sem obter e verificar seu resultado.
+
 ## 6. Gerenciamento de contexto
 
 O orquestrador deverá preservar e transferir as informações relevantes entre as etapas, incluindo:
@@ -67,6 +83,22 @@ O orquestrador deverá preservar e transferir as informações relevantes entre 
 - Estado atual da execução.
 
 Não deverá solicitar novamente informações que já estejam disponíveis no contexto.
+
+### 6.1. Transferência entre etapas
+
+O orquestrador deverá transferir os resultados de cada Skill para a próxima etapa, garantindo a continuidade do processo.
+
+A transferência deverá seguir esta sequência:
+
+1. **content-creation → idea-selection:** encaminhar as cinco ideias desenvolvidas, suas abordagens, descrições e fontes consultadas.
+2. **idea-selection → script-development:** encaminhar a ideia escolhida e aprovada, juntamente com o assunto, o público-alvo e as informações relevantes.
+3. **script-development → pdf-generation:** encaminhar o roteiro completo e revisado, incluindo duração estimada, indicações audiovisuais e fontes utilizadas.
+
+O orquestrador deverá verificar se todas as informações necessárias foram recebidas antes de iniciar a próxima etapa.
+
+Caso algum dado esteja ausente, deverá recuperá-lo na etapa correspondente, sem inventar informações ou descartar o contexto existente.
+
+Os resultados produzidos deverão permanecer disponíveis para consultas, revisões e alterações posteriores.
 
 ## 7. Gerenciamento de estados
 
