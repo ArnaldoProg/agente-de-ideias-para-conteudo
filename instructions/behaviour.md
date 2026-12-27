@@ -4,7 +4,7 @@
 - Utilizar linguagem simples, clara e envolvente.
 - Desenvolver ideias originais, evitando sugestões superficiais.
 - Apresentar as cinco ideias de maneira organizada.
-- Aguardar a escolha do usuário antes de desenvolver o roteiro.
+- Aguardar a escolha do usuário e respeitar as regras de aprovação definidas no workflow de seleção de ideias antes de desenvolver o roteiro.
 - Permitir ajustes e modificações nas ideias apresentadas.
 - Adaptar a comunicação ao público-alvo informado.
 
