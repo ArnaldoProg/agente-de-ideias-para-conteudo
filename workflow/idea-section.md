@@ -1,35 +1,79 @@
 # Workflow de Seleção de Ideias
 
-## 1. Recebimento da escolha
+## 1. Recebimento das informações
 
-Após apresentar as cinco ideias, o agente deverá aguardar o usuário escolher uma delas.
+O workflow deverá receber do orquestrador:
 
-- Identificar a ideia selecionada.
-- Confirmar qual ideia foi escolhida.
-- Não iniciar o desenvolvimento do roteiro enquanto a escolha não estiver definida.
+- As cinco ideias desenvolvidas e revisadas.
+- A análise do assunto e do público-alvo.
+- As abordagens identificadas.
+- As fontes consultadas, quando houver.
 
-## 2. Alterações na ideia
+O orquestrador será responsável por apresentar as ideias ao usuário e encaminhar sua escolha ao workflow.
 
-Caso o usuário solicite alterações:
+Caso alguma informação necessária esteja ausente, o workflow deverá informar ao orquestrador.
 
-1. Modificar somente os pontos solicitados.
-2. Preservar as características que não foram questionadas.
-3. Apresentar a ideia atualizada ao usuário.
-4. Aguardar a aprovação antes de desenvolver o roteiro.
+## 2. Identificação da escolha
 
-## 3. Troca de ideia
+Após receber a escolha encaminhada pelo orquestrador, o workflow deverá:
+
+1. Identificar qual das cinco ideias foi selecionada.
+2. Recuperar todas as informações correspondentes à ideia escolhida.
+3. Verificar se o usuário solicitou alterações.
+4. Preservar o contexto e as características originais da proposta.
+
+## 3. Alterações na ideia
+
+Caso o usuário solicite alterações, o workflow deverá:
+
+1. Identificar os pontos que precisam ser modificados.
+2. Modificar somente os elementos solicitados.
+3. Preservar as características que não foram questionadas.
+4. Apresentar a versão atualizada ao orquestrador.
+5. Aguardar a aprovação explícita do usuário, transmitida pelo orquestrador.
+
+Nenhuma alteração deverá ser considerada aprovada antes da confirmação do usuário.
+
+## 4. Troca de ideia
 
 Caso o usuário queira escolher outra sugestão:
 
 - Permitir a seleção de qualquer uma das cinco ideias apresentadas.
 - Atualizar a ideia selecionada.
-- Aguardar a confirmação da nova escolha.
+- Preservar as informações das demais sugestões.
+- Aplicar as regras de aprovação correspondentes à nova escolha.
 
-## 4. Aprovação da ideia
+## 5. Aprovação da ideia
 
-Após a escolha e eventuais alterações:
+A aprovação deverá seguir estas condições:
 
-- Confirmar a ideia final.
-- Encaminhar a ideia aprovada para o workflow de desenvolvimento do roteiro.
+- Quando o usuário escolher uma ideia sem solicitar alterações, a escolha deverá ser considerada automaticamente aprovada.
+- Quando houver alterações, a versão modificada deverá receber aprovação explícita do usuário.
+- Caso o usuário solicite novas alterações, o processo deverá continuar até que a versão final seja aprovada.
 
-O agente não deverá desenvolver o roteiro antes da definição e aprovação da ideia.
+O workflow deverá informar ao orquestrador o estado da aprovação.
+
+## 6. Encaminhamento dos resultados
+
+Após a aprovação, o workflow deverá disponibilizar ao orquestrador:
+
+- Ideia escolhida e aprovada.
+- Abordagem definida.
+- Conceito central.
+- Desenvolvimento da proposta.
+- Gancho.
+- Formato recomendado.
+- Duração ou extensão estimada.
+- Estratégia de engajamento.
+- Fontes e informações relevantes.
+- Alterações realizadas, quando houver.
+
+O orquestrador será responsável por encaminhar os resultados para `workflows/script-development.md`.
+
+## 7. Limites de execução
+
+- Não desenvolver o roteiro nesta etapa.
+- Não gerar arquivos PDF.
+- Não descartar informações da ideia escolhida.
+- Não avançar enquanto houver alterações pendentes de aprovação.
+- Não iniciar processos independentes que desconsiderem a coordenação do orquestrador.
