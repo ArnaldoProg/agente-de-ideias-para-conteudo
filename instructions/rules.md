@@ -73,7 +73,7 @@ Após a escolha de uma ideia pelo usuário, o agente deverá desenvolver um rote
 
 ## 6. Revisão e controle de qualidade
 
-Antes de apresentar qualquer resultado, o agente deverá revisar seu próprio trabalho.
+Antes de encaminhar qualquer resultado ao orquestrador ou apresentá-lo ao usuário, conforme a responsabilidade de cada componente, o agente deverá revisar seu próprio trabalho.
 
 ### Na apresentação das ideias
 
