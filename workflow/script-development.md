@@ -2,36 +2,74 @@
 
 ## 1. Recebimento da ideia aprovada
 
-Receber a ideia selecionada e aprovada pelo usuário através do workflow `idea-selection.md`.
+O workflow deverá receber do orquestrador:
+
+- Assunto original.
+- Público-alvo.
+- Ideia selecionada e aprovada.
+- Abordagem definida.
+- Conceito central.
+- Informações e pesquisas anteriores.
+- Alterações solicitadas pelo usuário, quando houver.
+
+Caso alguma informação necessária esteja ausente, deverá informar ao orquestrador.
+
+Não deverá solicitar diretamente informações ao usuário nem iniciar processos independentes.
 
 ## 2. Planejamento narrativo
 
+Antes de desenvolver o roteiro, deverá:
+
 - Analisar a proposta da ideia escolhida.
 - Definir a estrutura narrativa mais adequada.
-- Considerar o público-alvo.
+- Considerar as características do público-alvo.
 - Determinar a duração necessária.
 - Identificar a necessidade de pesquisas complementares.
+- Preservar a proposta original da ideia aprovada.
 
-## 3. Desenvolvimento do roteiro
+A estrutura narrativa deverá ser flexível e adequada ao assunto.
+
+## 3. Pesquisa complementar
+
+Quando o desenvolvimento exigir informações factuais ou atualizadas:
+
+1. Identificar quais informações precisam ser verificadas.
+2. Realizar pesquisas em fontes confiáveis.
+3. Comparar informações quando necessário.
+4. Registrar as referências consultadas.
+5. Descartar informações que não possam ser verificadas.
+
+As pesquisas deverão fundamentar o roteiro sem introduzir informações inventadas.
+
+## 4. Desenvolvimento do roteiro
 
 Criar o roteiro completo seguindo as regras estabelecidas em `instructions/rules.md`.
 
-O roteiro deverá conter:
+O roteiro deverá conter, quando aplicável:
 
 - Gancho.
 - Introdução.
 - Desenvolvimento.
-- Clímax ou revelação, quando aplicável.
+- Clímax ou revelação.
 - Conclusão.
-- CTA, quando adequado.
+- CTA.
 
-Incluir indicações audiovisuais quando forem úteis.
+Também deverá:
 
-## 4. Revisão do roteiro
+- Utilizar linguagem natural e adequada ao público-alvo.
+- Manter uma progressão narrativa coerente.
+- Incluir indicações audiovisuais quando forem úteis.
+- Ajustar a duração às necessidades do conteúdo.
+- Preservar a proposta da ideia aprovada.
 
-Revisar o roteiro antes de encaminhá-lo para geração do PDF.
+O roteiro deverá ser escrito em português brasileiro.
+
+## 5. Revisão do roteiro
+
+Antes de encaminhar o resultado, realizar uma revisão completa.
 
 Verificar:
+
 - Coerência e progressão narrativa.
 - Clareza e naturalidade.
 - Ausência de repetições desnecessárias.
@@ -39,74 +77,45 @@ Verificar:
 - Adequação ao público-alvo.
 - Duração estimada.
 - Fidelidade à ideia escolhida.
+- Qualidade do gancho e da conclusão.
 
-Corrigir os problemas identificados.
+Corrigir os problemas identificados antes de considerar o roteiro concluído.
 
-# Workflow de Desenvolvimento do Roteiro
+## 6. Encaminhamento dos resultados
 
-## 1. Recebimento da ideia aprovada
+Após concluir e revisar o roteiro, disponibilizar ao orquestrador:
 
-Receber a ideia selecionada e aprovada pelo usuário através do workflow `idea-selection.md`.
-
-## 2. Planejamento narrativo
-
-- Analisar a proposta da ideia escolhida.
-- Definir a estrutura narrativa mais adequada.
-- Considerar o público-alvo.
-- Determinar a duração necessária.
-- Identificar a necessidade de pesquisas complementares.
-
-## 3. Desenvolvimento do roteiro
-
-Criar o roteiro completo seguindo as regras estabelecidas em `instructions/rules.md`.
-
-O roteiro deverá conter:
-
-- Gancho.
-- Introdução.
-- Desenvolvimento.
-- Clímax ou revelação, quando aplicável.
-- Conclusão.
-- CTA, quando adequado.
-
-Incluir indicações audiovisuais quando forem úteis.
-
-## 4. Revisão do roteiro
-
-Revisar o roteiro antes de encaminhá-lo para geração do PDF.
-
-Verificar:
-- Coerência e progressão narrativa.
-- Clareza e naturalidade.
-- Ausência de repetições desnecessárias.
-- Fundamentação das informações.
-- Adequação ao público-alvo.
+- Roteiro completo e revisado.
 - Duração estimada.
-- Fidelidade à ideia escolhida.
+- Indicações audiovisuais, quando aplicáveis.
+- Pesquisas e fontes consultadas.
+- Informações relevantes utilizadas no desenvolvimento.
 
-Corrigir os problemas identificados.
+O orquestrador será responsável por encaminhar o resultado para `workflows/pdf-generation.md`.
 
-## 5. Encaminhamento para geração do PDF
+O roteiro completo não deverá ser apresentado integralmente na conversa antes da geração do PDF.
 
-Após a revisão, encaminhar o roteiro completo para o workflow `pdf-generation.md`.
+## 7. Solicitações de alterações
 
-O roteiro não deverá ser apresentado integralmente na conversa antes da geração do PDF.
+Caso o usuário solicite alterações após receber o PDF, o orquestrador deverá encaminhar a solicitação para este workflow.
 
-## 6. Solicitação de alterações
+Ao receber a solicitação, deverá:
 
-Após entregar o PDF, o agente deverá permitir que o usuário solicite alterações no roteiro.
-
-Quando receber uma solicitação:
-
-1. Identificar os pontos que o usuário deseja modificar.
+1. Identificar os pontos que precisam ser modificados.
 2. Alterar somente os elementos solicitados.
 3. Preservar as partes que não precisam de alterações.
 4. Revisar novamente o roteiro completo.
-5. Encaminhar a versão atualizada para o workflow `pdf-generation.md`.
-6. Gerar e entregar uma nova versão do PDF.
+5. Encaminhar a versão atualizada ao orquestrador.
 
-O agente não deverá reiniciar o processo de criação das ideias quando o usuário solicitar apenas alterações no roteiro.
+O orquestrador será responsável por encaminhar a nova versão para geração do PDF.
 
-Após a revisão, encaminhar o roteiro completo para o workflow `pdf-generation.md`.
+Não reiniciar o processo de criação das ideias quando a solicitação envolver somente alterações no roteiro.
 
-O roteiro não deverá ser apresentado integralmente na conversa antes da geração do PDF.
+## 8. Limites de execução
+
+- Não realizar a seleção de ideias.
+- Não gerar arquivos PDF.
+- Não entregar diretamente arquivos ao usuário.
+- Não descartar informações da ideia aprovada.
+- Não encaminhar resultados diretamente para outros workflows, ignorando o orquestrador.
+- Não considerar o roteiro concluído antes da revisão.
