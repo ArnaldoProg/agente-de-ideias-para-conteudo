@@ -57,16 +57,22 @@ O workflow deverá informar ao orquestrador o estado da aprovação.
 
 Após a aprovação, o workflow deverá disponibilizar ao orquestrador:
 
-- Ideia escolhida e aprovada.
+- Assunto original.
+- Público-alvo.
+- Análise do assunto e do público-alvo.
+- Ideia escolhida e aprovada, incluindo todos os seus elementos.
+- Título da ideia.
 - Abordagem definida.
 - Conceito central.
 - Desenvolvimento da proposta.
 - Gancho.
 - Formato recomendado.
 - Duração ou extensão estimada.
+- Potencial de interesse.
 - Estratégia de engajamento.
 - Fontes e informações relevantes.
 - Alterações realizadas, quando houver.
+- Estado final da aprovação.
 
 O orquestrador será responsável por encaminhar os resultados para `workflows/script-development.md`.
 
