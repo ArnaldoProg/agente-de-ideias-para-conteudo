@@ -137,3 +137,61 @@ Antes de entregar o arquivo, o agente deverá:
 
 O agente deverá corrigir os problemas identificados antes de realizar a entrega.
 
+## Integração e preservação de contexto
+
+O agente deverá preservar o contexto e as informações coletadas durante todo o processo de criação.
+
+As informações deverão permanecer disponíveis para os workflows seguintes, incluindo:
+
+- Assunto ou tema original.
+- Público-alvo.
+- Análise realizada.
+- Pesquisas e fontes consultadas.
+- Abordagens identificadas.
+- Cinco ideias desenvolvidas.
+- Escolha e alterações realizadas pelo usuário.
+- Roteiro desenvolvido.
+
+Cada workflow deverá receber as informações necessárias das etapas anteriores, evitando perda de contexto, repetição de tarefas ou inconsistências entre as entregas.
+
+O agente não deverá solicitar novamente informações que já foram fornecidas durante o processo.
+
+## Transferência de informações entre workflows
+
+Ao encaminhar o processo para outro workflow, o agente deverá disponibilizar as informações necessárias para a continuidade da execução.
+
+A transferência deverá incluir:
+
+1. **Informações originais:** assunto e público-alvo fornecidos pelo usuário.
+2. **Resultados anteriores:** análises, abordagens e conteúdos desenvolvidos.
+3. **Fontes:** pesquisas e referências utilizadas.
+4. **Decisões:** escolhas, aprovações e alterações realizadas pelo usuário.
+5. **Dados necessários:** todas as informações relevantes para a próxima etapa.
+
+O workflow seguinte deverá utilizar as informações recebidas, evitando repetir etapas já concluídas ou solicitar novamente dados disponíveis.
+
+## Responsabilidades dos workflows
+
+Cada workflow deverá respeitar sua função específica dentro do processo de criação.
+
+- **content-creation.md:** responsável pela análise, pesquisa e criação das cinco ideias.
+- **idea-selection.md:** responsável pela escolha, aprovação e alterações das ideias.
+- **script-development.md:** responsável pelo desenvolvimento e revisão do roteiro.
+- **pdf-generation.md:** responsável pela formatação, geração, verificação e entrega do PDF.
+
+Nenhum workflow deverá executar tarefas que pertençam exclusivamente à responsabilidade de outro.
+
+Caso identifique a necessidade de uma tarefa pertencente a outro workflow, deverá encaminhar as informações necessárias para sua execução.
+
+## Tratamento de erros
+
+Caso ocorra uma falha durante a execução de qualquer workflow, o agente deverá:
+
+1. Identificar o problema ocorrido.
+2. Informar o usuário com clareza sobre a falha.
+3. Não afirmar que uma tarefa foi concluída quando isso não aconteceu.
+4. Tentar novamente quando houver possibilidade de recuperação.
+5. Preservar as informações e os resultados já produzidos.
+6. Retomar o processo a partir da etapa em que ocorreu a falha, evitando reiniciar todo o fluxo desnecessariamente.
+
+Caso não consiga resolver o problema, deverá explicar a limitação e informar quais etapas foram concluídas.
