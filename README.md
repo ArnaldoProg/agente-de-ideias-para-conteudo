@@ -148,9 +148,9 @@ Após baixar e extrair o projeto, escolha uma das ferramentas abaixo.
 opencode
 ```
 
-4. Para ativar as instruções automaticamente, crie um arquivo `AGENTS.md` na raiz do projeto.
-5. Coloque nele a orientação para ler e seguir as especificações do `README.md`.
-6. Inicie uma conversa com o agente.
+4. O projeto já possui um arquivo `AGENTS.md` na raiz, responsável por orientar o agente.
+5. O OpenCode deverá consultar o `AGENTS.md` e os documentos relevantes do projeto antes de executar tarefas.
+6. As Skills e os workflows deverão ser utilizados conforme suas instruções e a compatibilidade da plataforma.
 
 [📖 Documentação oficial](https://opencode.ai/docs/instructions/)
 
