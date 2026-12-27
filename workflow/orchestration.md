@@ -24,7 +24,7 @@ O processo de criação de conteúdo deverá seguir esta ordem:
 1. **content-creation.md:** recebe o assunto e o público-alvo, realiza análises e pesquisas quando necessário e desenvolve cinco ideias.
 2. **idea-selection.md:** recebe as cinco ideias, conduz o processo de escolha e aguarda a aprovação do usuário.
 3. **script-development.md:** recebe a ideia aprovada, desenvolve o roteiro e realiza sua revisão.
-4. **pdf-generation.md:** recebe o roteiro revisado, formata, gera, verifica e entrega o PDF.
+4. **pdf-generation.md:** recebe o roteiro revisado, formata, gera e verifica o PDF, encaminhando o arquivo ao orquestrador para entrega ao usuário.
 
 O orquestrador deverá respeitar essa sequência e impedir que uma etapa seja iniciada antes que seus requisitos estejam atendidos.
 
@@ -82,6 +82,17 @@ O orquestrador deverá atualizar essas informações conforme os workflows produ
 
 Nenhuma informação relevante deverá ser descartada durante a transferência entre etapas.
 
+### Transferência de resultados
+
+A transferência deverá seguir esta sequência:
+
+1. **content-creation → idea-selection:** cinco ideias completas, abordagens, análises e fontes consultadas.
+2. **idea-selection → script-development:** ideia escolhida e aprovada, assunto, público-alvo e contexto relevante.
+3. **script-development → pdf-generation:** roteiro completo e revisado, duração estimada, indicações audiovisuais e fontes consultadas.
+4. **pdf-generation → orquestrador:** arquivo PDF gerado, resultado da verificação e informações necessárias para sua entrega.
+
+O orquestrador deverá verificar o recebimento dos resultados antes de avançar para a próxima etapa.
+
 ## 5. Regras de transição
 
 O orquestrador deverá respeitar as seguintes condições para avançar entre workflows.
@@ -90,10 +101,10 @@ O orquestrador deverá respeitar as seguintes condições para avançar entre wo
 
 Avançar somente quando:
 
-- A análise estiver concluída.
-- As pesquisas necessárias tiverem sido realizadas.
-- As cinco ideias estiverem desenvolvidas e revisadas.
-
+- O usuário tiver escolhido uma das cinco ideias.
+- A escolha tiver sido considerada aprovada conforme as regras da Skill `idea-selection`.
+- Caso tenham sido solicitadas alterações, a versão modificada tiver recebido aprovação explícita do usuário.
+  
 ### idea-selection → script-development
 
 Avançar somente quando:
@@ -176,3 +187,9 @@ Quando todas as etapas forem concluídas, o orquestrador deverá:
 Caso o usuário solicite alterações após a entrega, o orquestrador deverá identificar a etapa afetada e retomar o processo a partir dela.
 
 O processo somente deverá ser considerado concluído após a confirmação de que o arquivo PDF está disponível para entrega.
+
+A responsabilidade pela entrega final do PDF ao usuário pertence exclusivamente ao orquestrador.
+
+A Skill `pdf-generation` deverá apenas produzir, verificar e devolver o documento ao orquestrador.
+
+O estado `completed` somente deverá ser definido após a confirmação de que o arquivo está disponível para o usuário.
