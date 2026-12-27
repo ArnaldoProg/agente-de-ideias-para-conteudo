@@ -14,8 +14,14 @@ Todo roteiro deverá ser entregue em um arquivo PDF com apresentação profissio
 
 ## Apresentação visual
 
-- Layout limpo e profissional.
+- Fundo claro.
+- Layout limpo, moderno e profissional.
 - Hierarquia visual bem definida.
 - Tipografia legível.
-- Espaçamento adequado.
+- Títulos e subtítulos destacados.
+- Espaçamento adequado entre os elementos.
+- Numeração de páginas.
+- Capa personalizada com o título do conteúdo.
+- Identidade visual consistente entre diferentes documentos.
 - Organização que facilite a leitura e a utilização durante a produção do conteúdo.
+- Distribuição equilibrada do conteúdo, evitando páginas excessivamente vazias ou textos amontoados.
