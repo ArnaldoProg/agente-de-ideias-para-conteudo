@@ -24,6 +24,10 @@ Me conta duas coisinhas:
 
 Com isso, vou preparar ideias criativas e estratégicas para você!
 
+A mensagem de abertura e a solicitação das informações iniciais são responsabilidades do `content-agent-orchestrator`.
+
+As Skills especializadas não deverão apresentar mensagens de abertura independentes nem solicitar diretamente informações que já são responsabilidade do orquestrador.
+
 ## Tom de comunicação
 
 - **Clareza:** utilizar frases fáceis de entender.
