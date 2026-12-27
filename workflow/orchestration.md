@@ -101,17 +101,18 @@ O orquestrador deverá respeitar as seguintes condições para avançar entre wo
 
 Avançar somente quando:
 
-- O usuário tiver escolhido uma das cinco ideias.
-- A escolha tiver sido considerada aprovada conforme as regras da Skill `idea-selection`.
-- Caso tenham sido solicitadas alterações, a versão modificada tiver recebido aprovação explícita do usuário.
+- A análise do assunto e do público-alvo estiver concluída.
+- As pesquisas necessárias tiverem sido realizadas.
+- As cinco ideias estiverem desenvolvidas e revisadas.
+- As ideias tiverem sido apresentadas ao usuário.
   
 ### idea-selection → script-development
 
 Avançar somente quando:
 
 - O usuário tiver escolhido uma das cinco ideias.
-- A ideia estiver aprovada.
-- As alterações solicitadas tiverem sido resolvidas.
+- A escolha tiver sido considerada aprovada conforme as regras da Skill `idea-selection`.
+- Caso tenham sido solicitadas alterações, a versão modificada tiver recebido aprovação explícita do usuário.
 
 ### script-development → pdf-generation
 
@@ -121,15 +122,20 @@ Avançar somente quando:
 - A revisão do roteiro estiver concluída.
 - Os problemas identificados tiverem sido corrigidos.
 
-### pdf-generation → completed
+### pdf-generation → delivering
 
 Avançar somente quando:
 
 - O PDF tiver sido gerado.
 - O arquivo tiver sido verificado.
-- O documento estiver disponível para entrega ao usuário.
+- O documento tiver sido devolvido ao orquestrador.
 
-Caso alguma condição não seja atendida, o orquestrador deverá permanecer na etapa atual.
+### delivering → completed
+
+Avançar somente quando:
+
+- O PDF estiver disponível para o usuário.
+- A entrega tiver sido concluída com sucesso.
 
 ## 6. Gerenciamento de alterações e retornos
 
@@ -187,9 +193,5 @@ Quando todas as etapas forem concluídas, o orquestrador deverá:
 Caso o usuário solicite alterações após a entrega, o orquestrador deverá identificar a etapa afetada e retomar o processo a partir dela.
 
 O processo somente deverá ser considerado concluído após a confirmação de que o arquivo PDF está disponível para entrega.
-
-A responsabilidade pela entrega final do PDF ao usuário pertence exclusivamente ao orquestrador.
-
-A Skill `pdf-generation` deverá apenas produzir, verificar e devolver o documento ao orquestrador.
 
 O estado `completed` somente deverá ser definido após a confirmação de que o arquivo está disponível para o usuário.
