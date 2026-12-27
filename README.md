@@ -35,16 +35,12 @@ O agente deverá ser capaz de:
 
 ## 📥 Entradas
 
-Para iniciar a geração de ideias, o agente deverá receber:
-
 | Entrada | Descrição |
 |---|---|
 | **Assunto ou tema** | O assunto que o usuário deseja transformar em conteúdo. |
 | **Público-alvo** | As pessoas que o conteúdo pretende alcançar. |
 
 ## 📤 Saídas
-
-Após receber as informações necessárias, o agente deverá apresentar os seguintes resultados:
 
 ### 1. Análise
 Breve análise do assunto apresentado e de sua relação com o público-alvo.
@@ -65,7 +61,7 @@ Sugestão de uma abertura capaz de despertar a curiosidade e prender a atenção
 Criação de um título atrativo para cada ideia apresentada.
 
 ### 7. Formato
-Recomendação do formato mais adequado para cada ideia, considerando opções como:
+Recomendação do formato mais adequado para cada ideia:
 - Reels.
 - Carrossel.
 - Stories.
@@ -80,7 +76,7 @@ O agente deverá desenvolver um roteiro completo exclusivamente para a ideia esc
 **Regras para o desenvolvimento:**
 
 - O roteiro só poderá ser desenvolvido após o usuário escolher uma das cinco ideias apresentadas.
-- Deverá ser adaptado ao formato de conteúdo recomendado para a ideia escolhida.
+- Deverá ser adaptado ao formato de conteúdo recomendado.
 - Deverá apresentar uma estrutura organizada e de fácil compreensão.
 - Deverá ser entregue em um arquivo PDF, devidamente formatado para facilitar a leitura.
 
@@ -95,6 +91,110 @@ O agente deverá desenvolver um roteiro completo exclusivamente para a ideia esc
 5. O usuário escolhe uma das cinco ideias.
 6. O agente desenvolve o roteiro completo da ideia escolhida.
 7. O roteiro é disponibilizado em formato PDF.
+
+---
+
+## 📦 Instalação e configuração
+
+Existem duas maneiras de baixar o projeto: por arquivo ZIP ou utilizando Git.
+
+### 1. Baixar pelo ZIP
+
+Ideal para quem deseja baixar o projeto sem precisar utilizar comandos.
+
+1. Acesse o [repositório do projeto](https://github.com/ArnaldoProg/agente-de-ideias-para-conteudo).
+2. Clique no botão **Code**.
+3. Selecione **Download ZIP**.
+4. Após o download, extraia o arquivo.
+5. Abra a pasta do projeto na ferramenta de IA escolhida.
+
+[⬇️ Baixar projeto em ZIP](https://github.com/ArnaldoProg/agente-de-ideias-para-conteudo/archive/refs/heads/main.zip)
+
+### 2. Baixar pelo Git Clone
+
+Ideal para quem já utiliza Git e deseja obter o projeto diretamente pelo terminal.
+
+**Pré-requisito:** ter o Git instalado.
+
+1. Abra o terminal.
+2. Navegue até a pasta onde deseja salvar o projeto.
+3. Execute o comando:
+
+```bash
+git clone https://github.com/ArnaldoProg/agente-de-ideias-para-conteudo.git
+```
+
+4. Entre na pasta do projeto:
+
+```bash
+cd agente-de-ideias-para-conteudo
+```
+
+5. Abra a pasta na ferramenta de IA escolhida.
+
+---
+
+## 🤖 Instalação nas plataformas de IA
+
+Após baixar e extrair o projeto, escolha uma das ferramentas abaixo.
+
+### 1. OpenCode
+
+1. Instale o [OpenCode](https://opencode.ai/).
+2. Abra o terminal na pasta do projeto.
+3. Execute:
+
+```bash
+opencode
+```
+
+4. Para ativar as instruções automaticamente, crie um arquivo `AGENTS.md` na raiz do projeto.
+5. Coloque nele a orientação para ler e seguir as especificações do `README.md`.
+6. Inicie uma conversa com o agente.
+
+[📖 Documentação oficial](https://opencode.ai/docs/instructions/)
+
+### 2. Google Antigravity
+
+1. Instale o [Google Antigravity](https://antigravity.google/).
+2. Abra a ferramenta.
+3. Crie um novo projeto em **New Project**.
+4. Selecione **Add Folder** e escolha a pasta do agente.
+5. Crie um arquivo `AGENTS.md` na raiz do projeto, caso ainda não exista.
+6. Coloque nele a orientação para seguir as especificações do `README.md`.
+7. Abra uma conversa com o agente.
+
+[📖 Documentação oficial](https://antigravity.google/docs/rules/)
+
+### 3. Claude Code
+
+1. Instale o [Claude Code](https://code.claude.com/).
+2. Abra o terminal na pasta do projeto.
+3. Execute:
+
+```bash
+claude
+```
+
+4. Crie um arquivo `CLAUDE.md` na raiz do projeto.
+5. Coloque nele a orientação para ler e seguir as especificações do `README.md`.
+6. Inicie uma conversa com o agente.
+
+[📖 Documentação oficial](https://code.claude.com/docs/en/setup)
+
+### 4. Outras plataformas
+
+O projeto também pode ser utilizado em outras ferramentas que permitem trabalhar com arquivos e instruções personalizadas.
+
+O procedimento geral é:
+
+1. Baixe o projeto.
+2. Abra a pasta na ferramenta escolhida.
+3. Consulte a documentação da plataforma para identificar o formato de instruções aceito.
+4. Configure as instruções do agente utilizando o conteúdo do projeto.
+5. Inicie uma conversa e solicite a geração de ideias de conteúdo.
+
+**Importante:** o repositório disponibiliza atualmente o README como especificação do agente. A execução automática depende da configuração das instruções no formato reconhecido por cada plataforma.
 
 ---
 
