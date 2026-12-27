@@ -57,8 +57,8 @@ Apresentação de cinco ideias criativas, explorando diferentes perspectivas sob
 Descrição de cada ideia, explicando como o assunto poderá ser desenvolvido.
 
 Deverá incluir:
-- Conceito central de cada proposta.
-- Desenvolvimento criativo e envolvente da ideia.
+- **Conceito central:** essência de cada proposta.
+- **Desenvolvimento:** explicação de como a ideia será explorada de maneira criativa e envolvente.
 
 ### 5. Gancho
 Sugestão de uma abertura capaz de despertar a curiosidade e prender a atenção do público.
@@ -75,11 +75,13 @@ Recomendação do formato mais adequado para cada ideia:
 ### 8. Estratégia de engajamento
 Sugestão de estratégias para estimular a participação do público, como comentários, compartilhamentos e interações.
 
-Também deverá apresentar:
-- **Duração ou extensão:** estimativa adequada ao conteúdo.
-- **Potencial de interesse:** justificativa de por que a ideia pode atrair o público.
+### 9. Duração ou extensão
+Estimativa adequada para desenvolver cada ideia com qualidade, considerando sua complexidade e o formato recomendado.
 
-### 9. Desenvolvimento do roteiro
+### 10. Potencial de interesse
+Justificativa de por que cada ideia pode atrair a atenção e despertar o interesse do público.
+
+### 11. Desenvolvimento do roteiro
 
 O agente deverá desenvolver um roteiro completo exclusivamente para a ideia escolhida pelo usuário.
 
@@ -97,7 +99,7 @@ O agente deverá desenvolver um roteiro completo exclusivamente para a ideia esc
 1. O usuário informa o assunto e o público-alvo.
 2. O agente analisa as informações recebidas.
 3. O agente identifica possibilidades de abordagem.
-4. São apresentadas cinco ideias de conteúdo com suas respectivas explicações, ganchos, títulos, formatos e estratégias de engajamento.
+4. São apresentadas cinco ideias de conteúdo com seus respectivos títulos, abordagens, conceitos centrais, desenvolvimentos, ganchos, formatos, durações, potenciais de interesse e estratégias de engajamento.
 5. O usuário escolhe uma das cinco ideias.
 6. O agente desenvolve o roteiro completo da ideia escolhida.
 7. O roteiro é disponibilizado em formato PDF.
