@@ -1,13 +1,17 @@
 ---
 name: script-development
-description: Desenvolve roteiros completos, naturais e envolventes a partir de ideias de conteúdo aprovadas pelo usuário.
+description: Desenvolve, pesquisa e revisa roteiros completos, naturais e envolventes a partir de ideias aprovadas. É acionada pelo content-agent-orchestrator durante o processo de desenvolvimento.
 ---
 
 # Skill: Desenvolvimento de Roteiros
 
 ## 1. Acionamento
 
-Esta Skill deverá ser acionada após a aprovação de uma ideia pela Skill `idea-selection`.
+Esta Skill deverá ser acionada pelo `content-agent-orchestrator` após a aprovação de uma ideia pela Skill `idea-selection`.
+
+A Skill deverá receber a ideia aprovada e as informações relevantes das etapas anteriores.
+
+Não deverá iniciar processos independentes que desconsiderem a coordenação do orquestrador.
 
 ## 2. Documentação de referência
 
