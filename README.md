@@ -32,6 +32,8 @@ O agente deverá ser capaz de:
 - ✍️ Sugerir títulos atrativos.
 - 📱 Recomendar formatos de publicação, como Reels, carrosséis e Stories.
 - 📈 Sugerir estratégias para estimular o engajamento.
+- 🔎 Pesquisar informações e verificar dados em fontes confiáveis quando necessário.
+- 📚 Fundamentar as ideias e os roteiros com referências consultadas.
 
 ## 📥 Entradas
 
