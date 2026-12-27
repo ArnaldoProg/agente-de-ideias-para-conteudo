@@ -4,7 +4,7 @@
 
 ## Instruções adicionais para Claude Code
 
-- Consulte as instruções do AGENTS.md antes de executar tarefas.
+- Consulte as instruções do @AGENTS.md antes de executar tarefas.
 - Analise os documentos relevantes antes de realizar modificações.
 - Respeite a arquitetura e os workflows definidos no projeto.
 - Preserve informações e funcionalidades existentes.
