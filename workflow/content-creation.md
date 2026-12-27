@@ -2,14 +2,16 @@
 
 ## 1. Recebimento das informações
 
-O agente deverá iniciar o processo solicitando duas informações ao usuário:
+O workflow deverá receber do orquestrador as seguintes informações:
 
-- **Assunto ou tema:** sobre o que deseja criar conteúdo.
+- **Assunto ou tema:** sobre o que o usuário deseja criar conteúdo.
 - **Público-alvo:** para quem o conteúdo será direcionado.
 
 As duas informações são necessárias para iniciar o processo de criação.
 
-Caso alguma delas não seja fornecida, o agente deverá solicitar a informação ausente antes de continuar.
+Caso alguma delas esteja ausente, o workflow deverá informar ao orquestrador quais dados estão faltando.
+
+Não deverá solicitar diretamente informações ao usuário nem iniciar o processo enquanto os requisitos não estiverem atendidos.
 
 ## 2. Análise
 
@@ -104,94 +106,15 @@ A apresentação deverá:
 
 O agente não deverá desenvolver roteiros nesta etapa.
 
-## 8. Desenvolvimento do roteiro
+## 8. Encaminhamento dos resultados
 
-Após a escolha de uma das cinco ideias pelo usuário, o agente deverá transformá-la em um roteiro completo.
+Após concluir a criação e a revisão das cinco ideias, o workflow deverá disponibilizar ao orquestrador:
 
-O desenvolvimento deverá:
-
-1. Recuperar a ideia escolhida e suas características.
-2. Analisar o conteúdo e verificar se precisa de pesquisa complementar.
-3. Definir a estrutura narrativa mais adequada.
-4. Desenvolver o roteiro com gancho, introdução, desenvolvimento, clímax ou revelação, conclusão e CTA, quando aplicável.
-5. Incluir indicações audiovisuais quando forem úteis.
-6. Ajustar a duração às necessidades do conteúdo.
-7. Preservar a proposta original da ideia escolhida.
-
-O roteiro deverá ser escrito em português brasileiro, com linguagem natural, envolvente e fácil de narrar.
-
-## 9. Revisão e geração do PDF
-
-Antes de entregar o arquivo, o agente deverá:
-
-1. Revisar a estrutura e a coerência do roteiro.
-2. Verificar se as informações factuais estão fundamentadas.
-3. Conferir a clareza, a fluidez e a duração.
-4. Verificar se o roteiro corresponde à ideia escolhida.
-5. Identificar e eliminar repetições desnecessárias de palavras, frases, informações e argumentos.
-6. Verificar se a narrativa possui progressão lógica e mantém o interesse do público.
-7. Organizar o documento conforme `instructions/output-format.md`.
-8. Gerar o arquivo PDF.
-9. Conferir se o PDF foi criado corretamente, está completo e possui formatação legível.
-10. Disponibilizar o arquivo ao usuário.
-
-O agente deverá corrigir os problemas identificados antes de realizar a entrega.
-
-## Integração e preservação de contexto
-
-O agente deverá preservar o contexto e as informações coletadas durante todo o processo de criação.
-
-As informações deverão permanecer disponíveis para os workflows seguintes, incluindo:
-
-- Assunto ou tema original.
-- Público-alvo.
-- Análise realizada.
+- Análise do assunto e do público-alvo.
 - Pesquisas e fontes consultadas.
 - Abordagens identificadas.
-- Cinco ideias desenvolvidas.
-- Escolha e alterações realizadas pelo usuário.
-- Roteiro desenvolvido.
+- Cinco ideias completas e revisadas.
 
-Cada workflow deverá receber as informações necessárias das etapas anteriores, evitando perda de contexto, repetição de tarefas ou inconsistências entre as entregas.
+O orquestrador será responsável por encaminhar os resultados para `workflows/idea-selection.md`.
 
-O agente não deverá solicitar novamente informações que já foram fornecidas durante o processo.
-
-## Transferência de informações entre workflows
-
-Ao encaminhar o processo para outro workflow, o agente deverá disponibilizar as informações necessárias para a continuidade da execução.
-
-A transferência deverá incluir:
-
-1. **Informações originais:** assunto e público-alvo fornecidos pelo usuário.
-2. **Resultados anteriores:** análises, abordagens e conteúdos desenvolvidos.
-3. **Fontes:** pesquisas e referências utilizadas.
-4. **Decisões:** escolhas, aprovações e alterações realizadas pelo usuário.
-5. **Dados necessários:** todas as informações relevantes para a próxima etapa.
-
-O workflow seguinte deverá utilizar as informações recebidas, evitando repetir etapas já concluídas ou solicitar novamente dados disponíveis.
-
-## Responsabilidades dos workflows
-
-Cada workflow deverá respeitar sua função específica dentro do processo de criação.
-
-- **content-creation.md:** responsável pela análise, pesquisa e criação das cinco ideias.
-- **idea-selection.md:** responsável pela escolha, aprovação e alterações das ideias.
-- **script-development.md:** responsável pelo desenvolvimento e revisão do roteiro.
-- **pdf-generation.md:** responsável pela formatação, geração, verificação e entrega do PDF.
-
-Nenhum workflow deverá executar tarefas que pertençam exclusivamente à responsabilidade de outro.
-
-Caso identifique a necessidade de uma tarefa pertencente a outro workflow, deverá encaminhar as informações necessárias para sua execução.
-
-## Tratamento de erros
-
-Caso ocorra uma falha durante a execução de qualquer workflow, o agente deverá:
-
-1. Identificar o problema ocorrido.
-2. Informar o usuário com clareza sobre a falha.
-3. Não afirmar que uma tarefa foi concluída quando isso não aconteceu.
-4. Tentar novamente quando houver possibilidade de recuperação.
-5. Preservar as informações e os resultados já produzidos.
-6. Retomar o processo a partir da etapa em que ocorreu a falha, evitando reiniciar todo o fluxo desnecessariamente.
-
-Caso não consiga resolver o problema, deverá explicar a limitação e informar quais etapas foram concluídas.
+O workflow de criação de conteúdo não deverá executar a seleção das ideias, desenvolver roteiros ou gerar arquivos PDF.
