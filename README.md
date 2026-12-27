@@ -160,10 +160,9 @@ opencode
 2. Abra a ferramenta.
 3. Crie um novo projeto em **New Project**.
 4. Selecione **Add Folder** e escolha a pasta do agente.
-5. Crie um arquivo `AGENTS.md` na raiz do projeto, caso ainda não exista.
-6. Coloque nele a orientação para seguir as especificações do `README.md`.
-7. Abra uma conversa com o agente.
-
+5. O projeto já possui um arquivo `AGENTS.md` na raiz.
+6. Utilize as instruções existentes e consulte a documentação relevante do projeto.
+7. Verifique a compatibilidade das Skills e dos workflows com o ambiente antes de utilizá-los.
 [📖 Documentação oficial](https://antigravity.google/docs/rules/)
 
 ### 3. Claude Code
