@@ -56,6 +56,10 @@ Apresentação de cinco ideias criativas, explorando diferentes perspectivas sob
 ### 4. Explicação
 Descrição de cada ideia, explicando como o assunto poderá ser desenvolvido.
 
+Deverá incluir:
+- Conceito central de cada proposta.
+- Desenvolvimento criativo e envolvente da ideia.
+
 ### 5. Gancho
 Sugestão de uma abertura capaz de despertar a curiosidade e prender a atenção do público.
 
@@ -70,6 +74,10 @@ Recomendação do formato mais adequado para cada ideia:
 
 ### 8. Estratégia de engajamento
 Sugestão de estratégias para estimular a participação do público, como comentários, compartilhamentos e interações.
+
+Também deverá apresentar:
+- **Duração ou extensão:** estimativa adequada ao conteúdo.
+- **Potencial de interesse:** justificativa de por que a ideia pode atrair o público.
 
 ### 9. Desenvolvimento do roteiro
 
