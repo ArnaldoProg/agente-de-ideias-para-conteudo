@@ -46,6 +46,7 @@ O repositório é organizado em documentos e diretórios com responsabilidades e
 | `CLAUDE.md` | Orientações específicas para Claude Code. |
 
 Novos diretórios e documentos poderão ser adicionados conforme a evolução do projeto.
+
 ## 4. Consulta à documentação
 
 Antes de executar qualquer tarefa, o agente deverá:
