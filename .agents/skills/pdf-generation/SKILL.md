@@ -1,15 +1,17 @@
 ---
 name: pdf-generation
-description: Formata, gera, verifica e entrega arquivos PDF contendo roteiros de conteúdo aprovados e revisados.
+description: Formata, gera e verifica PDFs de roteiros aprovados. É acionada pelo content-agent-orchestrator durante a etapa de geração do documento.
 ---
 
 # Skill: Geração de PDF
 
 ## 1. Acionamento
 
-Esta Skill deverá ser acionada após o desenvolvimento e a revisão do roteiro pela Skill `script-development`.
+Esta Skill deverá ser acionada pelo `content-agent-orchestrator` após o desenvolvimento e a revisão do roteiro pela Skill `script-development`.
 
-Também poderá ser acionada novamente quando o usuário solicitar alterações exclusivamente visuais ou de formatação em um PDF existente.
+Também poderá ser acionada pelo orquestrador quando o usuário solicitar alterações exclusivamente visuais ou de formatação em um PDF existente.
+
+A Skill não deverá iniciar processos independentes que desconsiderem a coordenação do orquestrador.
 
 ## 2. Documentação de referência
 
@@ -73,10 +75,12 @@ Corrigir os problemas identificados e gerar novamente o documento quando necess�
 
 Após a verificação:
 
-- Disponibilizar o PDF ao usuário.
-- Apresentar uma breve descrição do documento.
-- Informar que o arquivo está pronto para utilização.
-- Perguntar se o usuário deseja solicitar alterações.
+- Disponibilizar o arquivo PDF gerado ao `content-agent-orchestrator`.
+- Informar se a geração e a verificação foram concluídas com sucesso.
+- Apresentar eventuais problemas encontrados.
+- Preservar as informações necessárias para futuras alterações.
+
+O orquestrador será responsável por disponibilizar o PDF ao usuário.
 
 Não afirmar que o arquivo foi gerado quando sua criação não tiver sido concluída.
 
