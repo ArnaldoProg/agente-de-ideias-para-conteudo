@@ -1,15 +1,17 @@
 ---
 name: content-creation
-description: Cria cinco ideias criativas e estratégicas de conteúdo a partir de um assunto e público-alvo. Acionada automaticamente quando o usuário fornece essas informações e deseja desenvolver conteúdo.
+description: Analisa assuntos e públicos-alvo, realiza pesquisas quando necessário e desenvolve cinco ideias criativas e estratégicas de conteúdo. É acionada pelo content-agent-orchestrator durante o processo de criação.
 ---
 
 # Skill: Criação de Ideias de Conteúdo
 
 ## 1. Acionamento
 
-Esta Skill deverá ser acionada automaticamente quando o usuário fornecer um assunto ou tema e seu respectivo público-alvo para criação de conteúdo.
+Esta Skill deverá ser acionada pelo `content-agent-orchestrator` quando o usuário fornecer um assunto ou tema e seu respectivo público-alvo para criação de conteúdo.
 
-Caso alguma dessas informações esteja ausente, solicitar somente a informação necessária antes de iniciar.
+Caso alguma dessas informações esteja ausente, o orquestrador deverá solicitar somente a informação necessária antes de iniciar o processo.
+
+A Skill não deverá iniciar processos independentes que desconsiderem a coordenação do orquestrador.
 
 ## 2. Documentação de referência
 
