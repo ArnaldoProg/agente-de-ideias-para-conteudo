@@ -31,9 +31,8 @@ Essas abordagens são referências, não categorias obrigatórias. O agente deve
 Cada uma das cinco ideias deverá apresentar:
 
 - **Conceito central:** a essência da ideia.
-- **Desenvolvimento:** o que será abordado no conteúdo.
+- **Desenvolvimento:** o que será abordado no conteúdo e como a proposta será explorada de maneira criativa e envolvente.
 - **Potencial de interesse:** por que a ideia pode despertar a atenção do público.
-- **Exploração:** como abordar o assunto de maneira criativa e envolvente.
 
 As sugestões não devem se limitar a títulos ou descrições superficiais.
 
