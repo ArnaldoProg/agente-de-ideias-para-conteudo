@@ -98,6 +98,8 @@ Caso o usuário solicite alterações após receber o PDF:
 - Preservar os elementos não questionados.
 - Atualizar o roteiro.
 - Revisar novamente o conteúdo.
-- Encaminhar a nova versão para geração do PDF.
+- Encaminhar a versão atualizada ao `content-agent-orchestrator`.
+
+O orquestrador será responsável por encaminhar a nova versão para a Skill `pdf-generation`.
 
 Não reiniciar o processo de criação das ideias quando a solicitação envolver somente alterações no roteiro.
