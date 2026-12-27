@@ -163,6 +163,7 @@ opencode
 5. O projeto já possui um arquivo `AGENTS.md` na raiz.
 6. Utilize as instruções existentes e consulte a documentação relevante do projeto.
 7. Verifique a compatibilidade das Skills e dos workflows com o ambiente antes de utilizá-los.
+   
 [📖 Documentação oficial](https://antigravity.google/docs/rules/)
 
 ### 3. Claude Code
@@ -193,7 +194,9 @@ O procedimento geral é:
 4. Configure as instruções do agente utilizando o conteúdo do projeto.
 5. Inicie uma conversa e solicite a geração de ideias de conteúdo.
 
-**Importante:** o repositório disponibiliza atualmente o README como especificação do agente. A execução automática depende da configuração das instruções no formato reconhecido por cada plataforma.
+**Importante:** O repositório disponibiliza uma documentação estruturada, composta por instruções gerais, regras de comportamento, Skills especializadas e workflows de execução.
+
+A utilização em outras plataformas depende da compatibilidade com esses componentes e da configuração das instruções no formato reconhecido por cada ferramenta.
 
 ---
 
