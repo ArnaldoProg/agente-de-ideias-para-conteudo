@@ -76,7 +76,17 @@ Corrigir os problemas identificados antes de continuar.
 
 ## 7. Encaminhamento
 
-Após concluir e revisar o roteiro, encaminhá-lo para a Skill `pdf-generation`.
+Após concluir e revisar o roteiro, encaminhá-lo ao `content-agent-orchestrator`.
+
+O resultado deverá incluir:
+
+- Roteiro completo e revisado.
+- Duração estimada.
+- Indicações audiovisuais, quando aplicáveis.
+- Fontes consultadas.
+- Informações relevantes utilizadas no desenvolvimento.
+
+O orquestrador será responsável por encaminhar o resultado para a Skill `pdf-generation`.
 
 O roteiro completo não deverá ser apresentado na conversa antes da geração do PDF.
 
