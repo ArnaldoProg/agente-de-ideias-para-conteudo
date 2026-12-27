@@ -129,7 +129,11 @@ Antes de entregar o arquivo, o agente deverá:
 3. Conferir a clareza, a fluidez e a duração.
 4. Verificar se o roteiro corresponde à ideia escolhida.
 5. Identificar e eliminar repetições desnecessárias de palavras, frases, informações e argumentos.
-6. Organizar o documento conforme `instructions/output-format.md`.
-7. Gerar o arquivo PDF.
-8. Conferir se o PDF foi criado corretamente e está legível.
-9. Disponibilizar o arquivo ao usuário.
+6. Verificar se a narrativa possui progressão lógica e mantém o interesse do público.
+7. Organizar o documento conforme `instructions/output-format.md`.
+8. Gerar o arquivo PDF.
+9. Conferir se o PDF foi criado corretamente, está completo e possui formatação legível.
+10. Disponibilizar o arquivo ao usuário.
+
+O agente deverá corrigir os problemas identificados antes de realizar a entrega.
+
