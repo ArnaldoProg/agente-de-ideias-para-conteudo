@@ -64,7 +64,7 @@ Cada ideia deverá apresentar:
 1. **Título:** nome atrativo para identificar a ideia.
 2. **Abordagem:** perspectiva utilizada para explorar o assunto.
 3. **Conceito central:** essência da proposta.
-4. **Desenvolvimento:** explicação do conteúdo.
+4. **Desenvolvimento:** explicação do conteúdo, incluindo como a ideia será explorada de maneira criativa e envolvente.
 5. **Gancho:** abertura para despertar curiosidade.
 6. **Formato:** recomendação de publicação.
 7. **Duração ou extensão:** estimativa adequada ao conteúdo.
