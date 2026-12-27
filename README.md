@@ -175,9 +175,9 @@ opencode
 claude
 ```
 
-4. Crie um arquivo `CLAUDE.md` na raiz do projeto.
-5. Coloque nele a orientação para ler e seguir as especificações do `README.md`.
-6. Inicie uma conversa com o agente.
+4. O projeto já possui um arquivo `CLAUDE.md` na raiz.
+5. Esse arquivo referencia o `AGENTS.md` por meio de `@AGENTS.md`, permitindo consultar as instruções gerais do projeto.
+6. O Claude Code deverá respeitar as instruções e a documentação relevante antes de executar tarefas.
 
 [📖 Documentação oficial](https://code.claude.com/docs/en/setup)
 
