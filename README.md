@@ -97,12 +97,19 @@ O agente deverá desenvolver um roteiro completo exclusivamente para a ideia esc
 ## 🔄 Fluxo de funcionamento
 
 1. O usuário informa o assunto e o público-alvo.
-2. O agente analisa as informações recebidas.
-3. O agente identifica possibilidades de abordagem.
-4. São apresentadas cinco ideias de conteúdo com seus respectivos títulos, abordagens, conceitos centrais, desenvolvimentos, ganchos, formatos, durações, potenciais de interesse e estratégias de engajamento.
-5. O usuário escolhe uma das cinco ideias.
-6. O agente desenvolve o roteiro completo da ideia escolhida.
-7. O roteiro é disponibilizado em formato PDF.
+2. O agente analisa as informações recebidas e realiza pesquisas quando necessário.
+3. O agente identifica diferentes possibilidades de abordagem.
+4. São desenvolvidas e revisadas cinco ideias de conteúdo.
+5. O usuário recebe as cinco ideias, com seus respectivos títulos, abordagens, conceitos centrais, desenvolvimentos, ganchos, formatos, durações, potenciais de interesse e estratégias de engajamento.
+6. O usuário escolhe uma das cinco ideias apresentadas. Quando a escolha ocorrer sem solicitação de alterações, ela será considerada automaticamente aprovada.
+7. Caso solicite alterações, o agente atualiza a ideia e aguarda a aprovação da versão modificada.
+8. Após a aprovação, o agente desenvolve o roteiro completo da ideia escolhida.
+9. O roteiro passa por uma revisão de qualidade, incluindo coerência narrativa, clareza, fundamentação das informações e adequação ao público-alvo.
+10. O roteiro revisado é organizado e formatado em um documento PDF.
+11. O PDF é verificado para garantir sua integridade, legibilidade e organização.
+12. O documento final é disponibilizado ao usuário.
+
+O usuário poderá solicitar alterações após a entrega, permitindo a atualização do roteiro ou apenas da formatação do PDF, conforme a natureza da solicitação.
 
 ---
 
