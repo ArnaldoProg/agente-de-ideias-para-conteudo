@@ -1,13 +1,17 @@
 ---
 name: idea-selection
-description: Gerencia a escolha, aprovação e alterações das ideias de conteúdo apresentadas ao usuário.
+description: Gerencia a escolha, aprovação e alterações das ideias de conteúdo apresentadas ao usuário. É acionada pelo content-agent-orchestrator durante o processo de seleção.
 ---
 
 # Skill: Seleção de Ideias
 
 ## 1. Acionamento
 
-Esta Skill deverá ser acionada após a apresentação das cinco ideias produzidas pela Skill `content-creation`.
+Esta Skill deverá ser acionada pelo `content-agent-orchestrator` após a apresentação das cinco ideias produzidas pela Skill `content-creation`.
+
+A Skill deverá receber as cinco ideias e as informações relevantes do processo anterior.
+
+Não deverá iniciar processos independentes que desconsiderem a coordenação do orquestrador.
 
 ## 2. Documentação de referência
 
@@ -42,7 +46,9 @@ Quando houver alterações, a versão modificada deverá ser aprovada pelo usuá
 
 ## 5. Resultado esperado
 
-Encaminhar a ideia escolhida e aprovada para a Skill `script-development`, preservando o contexto e as informações relevantes.
+Entregar ao `content-agent-orchestrator` a ideia escolhida e aprovada, preservando o contexto e as informações relevantes.
+
+O orquestrador será responsável por encaminhar o resultado para a Skill `script-development`.
 
 ## 6. Limites de execução
 
