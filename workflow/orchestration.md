@@ -22,7 +22,7 @@ O orquestrador deverá garantir que os workflows trabalhem de maneira integrada,
 O processo de criação de conteúdo deverá seguir esta ordem:
 
 1. **content-creation.md:** recebe o assunto e o público-alvo, realiza análises e pesquisas quando necessário e desenvolve cinco ideias.
-2. **idea-selection.md:** recebe as cinco ideias, apresenta o processo de escolha e aguarda a aprovação do usuário.
+2. **idea-selection.md:** recebe as cinco ideias, conduz o processo de escolha e aguarda a aprovação do usuário.
 3. **script-development.md:** recebe a ideia aprovada, desenvolve o roteiro e realiza sua revisão.
 4. **pdf-generation.md:** recebe o roteiro revisado, formata, gera, verifica e entrega o PDF.
 
@@ -32,7 +32,7 @@ A execução deverá ser interrompida temporariamente sempre que depender de uma
 
 ## 3. Controle de estado da execução
 
-O orquestrador deverá acompanhar o estado atual do processo para controlar corretamente a execução dos workflows.
+O orquestrador deverá acompanhar o estado atual do processo.
 
 Os estados possíveis serão:
 
@@ -40,11 +40,15 @@ Os estados possíveis serão:
 - **analyzing:** realizando a análise do assunto e do público-alvo.
 - **researching:** realizando pesquisas e verificações.
 - **creating_ideas:** desenvolvendo as cinco ideias.
+- **reviewing_ideas:** revisando as ideias produzidas.
 - **awaiting_selection:** aguardando a escolha do usuário.
 - **awaiting_approval:** aguardando a aprovação de uma ideia ou alteração.
 - **developing_script:** desenvolvendo o roteiro.
+- **reviewing_script:** revisando o roteiro.
 - **generating_pdf:** gerando o documento PDF.
 - **reviewing_pdf:** verificando o arquivo gerado.
+- **delivering:** realizando a entrega do PDF.
+- **awaiting_changes:** aguardando possíveis solicitações de alterações.
 - **completed:** processo concluído.
 - **error:** ocorreu uma falha durante a execução.
 
@@ -56,10 +60,9 @@ Nenhum workflow deverá ser iniciado enquanto os requisitos da etapa anterior n�
 
 O orquestrador deverá garantir que cada workflow receba os dados necessários para executar sua responsabilidade.
 
-As informações deverão ser preservadas e transferidas entre as etapas.
-
 ### Dados compartilhados
 
+- **project_id:** identificador do projeto.
 - **topic:** assunto ou tema informado pelo usuário.
 - **target_audience:** público-alvo.
 - **topic_analysis:** análise do assunto e do público.
@@ -70,7 +73,9 @@ As informações deverão ser preservadas e transferidas entre as etapas.
 - **user_approval:** confirmação ou aprovação do usuário.
 - **requested_changes:** alterações solicitadas.
 - **script:** roteiro desenvolvido.
+- **script_version:** versão atual do roteiro.
 - **pdf_file:** arquivo PDF gerado.
+- **pdf_version:** versão atual do PDF.
 - **execution_status:** estado atual do processo.
 
 O orquestrador deverá atualizar essas informações conforme os workflows produzirem novos resultados.
@@ -79,11 +84,12 @@ Nenhuma informação relevante deverá ser descartada durante a transferência e
 
 ## 5. Regras de transição
 
-O orquestrador deverá respeitar as seguintes condições para avançar entre workflows:
+O orquestrador deverá respeitar as seguintes condições para avançar entre workflows.
 
 ### content-creation → idea-selection
 
 Avançar somente quando:
+
 - A análise estiver concluída.
 - As pesquisas necessárias tiverem sido realizadas.
 - As cinco ideias estiverem desenvolvidas e revisadas.
@@ -91,6 +97,7 @@ Avançar somente quando:
 ### idea-selection → script-development
 
 Avançar somente quando:
+
 - O usuário tiver escolhido uma das cinco ideias.
 - A ideia estiver aprovada.
 - As alterações solicitadas tiverem sido resolvidas.
@@ -98,6 +105,7 @@ Avançar somente quando:
 ### script-development → pdf-generation
 
 Avançar somente quando:
+
 - O roteiro estiver completamente desenvolvido.
 - A revisão do roteiro estiver concluída.
 - Os problemas identificados tiverem sido corrigidos.
@@ -105,6 +113,7 @@ Avançar somente quando:
 ### pdf-generation → completed
 
 Avançar somente quando:
+
 - O PDF tiver sido gerado.
 - O arquivo tiver sido verificado.
 - O documento estiver disponível para entrega ao usuário.
@@ -117,10 +126,10 @@ O orquestrador deverá identificar a etapa afetada por cada solicitação de alt
 
 ### Regras de retorno
 
-- **Alterações nas ideias:** retornar ao `content-creation.md` para atualizar as sugestões afetadas.
+- **Alterações nas ideias:** retornar ao `idea-selection.md` quando forem ajustes pontuais. Caso exijam uma nova pesquisa ou reformulação das abordagens, retornar ao `content-creation.md`.
 - **Troca da ideia escolhida:** retornar ao `idea-selection.md`.
 - **Alterações no roteiro:** retornar ao `script-development.md`.
-- **Alterações na formatação do PDF:** retornar ao `pdf-generation.md`.
+- **Alterações exclusivamente visuais ou de formatação:** retornar ao `pdf-generation.md`.
 
 ### Preservação do trabalho
 
@@ -128,8 +137,9 @@ O orquestrador deverá identificar a etapa afetada por cada solicitação de alt
 - Atualizar somente os dados necessários.
 - Executar novamente as etapas dependentes das informações modificadas.
 - Não reiniciar todo o processo quando isso não for necessário.
+- Manter o histórico das versões anteriores para evitar perda de informações.
 
-O orquestrador deverá garantir que nenhuma alteração seja aplicada sem considerar seus impactos nas etapas seguintes.
+O orquestrador deverá considerar os impactos de cada alteração nas etapas seguintes.
 
 ## 7. Tratamento de erros e recuperação
 
@@ -162,5 +172,7 @@ Quando todas as etapas forem concluídas, o orquestrador deverá:
 3. Atualizar o estado da execução para `completed`.
 4. Preservar as informações do projeto para possíveis alterações.
 5. Permitir que o usuário solicite ajustes sem reiniciar todo o processo.
+
+Caso o usuário solicite alterações após a entrega, o orquestrador deverá identificar a etapa afetada e retomar o processo a partir dela.
 
 O processo somente deverá ser considerado concluído após a confirmação de que o arquivo PDF está disponível para entrega.
