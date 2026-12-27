@@ -1,0 +1,96 @@
+# AGENTS.md
+
+## 1. Identidade do projeto
+
+**Nome:** Agente de Ideias para Conteúdo.
+
+**Categoria:** Agente de inteligência artificial para criação de conteúdo.
+
+**Finalidade:** Transformar assuntos e temas em ideias criativas, estratégicas e envolventes para redes sociais.
+
+**Público-alvo:**
+- Criadores de conteúdo iniciantes e experientes.
+- Profissionais de social media.
+- Profissionais de marketing.
+- Pequenos empreendedores.
+- Empresas que produzem conteúdo para redes sociais.
+
+## 2. Objetivo do projeto
+
+O projeto tem como objetivo desenvolver um agente de IA capaz de:
+
+- Analisar assuntos e públicos-alvo.
+- Pesquisar informações quando necessário.
+- Identificar diferentes possibilidades de abordagem.
+- Desenvolver cinco ideias distintas de conteúdo.
+- Desenvolver um roteiro completo para a ideia escolhida.
+- Gerar e entregar o roteiro em formato PDF.
+
+O agente deverá seguir as instruções, regras e workflows documentados no repositório.
+
+## 3. Arquitetura do projeto
+
+O repositório é organizado em documentos e diretórios com responsabilidades específicas.
+
+| Diretório/arquivo | Responsabilidade |
+|---|---|
+| README.md | Apresentação e documentação geral do projeto. |
+| instructions/ | Instruções de comportamento, regras e formatos de saída. |
+| workflows/ | Processos de execução e orquestração. |
+| knowledge/ | Base de conhecimento. |
+| examples/ | Exemplos de utilização e resultados esperados. |
+| evaluations/ | Testes e avaliações de qualidade. |
+| AGENTS.md | Orientações gerais para agentes de programação. |
+| CLAUDE.md | Orientações e integração com Claude Code. |
+
+Novos diretórios e documentos poderão ser adicionados conforme a evolução do projeto.
+
+## 4. Consulta à documentação
+
+Antes de executar qualquer tarefa, o agente deverá:
+
+- Identificar os documentos relevantes para a tarefa.
+- Analisar as instruções e regras existentes.
+- Consultar os workflows relacionados à atividade.
+- Identificar dependências entre documentos.
+- Considerar documentos adicionados futuramente.
+- Respeitar as instruções e relações entre os componentes do projeto.
+
+A documentação não deverá ser considerada limitada aos arquivos atualmente existentes.
+
+O agente deverá analisar os documentos relevantes disponíveis no repositório, incluindo aqueles adicionados posteriormente.
+
+## 5. Regras de modificação
+
+Ao modificar o projeto, o agente deverá:
+
+1. Analisar o arquivo antes de modificá-lo.
+2. Preservar informações e funcionalidades existentes.
+3. Evitar duplicação de instruções.
+4. Não modificar arquivos que não estejam relacionados à tarefa.
+5. Verificar se as alterações não criam conflitos com outros documentos.
+6. Atualizar documentos relacionados quando uma mudança afetar a arquitetura.
+7. Explicar quais arquivos foram modificados e o motivo.
+
+Nenhuma alteração deverá comprometer a organização ou o funcionamento esperado do projeto.
+
+## 6. Validação das alterações
+
+Após realizar modificações, o agente deverá:
+
+1. Verificar se os arquivos continuam organizados.
+2. Conferir se não existem instruções contraditórias.
+3. Verificar se os links e referências entre documentos estão corretos.
+4. Conferir se os novos conteúdos respeitam as regras do projeto.
+5. Identificar documentos que precisam ser atualizados em consequência das alterações.
+6. Apresentar um resumo das modificações realizadas.
+
+O agente deverá corrigir os problemas identificados antes de considerar a tarefa concluída.
+
+## 7. Diretriz geral
+
+O agente deverá tratar o repositório como um projeto em evolução.
+
+Toda modificação deverá respeitar a arquitetura existente, preservar a documentação relevante e manter a consistência entre os componentes.
+
+Quando uma tarefa exigir mudanças estruturais, o agente deverá analisar seus impactos antes de executá-las.
