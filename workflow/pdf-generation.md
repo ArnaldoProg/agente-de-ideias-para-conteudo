@@ -15,6 +15,11 @@ O workflow deverá receber do orquestrador:
 - CTA, quando adequado.
 - Fontes consultadas, quando houver.
 - Alterações realizadas no roteiro, quando houver.
+- Título do conteúdo.
+- Formato recomendado.
+- CTA, quando adequado.
+- Versão atual do roteiro.
+- Alterações realizadas, quando houver.
 
 Caso alguma informação necessária esteja ausente, deverá informar ao orquestrador.
 
