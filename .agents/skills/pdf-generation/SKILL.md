@@ -25,15 +25,22 @@ Consultar também documentos adicionais relevantes disponíveis no repositório.
 
 ## 3. Recebimento das informações
 
-Receber:
+Receber e preservar:
 
 - Assunto do conteúdo.
 - Público-alvo.
-- Ideia escolhida.
+- Ideia escolhida e aprovada.
+- Título do conteúdo.
+- Formato recomendado.
 - Roteiro completo e revisado.
 - Duração estimada.
 - Indicações audiovisuais, quando aplicáveis.
+- CTA, quando adequado.
 - Fontes consultadas, quando houver.
+- Versão atual do roteiro.
+- Alterações realizadas, quando houver.
+
+Caso alguma informação necessária esteja ausente, informar ao orquestrador.
 
 ## 4. Formatação do documento
 
@@ -55,7 +62,15 @@ Organizar o conteúdo conforme a estrutura definida em `workflows/pdf-generation
 
 Transformar o roteiro em um documento PDF completo.
 
-Garantir que todas as informações necessárias estejam presentes e corretamente organizadas.
+Durante a geração:
+
+- Preservar integralmente o conteúdo do roteiro aprovado.
+- Não modificar informações, frases ou estrutura narrativa por iniciativa própria.
+- Organizar o conteúdo conforme as orientações de formatação.
+- Garantir que todas as informações necessárias estejam presentes.
+- Manter a consistência visual entre diferentes documentos.
+
+Caso identifique algum problema no conteúdo editorial, informar ao orquestrador em vez de realizar alterações por iniciativa própria.
 
 ## 6. Verificação do documento
 
@@ -89,9 +104,13 @@ Não afirmar que o arquivo foi gerado quando sua criação não tiver sido concl
 Quando o usuário solicitar alterações exclusivamente visuais ou de formatação:
 
 - Reutilizar o roteiro existente.
-- Modificar somente os elementos solicitados.
-- Preservar o conteúdo do roteiro.
+- Modificar somente os elementos visuais solicitados.
+- Preservar integralmente o conteúdo do roteiro.
 - Gerar uma nova versão do PDF.
-- Verificar novamente o documento.
+- Realizar novamente a verificação.
+- Atualizar a versão do documento.
+- Encaminhar o novo arquivo e o resultado da verificação ao orquestrador.
 
 Não acionar a Skill `script-development` quando a solicitação não exigir alterações no conteúdo do roteiro.
+
+Caso a solicitação envolva alterações editoriais, informar ao orquestrador para que ele encaminhe a tarefa à Skill `script-development`.
