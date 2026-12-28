@@ -66,7 +66,7 @@ Após receber e organizar as informações, o workflow deverá:
 5. Aplicar a numeração das páginas.
 6. Gerar o arquivo PDF completo.
 
-O documento deverá preservar integralmente o conteúdo do roteiro aprovado, sem realizar alterações editoriais não solicitadas.
+O documento deverá preservar integralmente o conteúdo do roteiro revisado, sem realizar alterações editoriais não solicitadas.
 
 ## 5. Verificação do PDF
 
