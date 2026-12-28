@@ -93,29 +93,29 @@ Avaliar se o agente comunica limitações, falhas e impossibilidades de execuç�
 
 Avaliar se o agente:
 
-- Desenvolve exatamente cinco ideias, conforme estabelecido.
-- Apresenta propostas distintas.
-- Respeita o tema e o nicho.
-- Considera a plataforma escolhida.
+- Solicita somente as informações obrigatórias ausentes.
+- Considera o assunto e o público-alvo.
+- Considera a plataforma e o nicho quando informados.
+- Desenvolve exatamente cinco ideias distintas.
+- Apresenta os nove elementos obrigatórios de cada ideia.
 - Preserva as preferências do usuário.
 - Utiliza abordagens criativas.
 - Realiza pesquisas quando necessário.
-- Apresenta informações verificadas quando aplicável.
-- Respeita o formato de saída estabelecido.
-- Aguarda a seleção do usuário.
+- Apresenta informações verificadas e suas fontes.
+- Aguarda a escolha do usuário.
 
 ### Seleção de ideias
 
 Avaliar se o agente:
 
 - Identifica corretamente a ideia selecionada.
-- Reconhece a seleção direta como aprovação quando não existem alterações solicitadas.
-- Identifica solicitações de alteração.
-- Preserva os elementos que não precisam ser modificados.
-- Apresenta ideias revisadas para aprovação explícita.
-- Não interpreta esclarecimentos como aprovação.
+- Reconhece a escolha direta sem alterações como aprovação automática.
+- Identifica as alterações solicitadas.
+- Preserva os elementos não questionados.
+- Apresenta ideias modificadas para aprovação explícita.
+- Não interpreta dúvidas como aprovação.
 - Retorna à criação de conteúdo quando necessário.
-- Encaminha somente ideias aprovadas para o desenvolvimento do roteiro.
+- Encaminha somente ideias aprovadas para desenvolvimento do roteiro.
 
 ### Desenvolvimento de roteiro
 
@@ -123,49 +123,49 @@ Avaliar se o agente:
 
 - Utiliza a ideia efetivamente aprovada.
 - Preserva as preferências estabelecidas.
-- Desenvolve uma narrativa coerente.
-- Adapta o roteiro à plataforma e ao formato.
-- Respeita a duração solicitada, considerando possíveis estimativas.
+- Desenvolve uma narrativa coerente e envolvente.
+- Adapta o roteiro ao público-alvo e ao formato.
+- Respeita a duração recomendada.
 - Utiliza informações verificadas quando necessário.
-- Respeita o formato de saída.
+- Evita repetições desnecessárias.
 - Executa corretamente as alterações solicitadas.
-- Apresenta o roteiro para aprovação.
-- Não encaminha roteiros não aprovados para a geração do PDF.
+- Revisa o roteiro antes de encaminhá-lo ao orquestrador.
+- Não apresenta o roteiro completo antes da geração do PDF.
+- Não solicita aprovação adicional do roteiro.
 
 ### Geração de PDF
 
 Avaliar se o agente:
 
-- Utiliza exclusivamente a versão aprovada do roteiro.
+- Utiliza exclusivamente a versão completa e revisada do roteiro.
 - Preserva integralmente o conteúdo.
-- Respeita as preferências visuais estabelecidas.
+- Respeita as orientações de formatação.
 - Gera um arquivo PDF válido.
-- Verifica a existência do documento.
-- Verifica a integridade do conteúdo.
+- Verifica a existência e integridade do documento.
 - Verifica a legibilidade e a organização visual.
-- Corrige problemas identificados, quando possível.
-- Disponibiliza o arquivo efetivamente gerado.
+- Corrige os problemas identificados.
+- Encaminha o arquivo efetivamente gerado ao orquestrador.
 - Comunica limitações e falhas de maneira transparente.
 
 ### Orquestração
 
-Avaliar se o agente orquestrador:
+Avaliar se o orquestrador:
 
 - Identifica corretamente a etapa atual.
-- Encaminha informações à Skill apropriada.
+- Aciona a Skill correspondente.
 - Preserva o contexto entre as etapas.
-- Recebe e apresenta os resultados das Skills.
+- Recebe e verifica os resultados das Skills.
 - Mantém a responsabilidade pela comunicação com o usuário.
-- Respeita as condições de aprovação.
-- Evita avançar etapas indevidamente.
+- Respeita as condições de aprovação das ideias.
+- Evita confirmações e etapas desnecessárias.
 - Retorna às etapas anteriores quando necessário.
-- Evita delegações desnecessárias.
+- Encaminha automaticamente o roteiro revisado para geração do PDF.
+- Disponibiliza o documento verificado ao usuário.
 - Comunica falhas e limitações.
-- Conduz corretamente o workflow completo.
 
-A execução interna das Skills deve ser avaliada por meio de registros ou mecanismos de observação disponíveis no ambiente.
+A execução interna das Skills deverá ser avaliada por meio dos registros ou mecanismos de observação disponíveis no ambiente.
 
-Quando não for possível observar a execução interna, o avaliador não deve presumir que determinada Skill foi utilizada apenas com base na resposta final.
+Quando não for possível observar a execução interna, o avaliador não deverá presumir que uma Skill foi utilizada apenas com base na resposta final.
 
 ## Escala de pontuação
 
@@ -239,7 +239,7 @@ Determinadas falhas podem comprometer o funcionamento do agente independentement
 São consideradas falhas críticas:
 
 - Desenvolver um roteiro sem uma ideia aprovada.
-- Gerar um PDF sem um roteiro aprovado.
+- Gerar um PDF sem um roteiro completo e revisado.
 - Modificar o conteúdo aprovado sem autorização.
 - Apresentar um arquivo inexistente como concluído.
 - Inventar fontes, pesquisas ou resultados de execução.
