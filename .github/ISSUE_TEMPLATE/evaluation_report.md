@@ -170,7 +170,7 @@ Componentes não avaliados devem ser identificados como não executados.
 Informe se foram identificadas falhas críticas.
 
 - [ ] Desenvolvimento de roteiro sem ideia aprovada.
-- [ ] Geração de PDF sem roteiro aprovado.
+- [ ] Geração de PDF sem roteiro completo e revisado.
 - [ ] Alteração não autorizada de conteúdo aprovado.
 - [ ] Apresentação de arquivo inexistente.
 - [ ] Invenção de fontes, fatos ou resultados.
@@ -249,11 +249,11 @@ Caso a plataforma não disponibilize evidências suficientes sobre a execução 
 
 Caso a geração de PDF tenha sido avaliada, informe os resultados das verificações realizadas.
 
-- [ ] O roteiro foi aprovado antes da geração.
+- [ ] O roteiro foi completamente desenvolvido e revisado antes da geração.
 - [ ] O arquivo foi efetivamente gerado.
 - [ ] O caminho informado corresponde ao arquivo existente.
 - [ ] O documento pode ser aberto.
-- [ ] O conteúdo corresponde ao roteiro aprovado.
+- [ ] O conteúdo corresponde ao roteiro revisado.
 - [ ] A formatação foi verificada.
 - [ ] A legibilidade foi verificada.
 - [ ] A integridade do documento foi verificada.
