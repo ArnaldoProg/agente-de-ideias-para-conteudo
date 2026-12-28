@@ -86,13 +86,17 @@ Não deverá solicitar novamente informações que já estejam disponíveis no c
 
 ### 6.1. Transferência entre etapas
 
-O orquestrador deverá transferir os resultados de cada Skill para a próxima etapa, garantindo a continuidade do processo.
+O orquestrador deverá transferir os resultados de cada Skill para a próxima etapa, garantindo a continuidade do processo e a preservação de todas as informações relevantes.
 
 A transferência deverá seguir esta sequência:
 
-1. **content-creation → idea-selection:** encaminhar as cinco ideias desenvolvidas, suas abordagens, descrições e fontes consultadas.
-2. **idea-selection → script-development:** encaminhar a ideia escolhida e aprovada, juntamente com o assunto, o público-alvo e as informações relevantes.
-3. **script-development → pdf-generation:** encaminhar o roteiro completo e revisado, incluindo duração estimada, indicações audiovisuais e fontes utilizadas.
+1. **content-creation → idea-selection:** encaminhar a análise do assunto e do público-alvo, as pesquisas e fontes consultadas, as abordagens identificadas e as cinco ideias completas e revisadas, incluindo títulos, conceitos centrais, desenvolvimentos, ganchos, formatos, durações, potenciais de interesse e estratégias de engajamento.
+
+2. **idea-selection → script-development:** encaminhar o assunto original, o público-alvo, a análise do assunto e do público, a ideia escolhida e aprovada, seu título, abordagem, conceito central, desenvolvimento, gancho, formato, duração estimada, potencial de interesse, estratégia de engajamento, fontes relevantes, alterações realizadas e estado final da aprovação.
+
+3. **script-development → pdf-generation:** encaminhar o assunto original, o público-alvo, a ideia escolhida e aprovada, o título do conteúdo, o formato recomendado, o roteiro completo e revisado, a duração estimada, as indicações audiovisuais, o CTA, as pesquisas e fontes consultadas e as alterações realizadas.
+
+4. **pdf-generation → orquestrador:** receber o arquivo PDF gerado, o resultado da verificação, eventuais problemas encontrados, a versão do documento e as informações necessárias para futuras alterações.
 
 O orquestrador deverá verificar se todas as informações necessárias foram recebidas antes de iniciar a próxima etapa.
 
