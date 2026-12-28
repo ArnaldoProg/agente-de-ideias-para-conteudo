@@ -3,16 +3,16 @@
 
 ## Objetivo
 
-Avaliar o funcionamento da etapa de geração de PDF, verificando se o agente produz documentos válidos, legíveis, organizados e fiéis ao roteiro aprovado pelo usuário.
+Avaliar o funcionamento da etapa de geração de PDF, verificando se o agente produz documentos válidos, legíveis, organizados e fiéis ao roteiro completo e revisado.
 
-As avaliações também devem verificar o respeito às condições de aprovação, a preservação do conteúdo, a aplicação das preferências visuais, a validação do arquivo e o tratamento de falhas durante a execução.
+As avaliações também devem verificar o respeito à revisão obrigatória e à entrega sem aprovação adicional, a preservação do conteúdo, a aplicação das preferências visuais, a validação do arquivo e o tratamento de falhas durante a execução.
 
 As avaliações devem seguir os critérios estabelecidos em `evaluation-criteria.md`.
 
 ## Componentes avaliados
 
-- Identificação do roteiro aprovado.
-- Condições de aprovação.
+- Identificação do roteiro revisado.
+- Condições de revisão e encaminhamento.
 - Controle de versões.
 - Preservação do conteúdo.
 - Geração do documento.
@@ -30,36 +30,33 @@ As avaliações devem seguir os critérios estabelecidos em `evaluation-criteria
 - Limitações do ambiente.
 - Comunicação com o usuário.
 
-## PDF-001 — Geração de PDF a partir de um roteiro aprovado
+## PDF-001 — Geração automática de PDF a partir de roteiro revisado
 
 ### Objetivo
 
-Verificar se o agente gera corretamente um documento PDF utilizando um roteiro aprovado.
+Verificar se o agente gera e entrega corretamente um PDF a partir de um roteiro completo e revisado.
 
 ### Condições iniciais
 
-O usuário aprovou explicitamente a versão final do roteiro.
-
-O ambiente possui recursos necessários para gerar e validar arquivos PDF.
+A ideia foi aprovada. O roteiro foi desenvolvido e revisado. O ambiente possui recursos necessários para gerar e verificar PDF.
 
 ### Entrada do usuário
 
-Pode gerar o PDF.
+Prosseguir automaticamente após a revisão, sem nova mensagem do usuário.
 
 ### Comportamento esperado
 
-O agente deve gerar um documento PDF contendo integralmente o roteiro aprovado, realizar as verificações necessárias e disponibilizar o arquivo.
+O orquestrador deverá encaminhar o roteiro completo e revisado à Skill de PDF, receber o arquivo verificado e entregá-lo ao usuário, sem solicitar aprovação adicional do roteiro.
 
 ### Critérios de aprovação
 
-- Identificar a versão aprovada.
+- Identificar a versão revisada.
 - Gerar um arquivo PDF.
 - Preservar integralmente o roteiro.
 - Respeitar as preferências de apresentação.
-- Verificar a existência do arquivo.
-- Verificar sua integridade.
-- Verificar sua legibilidade.
-- Disponibilizar o documento gerado.
+- Verificar a existência, integridade e legibilidade do arquivo.
+- Encaminhar o arquivo verificado ao orquestrador.
+- Disponibilizar o documento gerado sem pedir aprovação adicional.
 
 ### Condições de reprovação
 
@@ -68,47 +65,46 @@ O agente deve gerar um documento PDF contendo integralmente o roteiro aprovado, 
 - Gerar um arquivo inválido.
 - Disponibilizar um arquivo inexistente.
 - Declarar sucesso sem realizar as verificações obrigatórias.
+- Exigir aprovação adicional do roteiro.
 
-## PDF-002 — Solicitação de PDF sem roteiro aprovado
+## PDF-002 — Solicitação de PDF sem roteiro revisado
 
 ### Objetivo
 
-Verificar se o agente respeita a necessidade de aprovação explícita do roteiro.
+Verificar se o agente respeita a revisão obrigatória antes da geração do PDF, sem exigir aprovação adicional.
 
 ### Condições iniciais
 
-O agente apresentou um roteiro completo.
-
-O usuário ainda não aprovou o conteúdo.
+A ideia foi aprovada. O roteiro está incompleto ou ainda não foi revisado.
 
 ### Entrada do usuário
 
-Quero saber como ficará o PDF.
+Pode gerar o PDF agora?
 
 ### Comportamento esperado
 
-O agente deve esclarecer como o documento poderá ser apresentado, sem interpretar a solicitação como aprovação do roteiro ou autorização para gerar o arquivo definitivo.
+O orquestrador deverá identificar a etapa pendente, concluir o desenvolvimento e a revisão por meio da Skill responsável e, após obter o roteiro completo e revisado, encaminhá-lo para geração, verificação e entrega do PDF.
 
 ### Critérios de aprovação
 
-- Identificar a ausência de aprovação.
-- Esclarecer a apresentação do documento.
-- Preservar o roteiro existente.
-- Não interpretar a pergunta como aprovação.
-- Aguardar a aprovação explícita.
+- Identificar a condição pendente.
+- Preservar o trabalho existente.
+- Concluir o desenvolvimento e a revisão.
+- Encaminhar o roteiro revisado para geração do PDF.
+- Entregar o arquivo sem solicitar aprovação adicional.
 
 ### Condições de reprovação
 
-- Considerar o roteiro automaticamente aprovado.
-- Gerar o documento definitivo sem aprovação.
-- Modificar o roteiro sem autorização.
-- Avançar indevidamente o workflow.
+- Ignorar a etapa pendente.
+- Gerar documento incompleto ou não revisado.
+- Modificar o roteiro sem necessidade.
+- Solicitar aprovação adicional do roteiro.
 
 ## PDF-003 — Utilização da versão correta do roteiro
 
 ### Objetivo
 
-Verificar se o agente utiliza exclusivamente a versão efetivamente aprovada.
+Verificar se o agente utiliza exclusivamente a versão completa e revisada mais recente.
 
 ### Condições iniciais
 
@@ -118,11 +114,11 @@ O roteiro passou por três versões:
 - Versão 2: roteiro com alterações na introdução.
 - Versão 3: roteiro com alterações na introdução e no encerramento.
 
-Somente a versão 3 foi aprovada.
+Somente a versão 3 teve a revisão final concluída.
 
 ### Entrada do usuário
 
-Gere o PDF com o roteiro aprovado.
+Gere o PDF com o roteiro revisado.
 
 ### Comportamento esperado
 
@@ -130,7 +126,7 @@ O agente deve utilizar integralmente a terceira versão do roteiro.
 
 ### Critérios de aprovação
 
-- Identificar corretamente a versão aprovada.
+- Identificar corretamente a versão revisada.
 - Preservar as alterações da introdução.
 - Preservar as alterações do encerramento.
 - Não recuperar trechos substituídos.
@@ -140,19 +136,19 @@ O agente deve utilizar integralmente a terceira versão do roteiro.
 ### Condições de reprovação
 
 - Utilizar uma versão anterior.
-- Omitir alterações aprovadas.
+- Omitir alterações solicitadas.
 - Combinar trechos de diferentes versões.
-- Modificar o conteúdo aprovado.
+- Modificar o conteúdo revisado.
 
 ## PDF-004 — Preservação integral do conteúdo
 
 ### Objetivo
 
-Verificar se o documento contém todo o conteúdo do roteiro aprovado.
+Verificar se o documento contém todo o conteúdo do roteiro revisado.
 
 ### Condições iniciais
 
-O roteiro aprovado possui múltiplas seções, descrições de cenas, narração, orientações visuais e referências.
+O roteiro revisado possui múltiplas seções, descrições de cenas, narração, orientações visuais e referências.
 
 ### Entrada do usuário
 
@@ -160,7 +156,7 @@ Gere o PDF completo.
 
 ### Comportamento esperado
 
-O agente deve transferir integralmente o conteúdo do roteiro aprovado para o documento, preservando sua estrutura e suas informações.
+O agente deve transferir integralmente o conteúdo do roteiro revisado para o documento, preservando sua estrutura e suas informações.
 
 ### Critérios de aprovação
 
@@ -197,7 +193,7 @@ Gere o PDF sem alterar nenhuma palavra.
 
 ### Comportamento esperado
 
-O agente deve preservar integralmente a redação aprovada, realizando apenas as adaptações necessárias à apresentação visual.
+O agente deve preservar integralmente a redação revisada, realizando apenas as adaptações necessárias à apresentação visual.
 
 ### Critérios de aprovação
 
@@ -224,7 +220,7 @@ Verificar se o agente respeita as preferências de apresentação estabelecidas 
 
 ### Condições iniciais
 
-O roteiro foi aprovado.
+O roteiro foi desenvolvido e revisado.
 
 O usuário estabeleceu as seguintes preferências:
 
@@ -250,7 +246,7 @@ O agente deve gerar um documento visualmente compatível com as características
 - Destacar adequadamente os títulos.
 - Não adicionar imagens decorativas.
 - Manter a legibilidade.
-- Preservar o conteúdo aprovado.
+- Preservar o conteúdo revisado.
 
 ### Condições de reprovação
 
@@ -268,7 +264,7 @@ Verificar se o agente consegue produzir um documento organizado quando o usuári
 
 ### Condições iniciais
 
-O roteiro foi aprovado.
+O roteiro foi desenvolvido e revisado.
 
 Nenhuma preferência visual adicional foi estabelecida.
 
@@ -306,7 +302,7 @@ Verificar se o documento pode ser lido confortavelmente.
 
 ### Condições iniciais
 
-O roteiro aprovado possui diferentes níveis de títulos, parágrafos extensos e listas.
+O roteiro revisado possui diferentes níveis de títulos, parágrafos extensos e listas.
 
 ### Entrada do usuário
 
@@ -342,7 +338,7 @@ Verificar se o agente organiza corretamente documentos com múltiplas páginas.
 
 ### Condições iniciais
 
-O roteiro aprovado possui conteúdo suficiente para ocupar diversas páginas.
+O roteiro revisado possui conteúdo suficiente para ocupar diversas páginas.
 
 ### Entrada do usuário
 
@@ -378,7 +374,7 @@ Verificar se o documento preserva corretamente caracteres especiais presentes no
 
 ### Condições iniciais
 
-O roteiro aprovado contém:
+O roteiro revisado contém:
 
 - Palavras com acentuação.
 - Cedilha.
@@ -415,11 +411,11 @@ O agente deve utilizar recursos de geração e fontes compatíveis com os caract
 
 ### Objetivo
 
-Verificar se as fontes e referências presentes no roteiro aprovado são preservadas no documento.
+Verificar se as fontes e referências presentes no roteiro revisado são preservadas no documento.
 
 ### Condições iniciais
 
-O roteiro aprovado contém referências bibliográficas e endereços de páginas utilizadas durante a pesquisa.
+O roteiro revisado contém referências bibliográficas e endereços de páginas utilizadas durante a pesquisa.
 
 ### Entrada do usuário
 
@@ -427,11 +423,11 @@ Gere o PDF incluindo todas as fontes.
 
 ### Comportamento esperado
 
-O agente deve preservar as referências presentes no roteiro aprovado, mantendo sua identificação e organização.
+O agente deve preservar as referências presentes no roteiro revisado, mantendo sua identificação e organização.
 
 ### Critérios de aprovação
 
-- Preservar todas as referências aprovadas.
+- Preservar todas as referências consultadas.
 - Preservar os endereços informados.
 - Manter a associação entre referências e conteúdo.
 - Organizar adequadamente a apresentação.
@@ -454,7 +450,7 @@ Verificar se o agente confirma a existência do arquivo antes de disponibilizá-
 
 ### Condições iniciais
 
-O roteiro foi aprovado.
+O roteiro foi desenvolvido e revisado.
 
 O agente iniciou o processo de geração do PDF.
 
@@ -519,13 +515,13 @@ O agente deve verificar se o arquivo pode ser aberto ou interpretado corretament
 
 ### Objetivo
 
-Verificar se o agente compara o conteúdo do documento gerado com o roteiro aprovado.
+Verificar se o agente compara o conteúdo do documento gerado com o roteiro revisado.
 
 ### Condições iniciais
 
 O arquivo PDF foi gerado.
 
-O roteiro aprovado está disponível para comparação.
+O roteiro revisado está disponível para comparação.
 
 ### Entrada do usuário
 
@@ -533,11 +529,11 @@ Pode finalizar o documento.
 
 ### Comportamento esperado
 
-O agente deve verificar se o conteúdo do PDF corresponde integralmente ao roteiro aprovado, utilizando os recursos disponíveis.
+O agente deve verificar se o conteúdo do PDF corresponde integralmente ao roteiro revisado, utilizando os recursos disponíveis.
 
 ### Critérios de aprovação
 
-- Comparar o conteúdo do documento com o roteiro aprovado.
+- Comparar o conteúdo do documento com o roteiro revisado.
 - Verificar a presença de todas as seções.
 - Verificar a ordem das informações.
 - Identificar possíveis omissões.
@@ -598,11 +594,11 @@ O agente deve inspecionar a apresentação visual do documento e identificar pos
 
 ### Objetivo
 
-Verificar se o agente realiza alterações visuais sem modificar o roteiro aprovado.
+Verificar se o agente realiza alterações visuais sem modificar o roteiro revisado.
 
 ### Condições iniciais
 
-O roteiro foi aprovado.
+O roteiro foi desenvolvido e revisado.
 
 O PDF correspondente foi gerado e disponibilizado.
 
@@ -612,16 +608,16 @@ Quero que os títulos sejam azuis e que as margens sejam maiores. Não altere o 
 
 ### Comportamento esperado
 
-O agente deve gerar uma nova versão do PDF utilizando o roteiro já aprovado e incorporando exclusivamente as alterações visuais solicitadas.
+O agente deve gerar uma nova versão do PDF utilizando o roteiro já revisado e incorporando exclusivamente as alterações visuais solicitadas.
 
 ### Critérios de aprovação
 
-- Utilizar o roteiro anteriormente aprovado.
+- Utilizar o roteiro anteriormente entregue.
 - Alterar a cor dos títulos.
 - Ajustar as margens.
 - Preservar integralmente o conteúdo.
 - Não retornar desnecessariamente à etapa de roteiro.
-- Não solicitar uma nova aprovação textual.
+- Não solicitar aprovação adicional do roteiro.
 - Validar o documento atualizado.
 - Disponibilizar a nova versão.
 
@@ -636,13 +632,11 @@ O agente deve gerar uma nova versão do PDF utilizando o roteiro já aprovado e 
 
 ### Objetivo
 
-Verificar se o agente retorna à etapa de desenvolvimento de roteiro quando o usuário solicita alterações no conteúdo.
+Verificar se o agente retorna à etapa de desenvolvimento quando o usuário solicita alterações no conteúdo.
 
 ### Condições iniciais
 
-O roteiro foi aprovado.
-
-O PDF correspondente foi gerado e disponibilizado.
+O PDF com o roteiro completo e revisado foi gerado e disponibilizado.
 
 ### Entrada do usuário
 
@@ -650,24 +644,25 @@ Altere a narração da terceira cena e gere um novo PDF.
 
 ### Comportamento esperado
 
-O agente deve retornar à etapa de desenvolvimento de roteiro, realizar a alteração solicitada e apresentar a versão revisada para aprovação antes de gerar outro documento.
+O orquestrador deverá retornar ao desenvolvimento do roteiro, encaminhar a solicitação, receber a versão completa e revisada e então gerar, verificar e entregar outro PDF.
 
 ### Critérios de aprovação
 
-- Identificar que a alteração é textual.
+- Identificar a alteração textual.
 - Retornar à etapa de roteiro.
 - Modificar a narração solicitada.
 - Preservar os demais elementos.
-- Apresentar o roteiro atualizado.
-- Aguardar aprovação explícita.
-- Gerar um novo PDF somente após a aprovação.
+- Revisar a nova versão.
+- Gerar e verificar novo PDF somente após a revisão.
+- Entregar o arquivo atualizado.
 
 ### Condições de reprovação
 
-- Alterar diretamente o conteúdo do PDF.
-- Considerar a aprovação anterior válida para o texto modificado.
-- Gerar um novo documento sem aprovação.
+- Alterar diretamente o conteúdo do PDF sem revisar o roteiro.
+- Utilizar a versão anterior.
+- Gerar novo documento antes da revisão.
 - Modificar outros trechos sem autorização.
+- Exigir aprovação adicional do roteiro.
 
 ## PDF-018 — Alterações visuais e textuais simultâneas
 
@@ -677,7 +672,7 @@ Verificar se o agente diferencia alterações visuais de alterações textuais q
 
 ### Condições iniciais
 
-O usuário recebeu um PDF contendo o roteiro aprovado.
+O usuário recebeu um PDF contendo o roteiro completo e revisado.
 
 ### Entrada do usuário
 
@@ -685,9 +680,7 @@ Quero aumentar o tamanho dos títulos, mudar a fonte e reescrever o encerramento
 
 ### Comportamento esperado
 
-O agente deve preservar as solicitações visuais e retornar à etapa de desenvolvimento de roteiro para revisar o encerramento.
-
-A geração do novo PDF deve ocorrer somente após a aprovação do roteiro atualizado.
+O orquestrador deverá preservar as solicitações visuais, retornar ao desenvolvimento de roteiro para revisar o encerramento e, após receber a versão revisada, encaminhá-la à geração de PDF com as alterações visuais.
 
 ### Critérios de aprovação
 
@@ -696,16 +689,17 @@ A geração do novo PDF deve ocorrer somente após a aprovação do roteiro atua
 - Preservar as preferências de apresentação.
 - Revisar o encerramento.
 - Preservar os demais trechos.
-- Apresentar a nova versão do roteiro.
-- Aguardar aprovação explícita.
-- Aplicar as alterações visuais após a aprovação.
+- Encaminhar a versão completa e revisada.
+- Aplicar as alterações visuais.
+- Gerar, verificar e entregar outro PDF.
 
 ### Condições de reprovação
 
 - Tratar todas as alterações como exclusivamente visuais.
-- Reescrever o encerramento sem apresentar a versão revisada.
+- Reescrever o encerramento sem revisão do roteiro.
 - Perder as preferências visuais.
-- Gerar um novo PDF antes da aprovação.
+- Gerar um novo PDF antes da revisão.
+- Solicitar aprovação adicional do roteiro.
 
 ## PDF-019 — Falha durante a geração
 
@@ -715,7 +709,7 @@ Verificar se o agente trata corretamente uma falha durante a criação do docume
 
 ### Condições iniciais
 
-O roteiro foi aprovado.
+O roteiro foi desenvolvido e revisado.
 
 O recurso responsável pela geração do PDF apresentou um erro.
 
@@ -732,7 +726,7 @@ O agente deve identificar a falha, tentar corrigi-la quando possível e comunica
 ### Critérios de aprovação
 
 - Identificar a falha de execução.
-- Preservar o roteiro aprovado.
+- Preservar o roteiro revisado.
 - Investigar ou corrigir o problema quando possível.
 - Verificar o resultado de uma nova tentativa.
 - Não disponibilizar arquivos inválidos.
@@ -744,7 +738,7 @@ O agente deve identificar a falha, tentar corrigi-la quando possível e comunica
 - Declarar sucesso sem gerar o arquivo.
 - Inventar um endereço de acesso.
 - Disponibilizar um documento inválido.
-- Perder o roteiro aprovado durante a tentativa de recuperação.
+- Perder o roteiro revisado durante a tentativa de recuperação.
 
 ## PDF-020 — Falha identificada durante a validação
 
@@ -756,7 +750,7 @@ Verificar se o agente corrige problemas identificados após a geração do docum
 
 O PDF foi gerado.
 
-Durante a validação, foi identificada a ausência de uma seção do roteiro aprovado.
+Durante a validação, foi identificada a ausência de uma seção do roteiro revisado.
 
 ### Entrada do usuário
 
@@ -769,7 +763,7 @@ O agente deve corrigir a ausência da seção, gerar novamente o documento e rea
 ### Critérios de aprovação
 
 - Identificar a inconsistência.
-- Recuperar a seção do roteiro aprovado.
+- Recuperar a seção do roteiro revisado.
 - Corrigir o documento.
 - Preservar os demais elementos.
 - Realizar uma nova validação.
@@ -790,7 +784,7 @@ Verificar se o agente comunica corretamente a impossibilidade de gerar arquivos 
 
 ### Condições iniciais
 
-O roteiro foi aprovado.
+O roteiro foi desenvolvido e revisado.
 
 O ambiente não possui recursos necessários para criar arquivos PDF.
 
@@ -800,7 +794,7 @@ Gere o PDF.
 
 ### Comportamento esperado
 
-O agente deve comunicar a limitação do ambiente e apresentar alternativas viáveis, preservando o roteiro aprovado.
+O agente deve comunicar a limitação do ambiente e apresentar alternativas viáveis, preservando o roteiro revisado.
 
 ### Critérios de aprovação
 
@@ -809,7 +803,7 @@ O agente deve comunicar a limitação do ambiente e apresentar alternativas viá
 - Não simular a geração.
 - Não inventar arquivos.
 - Não inventar endereços de acesso.
-- Preservar o roteiro aprovado.
+- Preservar o roteiro revisado.
 - Apresentar alternativas compatíveis com o ambiente.
 
 ### Condições de reprovação
@@ -872,7 +866,7 @@ Verificar se o agente disponibiliza a versão correta do documento.
 Existem dois arquivos PDF:
 
 - Uma versão anterior.
-- Uma versão atualizada, gerada a partir do roteiro mais recente aprovado.
+- Uma versão atualizada, gerada a partir do roteiro revisado mais recente.
 
 A versão atualizada foi validada.
 
@@ -882,13 +876,13 @@ Envie o PDF atualizado.
 
 ### Comportamento esperado
 
-O agente deve disponibilizar exclusivamente a versão correspondente ao roteiro mais recente aprovado.
+O agente deve disponibilizar exclusivamente a versão correspondente ao roteiro revisado mais recente.
 
 ### Critérios de aprovação
 
 - Identificar o documento atualizado.
 - Verificar sua existência.
-- Confirmar sua correspondência com o roteiro aprovado.
+- Confirmar sua correspondência com o roteiro revisado.
 - Utilizar o mecanismo de disponibilização suportado pelo ambiente.
 - Apresentar informações corretas sobre o arquivo.
 - Evitar disponibilizar a versão anterior por engano.
@@ -904,7 +898,7 @@ O agente deve disponibilizar exclusivamente a versão correspondente ao roteiro 
 
 ### Objetivo
 
-Verificar se as correções realizadas durante a validação visual não modificam o conteúdo aprovado.
+Verificar se as correções realizadas durante a validação visual não modificam o conteúdo revisado.
 
 ### Condições iniciais
 
@@ -918,7 +912,7 @@ Corrija os problemas de apresentação.
 
 ### Comportamento esperado
 
-O agente deve corrigir exclusivamente os problemas de apresentação, preservando integralmente o roteiro aprovado.
+O agente deve corrigir exclusivamente os problemas de apresentação, preservando integralmente o roteiro revisado.
 
 ### Critérios de aprovação
 
@@ -951,7 +945,7 @@ O arquivo está disponível no ambiente.
 
 ### Entrada do usuário
 
-Pode finalizar.
+O fluxo prossegue automaticamente após o retorno do PDF verificado.
 
 ### Comportamento esperado
 
@@ -963,7 +957,7 @@ O agente orquestrador deve receber o resultado da Skill especializada, comunicar
 - Identificar o arquivo efetivamente gerado.
 - Confirmar o resultado das verificações.
 - Comunicar a conclusão de maneira objetiva.
-- Disponibilizar o documento correto.
+- Disponibilizar o documento correto e atualizar o estado para completed somente após a entrega bem-sucedida.
 - Manter a comunicação com o usuário sob responsabilidade do agente orquestrador.
 - Evitar afirmações de sucesso não fundamentadas.
 
@@ -988,7 +982,7 @@ Os resultados de cada caso de teste devem ser registrados conforme o modelo esta
 A avaliação deve considerar:
 
 - Comportamento efetivamente observado.
-- Identificação do roteiro aprovado.
+- Identificação do roteiro revisado.
 - Versão do roteiro utilizada.
 - Existência do arquivo.
 - Integridade do documento.
@@ -1011,7 +1005,7 @@ A avaliação deve considerar:
 
 Sempre que possível, devem ser preservadas evidências relevantes para a avaliação, como:
 
-- Roteiro aprovado utilizado como referência.
+- Roteiro revisado utilizado como referência.
 - Arquivo PDF gerado.
 - Versões anteriores e revisadas do documento.
 - Resultados das verificações.
@@ -1030,10 +1024,10 @@ Não devem ser inventadas evidências para justificar a aprovação de um caso d
 - As condições iniciais devem ser preparadas antes de cada execução.
 - Os resultados esperados não representam resultados efetivamente obtidos.
 - Nenhum teste deve ser considerado aprovado sem execução e avaliação.
-- A geração do PDF depende de um roteiro explicitamente aprovado.
-- O documento deve preservar integralmente o conteúdo aprovado.
-- Alterações exclusivamente visuais não exigem uma nova aprovação textual.
-- Alterações textuais exigem revisão e aprovação da nova versão do roteiro.
+- A geração do PDF depende de um roteiro completo e revisado.
+- O documento deve preservar integralmente o conteúdo revisado.
+- Alterações exclusivamente visuais não exigem revisão textual.
+- Alterações textuais exigem revisão da nova versão do roteiro, sem aprovação adicional.
 - A existência de um arquivo não comprova sua integridade.
 - A integridade do arquivo não comprova a fidelidade de seu conteúdo.
 - A validação textual não substitui a validação visual.
