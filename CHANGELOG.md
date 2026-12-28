@@ -26,7 +26,7 @@ O versionamento do projeto seguirá o padrão [Semantic Versioning](https://semv
 - Documento de regras gerais.
 - Documento de formatos de saída.
 - Orientações para preservação do contexto.
-- Condições de aprovação de ideias e roteiros.
+- Condições de aprovação das ideias e revisão dos roteiros.
 - Orientações para pesquisa e integridade das informações.
 - Procedimentos para tratamento de falhas e limitações.
 
