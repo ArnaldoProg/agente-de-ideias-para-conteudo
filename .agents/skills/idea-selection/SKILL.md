@@ -29,12 +29,14 @@ Seguir o processo definido em `workflows/idea-selection.md`.
 
 A Skill deverá:
 
-- Identificar qual das cinco ideias foi escolhida.
-- Permitir alterações solicitadas pelo usuário.
+- Identificar a ideia escolhida pelo usuário, conforme informado pelo orquestrador.
+- Verificar se foram solicitadas alterações.
+- Permitir alterações nos elementos da ideia escolhida.
 - Modificar somente os elementos solicitados.
 - Preservar as características que não foram questionadas.
-- Apresentar a ideia atualizada quando houver alterações.
-- Aguardar a aprovação da versão modificada.
+- Encaminhar a versão atualizada ao orquestrador quando houver alterações.
+- Informar o estado da aprovação da ideia.
+- Aguardar a aprovação explícita do usuário, transmitida pelo orquestrador, quando houver alterações.
 
 ## 4. Aprovação da ideia
 
@@ -47,6 +49,25 @@ Quando houver alterações, a versão modificada deverá ser aprovada pelo usuá
 ## 5. Resultado esperado
 
 Entregar ao `content-agent-orchestrator` a ideia escolhida e aprovada, preservando o contexto e as informações relevantes.
+
+O resultado deverá incluir:
+
+- Assunto original.
+- Público-alvo.
+- Análise do assunto e do público.
+- Ideia escolhida e aprovada.
+- Título.
+- Abordagem.
+- Conceito central.
+- Desenvolvimento da proposta.
+- Gancho.
+- Formato recomendado.
+- Duração ou extensão estimada.
+- Potencial de interesse.
+- Estratégia de engajamento.
+- Fontes e informações relevantes.
+- Alterações realizadas, quando houver.
+- Estado final da aprovação.
 
 O orquestrador será responsável por encaminhar o resultado para a Skill `script-development`.
 
