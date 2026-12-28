@@ -39,7 +39,7 @@ Substitua o número pelo identificador da Issue correspondente.
 - [ ] `CLAUDE.md`
 - [ ] `README.md`
 - [ ] `instructions/`
-- [ ] `workflow/`
+- [ ] `workflows/`
 - [ ] `.agents/`
 - [ ] `.claude/`
 - [ ] `knowledge/`
