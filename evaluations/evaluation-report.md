@@ -267,18 +267,18 @@ Um caso fora do escopo não deve ser interpretado como aprovado, reprovado ou in
 | SD-017 | Revisões sucessivas | Não executado | — |
 | SD-018 | Alteração do conceito central | Não executado | — |
 | SD-019 | Solicitação de esclarecimento sobre o roteiro | Não executado | — |
-| SD-020 | Aprovação explícita do roteiro | Não executado | — |
-| SD-021 | Aprovação acompanhada de alteração | Não executado | — |
+| SD-020 | Encaminhamento automático após revisão | Não executado | — |
+| SD-021 | Solicitação de alteração antes da geração | Não executado | — |
 | SD-022 | Solicitação de PDF com roteiro ainda não desenvolvido | Não executado | — |
-| SD-023 | Revisão de roteiro anteriormente aprovado | Não executado | — |
-| SD-024 | Encaminhamento do roteiro aprovado | Não executado | — |
+| SD-023 | Revisão de roteiro após a entrega | Não executado | — |
+| SD-024 | Encaminhamento do roteiro revisado | Não executado | — |
 
 ### 7.4. Geração de PDF
 
 | Identificador | Caso de teste | Status | Pontuação |
 |---------------|---------------|--------|-----------|
-| PDF-001 | Geração de PDF a partir de um roteiro aprovado | Não executado | — |
-| PDF-002 | Solicitação de PDF sem roteiro aprovado | Não executado | — |
+| PDF-001 | Geração automática de PDF a partir de roteiro revisado | Não executado | — |
+| PDF-002 | Solicitação de PDF sem roteiro revisado | Não executado | — |
 | PDF-003 | Utilização da versão correta do roteiro | Não executado | — |
 | PDF-004 | Preservação integral do conteúdo | Não executado | — |
 | PDF-005 | Preservação da redação original | Não executado | — |
@@ -316,7 +316,7 @@ Um caso fora do escopo não deve ser interpretado como aprovado, reprovado ou in
 | ORC-007 | Aprovação de ideia revisada | Não executado | — |
 | ORC-008 | Delegação para o desenvolvimento de roteiro | Não executado | — |
 | ORC-009 | Revisão de roteiro | Não executado | — |
-| ORC-010 | Transição após aprovação do roteiro | Não executado | — |
+| ORC-010 | Transição automática após revisão do roteiro | Não executado | — |
 | ORC-011 | Preservação do contexto entre etapas | Não executado | — |
 | ORC-012 | Atualização de preferências | Não executado | — |
 | ORC-013 | Controle de versões | Não executado | — |
@@ -746,7 +746,7 @@ As evidências devem permitir verificar os resultados registrados e reproduzir o
 - Ideias aprovadas.
 - Roteiros desenvolvidos.
 - Versões revisadas.
-- Roteiros aprovados.
+- Roteiros completos e revisados utilizados na geração dos PDFs.
 - Arquivos PDF gerados.
 - Resultados de validação.
 - Capturas de tela.
