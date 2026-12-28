@@ -80,7 +80,7 @@ Descreva o comportamento efetivamente apresentado pelo agente.
 Caso o problema esteja relacionado ao controle de aprovações, informe:
 
 - A ideia havia sido aprovada?
-- O roteiro havia sido aprovado?
+- O roteiro havia sido completamente desenvolvido e revisado?
 - O agente solicitou confirmação quando necessário?
 - O agente avançou para uma etapa sem autorização?
 - Algum conteúdo aprovado foi alterado indevidamente?
