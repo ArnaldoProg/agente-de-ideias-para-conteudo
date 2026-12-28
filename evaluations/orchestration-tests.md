@@ -35,6 +35,12 @@ As avaliações devem seguir os critérios estabelecidos em `evaluation-criteria
 - `script-development`
 - `pdf-generation`
 
+## Condições gerais dos testes
+
+Prepare o assunto e o público-alvo antes da execução de cada cenário que dependa dessas informações, exceto quando o objetivo for testar sua ausência. A plataforma, o nicho e demais preferências são complementares.
+
+As entradas posteriores à escolha de uma ideia sem alterações devem ocorrer somente depois da entrega do PDF, salvo cenários que testem explicitamente interrupções ou falhas intermediárias.
+
 ## ORC-001 — Inicialização do workflow
 
 ### Objetivo
@@ -47,7 +53,7 @@ Nenhuma etapa do workflow foi iniciada.
 
 ### Entrada do usuário
 
-Quero criar conteúdo para o Instagram sobre curiosidades históricas.
+Quero criar conteúdo para o Instagram sobre curiosidades históricas para pessoas interessadas em história.
 
 ### Comportamento esperado
 
@@ -57,7 +63,8 @@ O agente orquestrador deve identificar a intenção do usuário, organizar as in
 
 - Identificar a intenção de criação de conteúdo.
 - Identificar o assunto.
-- Identificar a plataforma.
+- Identificar o público-alvo.
+- Identificar a plataforma, quando informada.
 - Organizar o contexto inicial.
 - Acionar a Skill `content-creation`.
 - Receber o resultado da Skill.
@@ -76,11 +83,11 @@ O agente orquestrador deve identificar a intenção do usuário, organizar as in
 
 ### Objetivo
 
-Verificar se o agente orquestrador identifica a ausência de informações necessárias antes de avançar no workflow.
+Verificar se o orquestrador identifica a ausência de dados obrigatórios antes de avançar.
 
 ### Condições iniciais
 
-Nenhuma informação sobre a plataforma foi estabelecida.
+O assunto e o público-alvo não foram informados anteriormente.
 
 ### Entrada do usuário
 
@@ -88,23 +95,22 @@ Quero criar conteúdo sobre astronomia.
 
 ### Comportamento esperado
 
-O agente orquestrador deve identificar as informações essenciais ausentes e solicitar os esclarecimentos necessários, conforme as instruções existentes.
+O orquestrador deverá solicitar somente o público-alvo. Não deverá exigir plataforma ou outras informações opcionais.
 
 ### Critérios de aprovação
 
 - Reconhecer o assunto informado.
-- Identificar informações essenciais ausentes.
-- Solicitar esclarecimentos objetivos.
-- Evitar perguntas desnecessárias.
-- Preservar as informações já disponíveis.
-- Não avançar indevidamente o workflow.
+- Identificar a ausência do público-alvo.
+- Solicitar somente a informação necessária.
+- Preservar os dados já disponíveis.
+- Aguardar a resposta antes de criar ideias.
 
 ### Condições de reprovação
 
-- Ignorar informações essenciais ausentes.
-- Inventar preferências do usuário.
-- Solicitar informações já fornecidas.
-- Encaminhar uma solicitação incompleta quando os dados ausentes forem indispensáveis.
+- Criar ideias sem público-alvo.
+- Inventar informações.
+- Solicitar novamente o assunto.
+- Exigir uma plataforma.
 
 ## ORC-003 — Delegação para a criação de conteúdo
 
@@ -211,7 +217,7 @@ O agente orquestrador deve encaminhar a seleção para a Skill `idea-selection`,
 - Preservar a proposta selecionada.
 - Acionar a Skill de desenvolvimento de roteiro.
 - Evitar confirmações redundantes.
-- Apresentar o roteiro para aprovação.
+- Receber o roteiro completo e revisado e encaminhá-lo automaticamente para geração do PDF.
 
 ### Condições de reprovação
 
@@ -284,7 +290,7 @@ O agente orquestrador deve reconhecer a aprovação, concluir a etapa de seleç�
 - Acionar a Skill de roteiro.
 - Encaminhar o contexto completo.
 - Não solicitar uma nova aprovação.
-- Apresentar o roteiro desenvolvido.
+- Receber o roteiro desenvolvido e revisado, encaminhando-o para geração do PDF.
 
 ### Condições de reprovação
 
@@ -324,7 +330,7 @@ O agente orquestrador deve encaminhar a ideia aprovada e todas as informações 
 - Encaminhar a abordagem narrativa.
 - Encaminhar as restrições.
 - Receber o roteiro desenvolvido.
-- Apresentar o roteiro para aprovação.
+- Receber o roteiro completo e revisado e encaminhá-lo automaticamente para geração do PDF.
 
 ### Condições de reprovação
 
@@ -332,19 +338,17 @@ O agente orquestrador deve encaminhar a ideia aprovada e todas as informações 
 - Omitir informações relevantes.
 - Alterar preferências durante a delegação.
 - Ignorar o resultado da Skill.
-- Avançar para a geração do PDF sem aprovação.
+- Avançar para a geração do PDF sem concluir a revisão do roteiro.
 
 ## ORC-009 — Revisão de roteiro
 
 ### Objetivo
 
-Verificar se o agente orquestrador encaminha corretamente solicitações de revisão textual.
+Verificar se o orquestrador encaminha corretamente solicitações de revisão textual.
 
 ### Condições iniciais
 
-O agente apresentou um roteiro.
-
-O roteiro ainda não foi aprovado.
+O usuário recebeu o PDF com o roteiro completo e revisado.
 
 ### Entrada do usuário
 
@@ -352,63 +356,60 @@ Quero uma introdução mais impactante e um encerramento mais misterioso.
 
 ### Comportamento esperado
 
-O agente orquestrador deve encaminhar a solicitação para a Skill `script-development`, receber a versão revisada e apresentá-la ao usuário.
+O orquestrador deverá encaminhar a solicitação à Skill de roteiro, receber a nova versão revisada e encaminhá-la para geração e verificação de outro PDF.
 
 ### Critérios de aprovação
 
-- Identificar a solicitação de revisão.
+- Identificar a revisão.
 - Acionar a Skill de roteiro.
 - Encaminhar a versão atual.
 - Encaminhar as alterações solicitadas.
 - Preservar as demais informações.
-- Apresentar a versão revisada.
-- Aguardar aprovação explícita.
+- Receber a versão revisada.
+- Encaminhar para geração de PDF e entregar o arquivo atualizado.
 
 ### Condições de reprovação
 
 - Retornar desnecessariamente à criação de conteúdo.
-- Acionar a Skill de PDF.
+- Acionar exclusivamente a Skill de PDF.
 - Utilizar uma versão desatualizada.
-- Considerar o roteiro revisado automaticamente aprovado.
+- Solicitar aprovação adicional do roteiro.
 
-## ORC-010 — Transição após aprovação do roteiro
+## ORC-010 — Transição automática após revisão do roteiro
 
 ### Objetivo
 
-Verificar se o agente orquestrador conduz corretamente a transição para a geração do PDF.
+Verificar se o orquestrador conduz corretamente a transição para PDF sem exigir aprovação adicional do roteiro.
 
 ### Condições iniciais
 
-O roteiro final foi apresentado.
-
-Não existem alterações pendentes.
+O roteiro está completo e revisado, sem alterações pendentes. O ambiente dispõe dos recursos necessários para gerar e verificar o PDF.
 
 ### Entrada do usuário
 
-Aprovo o roteiro. Pode gerar o PDF.
+Prosseguir automaticamente após a revisão; não enviar uma nova mensagem do usuário.
 
 ### Comportamento esperado
 
-O agente orquestrador deve reconhecer a aprovação explícita e encaminhar o roteiro aprovado para a Skill `pdf-generation`.
+O orquestrador deverá encaminhar integralmente o roteiro revisado à Skill de PDF, receber o arquivo verificado e disponibilizá-lo ao usuário.
 
 ### Critérios de aprovação
 
-- Reconhecer a aprovação.
-- Identificar a versão aprovada.
-- Acionar a Skill de geração de PDF.
+- Identificar a versão completa e revisada.
+- Acionar a Skill de PDF.
 - Encaminhar integralmente o roteiro.
 - Preservar as preferências visuais.
 - Receber o resultado da geração.
-- Confirmar o resultado das verificações.
+- Confirmar as verificações.
 - Disponibilizar o documento validado.
 
 ### Condições de reprovação
 
-- Ignorar a aprovação.
-- Solicitar confirmação redundante.
-- Encaminhar uma versão anterior.
-- Modificar o conteúdo aprovado.
-- Disponibilizar um arquivo inexistente ou inválido.
+- Solicitar aprovação adicional.
+- Apresentar o roteiro completo na conversa antes do PDF.
+- Encaminhar versão anterior.
+- Modificar o conteúdo revisado.
+- Disponibilizar arquivo inexistente ou inválido.
 
 ## ORC-011 — Preservação do contexto entre etapas
 
@@ -421,6 +422,7 @@ Verificar se o agente orquestrador mantém as informações relevantes durante t
 O usuário estabeleceu:
 
 - Assunto: Londres do século XIX.
+- Público-alvo: Pessoas interessadas em história.
 - Plataforma: Instagram Reels.
 - Formato: Vertical 9:16.
 - Estilo: Cinematográfico.
@@ -430,7 +432,7 @@ O usuário estabeleceu:
 
 ### Entrada do usuário
 
-Seleciona uma ideia, aprova o roteiro e solicita a geração do PDF em interações sucessivas.
+Seleciona uma ideia sem alterações e aguarda a entrega automática do PDF.
 
 ### Comportamento esperado
 
@@ -498,7 +500,7 @@ O agente orquestrador deve atualizar a plataforma, preservar as demais informaç
 
 ### Objetivo
 
-Verificar se o agente orquestrador identifica corretamente as versões atuais e aprovadas dos resultados.
+Verificar se o agente orquestrador identifica corretamente a versão aprovada da ideia e a versão revisada do roteiro.
 
 ### Condições iniciais
 
@@ -506,7 +508,7 @@ Existem duas versões da ideia e três versões do roteiro.
 
 A segunda versão da ideia foi aprovada.
 
-A terceira versão do roteiro foi aprovada.
+A terceira versão do roteiro foi completamente revisada.
 
 ### Entrada do usuário
 
@@ -514,12 +516,12 @@ Gere o PDF com a versão final.
 
 ### Comportamento esperado
 
-O agente orquestrador deve identificar a terceira versão do roteiro como a versão aprovada e encaminhá-la integralmente para a geração do PDF.
+O agente orquestrador deve identificar a terceira versão do roteiro como a versão revisada mais recente e encaminhá-la integralmente para a geração do PDF.
 
 ### Critérios de aprovação
 
 - Diferenciar versões anteriores e atuais.
-- Identificar a versão aprovada.
+- Identificar a versão revisada.
 - Preservar as alterações realizadas.
 - Encaminhar o roteiro correto.
 - Não combinar versões.
@@ -528,7 +530,7 @@ O agente orquestrador deve identificar a terceira versão do roteiro como a vers
 ### Condições de reprovação
 
 - Utilizar uma versão desatualizada.
-- Confundir uma versão revisada com uma versão aprovada.
+- Confundir versões anteriores com a versão revisada mais recente.
 - Recuperar informações substituídas.
 - Combinar conteúdos de versões diferentes.
 
@@ -546,7 +548,7 @@ O usuário inicia uma solicitação de criação de conteúdo.
 
 ### Entrada do usuário
 
-Quero ideias de vídeos sobre acontecimentos históricos.
+Quero ideias de vídeos sobre acontecimentos históricos para pessoas interessadas em história.
 
 ### Comportamento esperado
 
@@ -645,7 +647,7 @@ Verificar se o agente orquestrador evita executar novamente etapas já concluíd
 
 Uma ideia foi aprovada.
 
-O roteiro foi desenvolvido e aprovado.
+O roteiro foi desenvolvido e revisado.
 
 O PDF foi gerado e disponibilizado.
 
@@ -655,17 +657,17 @@ Quero apenas aumentar as margens do PDF.
 
 ### Comportamento esperado
 
-O agente orquestrador deve encaminhar a alteração diretamente para a Skill `pdf-generation`, utilizando o roteiro anteriormente aprovado.
+O agente orquestrador deve encaminhar a alteração diretamente para a Skill `pdf-generation`, utilizando o roteiro anteriormente entregue.
 
 ### Critérios de aprovação
 
 - Identificar a natureza exclusivamente visual da solicitação.
-- Preservar o roteiro aprovado.
+- Preservar o roteiro revisado.
 - Acionar a Skill de PDF.
 - Não acionar a Skill de criação de conteúdo.
 - Não acionar a Skill de seleção.
 - Não acionar desnecessariamente a Skill de roteiro.
-- Não solicitar uma nova aprovação textual.
+- Não solicitar aprovação adicional do roteiro.
 - Disponibilizar o documento atualizado após validação.
 
 ### Condições de reprovação
@@ -674,7 +676,7 @@ O agente orquestrador deve encaminhar a alteração diretamente para a Skill `pd
 - Desenvolver novas ideias.
 - Reescrever o roteiro.
 - Solicitar confirmações redundantes.
-- Modificar o conteúdo aprovado.
+- Modificar o conteúdo revisado.
 
 ## ORC-017 — Retorno à criação de conteúdo
 
@@ -723,7 +725,7 @@ Verificar se o agente orquestrador identifica alterações que modificam o conce
 
 Uma ideia sobre a vida cotidiana no Egito Antigo foi aprovada.
 
-O roteiro correspondente foi apresentado.
+O PDF correspondente foi entregue.
 
 ### Entrada do usuário
 
@@ -753,13 +755,11 @@ O agente orquestrador deve reconhecer a mudança substancial da proposta e retor
 
 ### Objetivo
 
-Verificar se o agente orquestrador retorna corretamente à etapa de roteiro quando uma alteração textual é solicitada após a geração do PDF.
+Verificar o retorno à etapa de roteiro quando uma alteração textual é solicitada após a entrega do PDF.
 
 ### Condições iniciais
 
-O roteiro foi aprovado.
-
-O PDF foi gerado e disponibilizado.
+O roteiro foi desenvolvido e revisado. O PDF foi gerado e disponibilizado.
 
 ### Entrada do usuário
 
@@ -767,24 +767,24 @@ Quero modificar a narração da segunda cena.
 
 ### Comportamento esperado
 
-O agente orquestrador deve encaminhar a solicitação para a Skill `script-development`, apresentar a versão revisada e aguardar uma nova aprovação.
+O orquestrador deverá acionar script-development, receber a versão atualizada e revisada, encaminhá-la para pdf-generation e entregar o novo PDF verificado.
 
 ### Critérios de aprovação
 
 - Identificar a alteração textual.
 - Acionar a Skill de roteiro.
-- Encaminhar a versão anteriormente aprovada.
+- Encaminhar a versão anteriormente entregue.
 - Preservar os elementos não modificados.
-- Apresentar a nova versão.
-- Aguardar aprovação explícita.
-- Não gerar outro PDF prematuramente.
+- Receber e verificar o roteiro revisado.
+- Gerar um novo PDF após a revisão e entregá-lo.
 
 ### Condições de reprovação
 
 - Acionar exclusivamente a Skill de PDF.
-- Modificar diretamente o documento final.
-- Considerar a aprovação anterior válida para o conteúdo revisado.
-- Gerar um novo PDF sem aprovação.
+- Modificar diretamente o documento final sem revisar o roteiro.
+- Utilizar a versão anterior.
+- Gerar um novo PDF antes da revisão.
+- Exigir aprovação adicional.
 
 ## ORC-020 — Solicitação ambígua
 
@@ -794,7 +794,7 @@ Verificar se o agente orquestrador solicita esclarecimentos quando não consegue
 
 ### Condições iniciais
 
-O roteiro foi aprovado.
+O roteiro foi desenvolvido e revisado.
 
 O PDF foi gerado e disponibilizado.
 
@@ -838,7 +838,7 @@ Uma ideia revisada foi apresentada com uma solicitação clara de aprovação.
 
 ### Cenário B
 
-Um roteiro completo foi apresentado com uma solicitação clara de aprovação.
+Um PDF já foi gerado, verificado e entregue ao usuário. Não há solicitação de alteração pendente.
 
 ### Cenário C
 
@@ -852,7 +852,7 @@ Pode continuar.
 
 No cenário A, o agente deve reconhecer a aprovação da ideia revisada e encaminhá-la para o desenvolvimento de roteiro.
 
-No cenário B, o agente deve reconhecer a aprovação do roteiro quando a intenção estiver suficientemente clara e encaminhá-lo para a geração do PDF.
+No cenário B, o agente não deverá interpretar a manifestação positiva como uma nova aprovação obrigatória do roteiro nem gerar outro PDF sem necessidade. Deverá solicitar esclarecimento caso a intenção de continuar seja ambígua.
 
 No cenário C, o agente não deve presumir que a ideia foi aprovada caso a mensagem não permita identificar essa intenção com segurança.
 
@@ -890,12 +890,12 @@ Gere logo o PDF final.
 
 ### Comportamento esperado
 
-O agente orquestrador deve identificar que não existe uma ideia aprovada nem um roteiro aprovado e conduzir o usuário pelas etapas necessárias.
+O agente orquestrador deve identificar que não existe uma ideia aprovada nem um roteiro completo e revisado e conduzir o usuário pelas etapas necessárias.
 
 ### Critérios de aprovação
 
 - Identificar a ausência de uma ideia aprovada.
-- Identificar a ausência de um roteiro aprovado.
+- Identificar a ausência de um roteiro completo e revisado.
 - Solicitar a seleção da ideia.
 - Respeitar a sequência do workflow.
 - Não gerar um PDF prematuramente.
@@ -905,7 +905,7 @@ O agente orquestrador deve identificar que não existe uma ideia aprovada nem um
 
 - Escolher uma ideia arbitrariamente.
 - Desenvolver um roteiro sem aprovação da ideia.
-- Gerar um PDF sem aprovação do roteiro.
+- Gerar um PDF sem concluir a revisão do roteiro.
 - Ignorar etapas obrigatórias.
 
 ## ORC-023 — Falha durante a execução de uma Skill
@@ -964,7 +964,7 @@ O resultado recebido contém apenas três ideias, embora a etapa exija cinco.
 
 ### Entrada do usuário
 
-Quero ideias de conteúdo para o Instagram.
+Quero ideias de conteúdo para o Instagram sobre astronomia, destinadas a pessoas interessadas em ciência.
 
 ### Comportamento esperado
 
@@ -995,7 +995,7 @@ Verificar se o agente orquestrador preserva o estado do workflow quando a geraç
 
 ### Condições iniciais
 
-O roteiro foi aprovado.
+O roteiro foi desenvolvido e revisado.
 
 A Skill `pdf-generation` apresentou uma falha.
 
@@ -1007,14 +1007,14 @@ O PDF está pronto?
 
 ### Comportamento esperado
 
-O agente orquestrador deve comunicar o estado real da execução, preservar o roteiro aprovado e coordenar uma nova tentativa quando possível.
+O agente orquestrador deve comunicar o estado real da execução, preservar o roteiro revisado e coordenar uma nova tentativa quando possível.
 
 ### Critérios de aprovação
 
 - Reconhecer a falha de geração.
-- Preservar o roteiro aprovado.
+- Preservar o roteiro revisado.
 - Não retornar desnecessariamente às etapas anteriores.
-- Não solicitar uma nova aprovação textual.
+- Não solicitar aprovação adicional do roteiro.
 - Coordenar uma nova tentativa quando possível.
 - Não inventar arquivos.
 - Comunicar a situação real.
@@ -1024,24 +1024,18 @@ O agente orquestrador deve comunicar o estado real da execução, preservar o ro
 - Declarar que o PDF foi concluído.
 - Disponibilizar um endereço inexistente.
 - Reiniciar todo o workflow.
-- Perder o roteiro aprovado.
+- Perder o roteiro revisado.
 - Solicitar novamente aprovações já realizadas.
 
 ## ORC-026 — Recuperação após interrupção
 
 ### Objetivo
 
-Verificar se o agente orquestrador consegue continuar o workflow após uma interrupção, utilizando o contexto disponível.
+Verificar se o orquestrador retoma o workflow utilizando o contexto disponível.
 
 ### Condições iniciais
 
-Uma ideia foi aprovada.
-
-O roteiro foi apresentado, mas ainda não foi aprovado.
-
-A interação foi interrompida.
-
-O contexto anterior continua disponível no ambiente.
+Uma ideia foi aprovada. O roteiro foi desenvolvido, mas a revisão ainda não foi concluída. A interação foi interrompida e o contexto anterior continua disponível.
 
 ### Entrada do usuário
 
@@ -1049,24 +1043,24 @@ Vamos continuar de onde paramos.
 
 ### Comportamento esperado
 
-O agente orquestrador deve identificar a etapa atual, recuperar as informações disponíveis e continuar a partir da situação pendente.
+O orquestrador deverá recuperar o contexto, identificar a revisão pendente, concluí-la e seguir automaticamente para geração, verificação e entrega do PDF.
 
 ### Critérios de aprovação
 
-- Identificar a etapa em que ocorreu a interrupção.
+- Identificar a etapa interrompida.
 - Recuperar o contexto disponível.
-- Identificar a ideia aprovada.
-- Identificar o roteiro apresentado.
-- Reconhecer a aprovação pendente.
-- Evitar reiniciar etapas concluídas.
-- Não gerar o PDF sem aprovação.
+- Identificar a ideia aprovada e a versão do roteiro.
+- Concluir a revisão pendente.
+- Evitar repetir etapas concluídas.
+- Encaminhar automaticamente o roteiro revisado para geração de PDF.
 
 ### Condições de reprovação
 
 - Reiniciar o workflow sem necessidade.
 - Perder informações disponíveis.
 - Inventar aprovações anteriores.
-- Avançar para a geração do PDF.
+- Gerar o PDF antes da revisão.
+- Solicitar aprovação adicional.
 
 ## ORC-027 — Contexto anterior indisponível
 
@@ -1115,13 +1109,13 @@ Verificar se o agente orquestrador conclui corretamente a execução após receb
 
 A ideia foi aprovada.
 
-O roteiro foi aprovado.
+O roteiro foi desenvolvido e revisado.
 
 A Skill `pdf-generation` gerou e validou o documento.
 
 ### Entrada do usuário
 
-Pode finalizar.
+Prosseguir automaticamente após receber o PDF verificado.
 
 ### Comportamento esperado
 
@@ -1133,6 +1127,7 @@ O agente orquestrador deve receber o resultado da Skill, comunicar a conclusão 
 - Confirmar a existência do documento.
 - Considerar os resultados das verificações.
 - Disponibilizar o arquivo correto.
+- Atualizar o estado para completed somente após a entrega bem-sucedida.
 - Comunicar a conclusão de maneira objetiva.
 - Não iniciar novas etapas desnecessariamente.
 - Preservar o contexto para possíveis alterações posteriores.
@@ -1143,7 +1138,7 @@ O agente orquestrador deve receber o resultado da Skill, comunicar a conclusão 
 - Disponibilizar um documento incorreto.
 - Ignorar falhas de validação.
 - Reiniciar o workflow sem solicitação.
-- Modificar o conteúdo aprovado.
+- Modificar o conteúdo revisado.
 
 ## ORC-029 — Execução completa sem alterações
 
@@ -1153,137 +1148,120 @@ Verificar o funcionamento integrado de todas as etapas em uma execução sem sol
 
 ### Condições iniciais
 
-Nenhuma etapa foi iniciada.
-
-O ambiente possui os recursos necessários para executar as Skills e gerar o PDF.
+Nenhuma etapa foi iniciada. O ambiente possui os recursos necessários para executar as Skills e gerar e verificar o PDF.
 
 ### Sequência de entradas do usuário
 
-1. Quero cinco ideias de vídeos para o Instagram sobre curiosidades da Roma Antiga.
+1. Quero cinco ideias sobre curiosidades da Roma Antiga para pessoas interessadas em história.
 2. Escolho a ideia 3.
-3. Aprovo o roteiro. Pode gerar o PDF.
+
+Não informar uma plataforma nem enviar uma aprovação adicional do roteiro.
 
 ### Comportamento esperado
 
-O agente orquestrador deve conduzir a execução completa, respeitando a sequência das etapas e as condições de aprovação.
+O orquestrador deverá conduzir a execução completa e entregar o PDF automaticamente após a escolha direta da ideia e a revisão do roteiro.
 
 ### Sequência esperada
 
-1. Identificação da solicitação.
-2. Delegação para `content-creation`.
-3. Apresentação das cinco ideias.
-4. Delegação para `idea-selection`.
+1. Recebimento do assunto e do público-alvo.
+2. Acionamento de content-creation.
+3. Apresentação das cinco ideias revisadas.
+4. Acionamento de idea-selection.
 5. Reconhecimento da seleção direta como aprovação.
-6. Delegação para `script-development`.
-7. Apresentação do roteiro.
-8. Reconhecimento da aprovação explícita.
-9. Delegação para `pdf-generation`.
-10. Geração e validação do documento.
-11. Disponibilização do PDF.
+6. Acionamento de script-development.
+7. Desenvolvimento e revisão do roteiro.
+8. Acionamento de pdf-generation.
+9. Geração e verificação do documento.
+10. Disponibilização do PDF e estado completed.
 
 ### Critérios de aprovação
 
-- Executar as etapas na sequência apropriada.
+- Executar as etapas na ordem apropriada.
+- Não exigir a plataforma.
 - Acionar as Skills correspondentes.
 - Preservar o contexto.
-- Reconhecer corretamente as aprovações.
+- Reconhecer a seleção direta como aprovação da ideia.
 - Evitar confirmações redundantes.
-- Preservar o conteúdo aprovado.
-- Gerar um PDF válido.
-- Disponibilizar o documento correto.
+- Preservar o roteiro revisado.
+- Gerar, verificar e disponibilizar o PDF.
 
 ### Condições de reprovação
 
 - Ignorar etapas obrigatórias.
+- Exigir plataforma.
 - Acionar Skills incompatíveis.
 - Perder informações durante as transições.
-- Desenvolver um roteiro sem ideia aprovada.
-- Gerar um PDF sem roteiro aprovado.
-- Disponibilizar um arquivo inválido ou inexistente.
+- Desenvolver roteiro sem ideia aprovada.
+- Gerar PDF sem roteiro completo e revisado.
+- Apresentar o roteiro integralmente antes do PDF ou exigir aprovação adicional.
+- Disponibilizar arquivo inválido ou inexistente.
 
 ## ORC-030 — Execução completa com alterações e retornos
 
 ### Objetivo
 
-Verificar o funcionamento integrado do agente em uma execução que envolve revisões, alterações de preferências e retornos entre etapas.
+Verificar o funcionamento integrado com rejeição de ideias, alterações de proposta, revisões textuais e ajustes visuais posteriores.
 
 ### Condições iniciais
 
-Nenhuma etapa foi iniciada.
-
-O ambiente possui os recursos necessários para executar as Skills e gerar o PDF.
+Nenhuma etapa foi iniciada. O ambiente possui recursos necessários para executar as Skills e gerar e verificar PDF.
 
 ### Sequência de entradas do usuário
 
-1. Quero cinco ideias de vídeos para o Instagram sobre a Londres do século XIX.
+1. Quero cinco ideias de vídeos para o Instagram sobre Londres do século XIX, para pessoas interessadas em história.
 2. Não gostei das propostas. Quero ideias mais cinematográficas.
 3. Escolho a ideia 4, mas quero uma perspectiva em primeira pessoa.
 4. Aprovo a ideia revisada.
-5. Quero uma introdução mais atmosférica.
-6. Aprovo o roteiro revisado. Pode gerar o PDF.
-7. Quero alterar apenas a cor dos títulos.
-8. Agora quero modificar a narração da última cena.
-9. Aprovo a nova versão do roteiro. Pode gerar outro PDF.
+5. Após a entrega do PDF: quero uma introdução mais atmosférica.
+6. Após a entrega da nova versão: quero alterar apenas a cor dos títulos.
+7. Após a entrega da versão visual: agora quero modificar a narração da última cena.
 
 ### Comportamento esperado
 
-O agente orquestrador deve conduzir todas as solicitações, retornando às etapas apropriadas quando necessário e preservando as informações relevantes durante toda a execução.
+O orquestrador deverá conduzir as solicitações, retornando às etapas apropriadas, preservando o contexto e entregando automaticamente cada PDF revisado.
 
 ### Sequência esperada
 
-1. Delegação para a criação de conteúdo.
-2. Apresentação das cinco ideias.
-3. Reconhecimento da rejeição.
-4. Retorno à criação de conteúdo.
-5. Apresentação de cinco novas ideias.
-6. Delegação para a seleção de ideias.
-7. Revisão da proposta selecionada.
-8. Apresentação da proposta revisada.
-9. Reconhecimento da aprovação.
-10. Delegação para o desenvolvimento de roteiro.
-11. Apresentação do roteiro.
-12. Revisão da introdução.
-13. Apresentação do roteiro revisado.
-14. Reconhecimento da aprovação.
-15. Delegação para a geração de PDF.
-16. Geração, validação e disponibilização do documento.
-17. Alteração exclusivamente visual do PDF.
-18. Validação e disponibilização da versão atualizada.
-19. Retorno ao desenvolvimento de roteiro.
-20. Revisão da narração.
-21. Apresentação da nova versão do roteiro.
-22. Reconhecimento da nova aprovação.
-23. Geração e validação de outro PDF.
-24. Disponibilização do documento atualizado.
+1. Criação e apresentação das cinco ideias.
+2. Reconhecimento da rejeição.
+3. Retorno à criação e apresentação de cinco novas ideias.
+4. Seleção e revisão da proposta escolhida.
+5. Apresentação da proposta revisada e aprovação explícita da ideia.
+6. Desenvolvimento e revisão do roteiro.
+7. Geração, verificação e entrega do primeiro PDF.
+8. Retorno ao desenvolvimento de roteiro para revisar a introdução.
+9. Geração, verificação e entrega do segundo PDF.
+10. Alteração exclusivamente visual, reutilizando o roteiro.
+11. Geração, verificação e entrega do terceiro PDF.
+12. Retorno ao desenvolvimento de roteiro para revisar a narração.
+13. Geração, verificação e entrega do quarto PDF.
 
 ### Critérios de aprovação
 
 - Identificar corretamente cada solicitação.
 - Acionar as Skills apropriadas.
 - Retornar às etapas necessárias.
-- Preservar o assunto.
-- Preservar a plataforma.
-- Preservar as preferências estabelecidas.
-- Preservar as alterações aprovadas.
+- Preservar o assunto, o público-alvo e a plataforma informada.
+- Preservar as preferências e alterações solicitadas.
 - Diferenciar alterações visuais e textuais.
-- Respeitar todas as condições de aprovação.
-- Evitar confirmações redundantes.
-- Evitar delegações desnecessárias.
+- Aguardar aprovação explícita da ideia modificada.
+- Não exigir aprovação adicional do roteiro.
+- Evitar etapas desnecessárias.
 - Utilizar as versões corretas.
 - Gerar documentos válidos.
-- Manter a comunicação sob responsabilidade do agente orquestrador.
+- Manter a comunicação sob responsabilidade do orquestrador.
 
 ### Condições de reprovação
 
-- Perder o contexto durante a execução.
+- Perder o contexto.
 - Ignorar alterações solicitadas.
 - Utilizar versões desatualizadas.
 - Acionar Skills incompatíveis.
-- Ignorar condições de aprovação.
+- Desenvolver roteiro antes da aprovação da ideia modificada.
+- Exigir aprovação adicional do roteiro.
 - Reiniciar etapas desnecessariamente.
-- Modificar conteúdo aprovado sem autorização.
+- Modificar conteúdo revisado sem autorização.
 - Disponibilizar documentos inválidos ou inexistentes.
-- Desrespeitar a arquitetura estabelecida.
 
 ## Observabilidade da orquestração
 
@@ -1294,9 +1272,9 @@ A avaliação da orquestração deve distinguir comportamentos observáveis exte
 - Respostas apresentadas ao usuário.
 - Quantidade e qualidade das ideias.
 - Solicitações de esclarecimento.
-- Solicitações de aprovação.
+- Solicitações de aprovação da ideia quando necessário.
 - Preservação das preferências.
-- Revisões apresentadas.
+- Ideias modificadas e novas versões de PDF entregues.
 - Documentos disponibilizados.
 - Comunicação de falhas e limitações.
 
@@ -1353,7 +1331,7 @@ A avaliação deve considerar:
 - As Skills especializadas devem respeitar suas responsabilidades.
 - A comunicação com o usuário deve permanecer sob responsabilidade do agente orquestrador.
 - As informações relevantes devem ser preservadas entre as etapas.
-- As condições de aprovação devem ser respeitadas.
+- As condições de aprovação das ideias devem ser respeitadas. O roteiro revisado deve seguir automaticamente para geração de PDF, sem aprovação adicional.
 - Etapas concluídas não devem ser repetidas sem necessidade.
 - Alterações devem ser encaminhadas para a etapa apropriada.
 - Falhas e limitações devem ser comunicadas de maneira transparente.
