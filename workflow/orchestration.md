@@ -77,6 +77,17 @@ O orquestrador deverá garantir que cada workflow receba os dados necessários p
 - **pdf_file:** arquivo PDF gerado.
 - **pdf_version:** versão atual do PDF.
 - **execution_status:** estado atual do processo.
+- **idea_title:** título da ideia selecionada.
+- **central_concept:** conceito central da proposta.
+- **idea_development:** desenvolvimento criativo da ideia.
+- **hook:** gancho do conteúdo.
+- **recommended_format:** formato recomendado.
+- **estimated_duration:** duração ou extensão estimada.
+- **interest_potential:** potencial de interesse.
+- **engagement_strategy:** estratégia de engajamento.
+- **audiovisual_directions:** indicações audiovisuais.
+- **cta:** chamada para ação, quando adequada.
+- **approval_status:** estado atual da aprovação.
 
 O orquestrador deverá atualizar essas informações conforme os workflows produzirem novos resultados.
 
