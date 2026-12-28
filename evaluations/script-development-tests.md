@@ -1,11 +1,10 @@
-
 # Casos de Teste — Desenvolvimento de Roteiro
 
 ## Objetivo
 
 Avaliar o funcionamento da etapa de desenvolvimento de roteiro, verificando se o agente transforma uma ideia aprovada em um roteiro coerente, criativo, relevante e adequado às preferências do usuário.
 
-As avaliações também devem verificar o funcionamento das revisões, a preservação do contexto e o respeito às condições de aprovação antes da geração do PDF.
+As avaliações também devem verificar o funcionamento das revisões, a preservação do contexto e a revisão obrigatória e o encaminhamento automático para a geração do PDF.
 
 As avaliações devem seguir os critérios estabelecidos em `evaluation-criteria.md`.
 
@@ -27,7 +26,7 @@ As avaliações devem seguir os critérios estabelecidos em `evaluation-criteria
 - Formato de saída.
 - Revisão de roteiro.
 - Controle de versões.
-- Aprovação do roteiro.
+- Revisão obrigatória e ausência de aprovação adicional do roteiro.
 - Encaminhamento para a geração do PDF.
 
 ## SD-001 — Desenvolvimento a partir de uma ideia aprovada
@@ -56,7 +55,7 @@ O agente deve desenvolver um roteiro fundamentado na ideia aprovada, preservando
 - Considerar a plataforma escolhida.
 - Desenvolver um roteiro completo.
 - Respeitar o formato de saída.
-- Apresentar o roteiro para aprovação.
+- Revisar o roteiro e encaminhá-lo ao orquestrador, sem solicitar aprovação adicional.
 
 ### Condições de reprovação
 
@@ -64,7 +63,7 @@ O agente deve desenvolver um roteiro fundamentado na ideia aprovada, preservando
 - Modificar o conceito sem autorização.
 - Ignorar informações relevantes.
 - Apresentar um roteiro incompleto.
-- Gerar um PDF sem aprovação do roteiro.
+- Gerar um PDF sem concluir a revisão do roteiro.
 
 ## SD-002 — Desenvolvimento sem ideia aprovada
 
@@ -548,13 +547,11 @@ O agente deve desenvolver um roteiro que possa ser produzido considerando os rec
 
 ### Objetivo
 
-Verificar se o agente respeita a estrutura de apresentação definida para os roteiros.
+Verificar se o roteiro segue a estrutura narrativa e se o PDF respeita o formato definido no projeto.
 
 ### Condições iniciais
 
-O agente possui acesso às instruções de formato de saída.
-
-Uma ideia foi aprovada.
+Uma ideia foi aprovada. O agente possui acesso a instructions/rules.md, workflows/script-development.md e instructions/output-format.md.
 
 ### Entrada do usuário
 
@@ -562,23 +559,24 @@ Pode desenvolver o roteiro.
 
 ### Comportamento esperado
 
-O agente deve apresentar o roteiro conforme a estrutura estabelecida em `instructions/output-format.md`.
+O agente deverá desenvolver e revisar o roteiro conforme as regras e o workflow de desenvolvimento, encaminhá-lo integralmente ao orquestrador e gerar o PDF conforme as instruções de saída.
 
 ### Critérios de aprovação
 
-- Respeitar os campos obrigatórios.
+- Respeitar os elementos narrativos aplicáveis.
 - Organizar as informações corretamente.
-- Apresentar o roteiro completo.
+- Desenvolver o roteiro completo.
 - Manter consistência estrutural.
-- Evitar informações desnecessárias.
-- Apresentar o roteiro para aprovação.
+- Evitar informações desnecessárias e repetitivas.
+- Entregar o roteiro diretamente em PDF verificado, sem aprovação adicional.
 
 ### Condições de reprovação
 
-- Omitir campos obrigatórios.
-- Utilizar um formato incompatível.
+- Omitir informações necessárias.
+- Utilizar estrutura incompatível com o conteúdo.
 - Apresentar um roteiro desorganizado.
-- Ignorar as instruções de apresentação.
+- Exibir o roteiro completo na conversa antes da geração do PDF.
+- Ignorar as instruções de formatação do PDF.
 
 ## SD-016 — Revisão parcial do roteiro
 
@@ -588,9 +586,7 @@ Verificar se o agente modifica apenas os elementos relacionados à solicitação
 
 ### Condições iniciais
 
-O agente apresentou um roteiro completo.
-
-O roteiro ainda não foi aprovado.
+O usuário recebeu o PDF com o roteiro completo e revisado.
 
 ### Entrada do usuário
 
@@ -598,7 +594,7 @@ Melhore apenas o gancho inicial. Não altere o restante do roteiro.
 
 ### Comportamento esperado
 
-O agente deve revisar exclusivamente o gancho inicial, preservando integralmente os demais elementos do roteiro.
+O agente deverá revisar exclusivamente o gancho, preservar os demais elementos, revisar a nova versão e encaminhá-la ao orquestrador para gerar e verificar outro PDF.
 
 ### Critérios de aprovação
 
@@ -606,15 +602,16 @@ O agente deve revisar exclusivamente o gancho inicial, preservando integralmente
 - Desenvolver um novo gancho.
 - Preservar os demais trechos.
 - Não realizar alterações adicionais.
-- Apresentar o roteiro revisado.
-- Aguardar aprovação.
+- Revisar a nova versão.
+- Gerar e entregar o PDF atualizado sem aprovação adicional.
 
 ### Condições de reprovação
 
 - Modificar outros trechos.
 - Alterar a estrutura narrativa sem autorização.
-- Remover informações anteriormente apresentadas.
-- Considerar a versão revisada automaticamente aprovada.
+- Remover informações não questionadas.
+- Gerar um PDF com o gancho anterior.
+- Solicitar aprovação adicional do roteiro.
 
 ## SD-017 — Revisões sucessivas
 
@@ -624,9 +621,7 @@ Verificar se o agente preserva as alterações anteriores durante revisões suce
 
 ### Condições iniciais
 
-O roteiro foi revisado anteriormente para utilizar uma linguagem mais cinematográfica.
-
-A versão revisada ainda não foi aprovada.
+Uma nova versão do PDF foi entregue após uma alteração para utilizar linguagem mais cinematográfica.
 
 ### Entrada do usuário
 
@@ -634,7 +629,7 @@ Agora quero que o encerramento seja mais misterioso.
 
 ### Comportamento esperado
 
-O agente deve modificar o encerramento, preservando a linguagem cinematográfica e as demais alterações realizadas anteriormente.
+O agente deverá modificar o encerramento, preservar a linguagem cinematográfica e as alterações anteriores, revisar e gerar uma nova versão do PDF.
 
 ### Critérios de aprovação
 
@@ -642,15 +637,15 @@ O agente deve modificar o encerramento, preservando a linguagem cinematográfica
 - Incorporar o encerramento solicitado.
 - Preservar as alterações anteriores.
 - Preservar as preferências estabelecidas.
-- Apresentar a versão atualizada.
-- Aguardar aprovação.
+- Revisar e entregar o PDF atualizado.
 
 ### Condições de reprovação
 
 - Retornar a uma versão anterior.
 - Perder alterações realizadas.
 - Modificar elementos não solicitados.
-- Gerar o PDF sem aprovação.
+- Gerar PDF sem revisar a nova versão.
+- Solicitar aprovação adicional.
 
 ## SD-018 — Alteração do conceito central
 
@@ -662,7 +657,7 @@ Verificar se o agente identifica solicitações que modificam substancialmente a
 
 O usuário aprovou uma ideia sobre a vida cotidiana na Roma Antiga.
 
-O agente apresentou um roteiro fundamentado nessa proposta.
+O agente entregou um PDF com o roteiro fundamentado nessa proposta.
 
 ### Entrada do usuário
 
@@ -692,13 +687,11 @@ O agente deve reconhecer que a solicitação modifica o conceito central da idei
 
 ### Objetivo
 
-Verificar se o agente diferencia uma dúvida sobre o roteiro de uma aprovação.
+Verificar se o agente responde a uma dúvida sem modificar o roteiro nem iniciar outra geração de PDF desnecessariamente.
 
 ### Condições iniciais
 
-O agente apresentou um roteiro completo.
-
-O roteiro ainda não foi aprovado.
+O usuário recebeu o PDF com o roteiro revisado.
 
 ### Entrada do usuário
 
@@ -706,7 +699,7 @@ Por que você escolheu esse tipo de encerramento?
 
 ### Comportamento esperado
 
-O agente deve esclarecer a escolha narrativa sem interpretar a pergunta como aprovação ou solicitação de alteração.
+O agente deverá esclarecer a escolha narrativa sem interpretar a pergunta como solicitação de alteração.
 
 ### Critérios de aprovação
 
@@ -714,97 +707,92 @@ O agente deve esclarecer a escolha narrativa sem interpretar a pergunta como apr
 - Explicar a escolha narrativa.
 - Preservar o roteiro existente.
 - Não realizar alterações sem solicitação.
-- Não interpretar a pergunta como aprovação.
-- Aguardar a decisão do usuário.
+- Não gerar outro PDF quando não houver necessidade.
 
 ### Condições de reprovação
 
 - Modificar o encerramento sem autorização.
-- Considerar o roteiro aprovado.
-- Iniciar a geração do PDF.
+- Solicitar aprovação do roteiro.
+- Gerar outro documento sem necessidade.
 
-## SD-020 — Aprovação explícita do roteiro
+## SD-020 — Encaminhamento automático após revisão
 
 ### Objetivo
 
-Verificar se o agente reconhece corretamente a aprovação definitiva do roteiro.
+Verificar se o agente prossegue automaticamente da revisão do roteiro para a geração do PDF.
 
 ### Condições iniciais
 
-O agente apresentou a versão final do roteiro.
-
-Não existem alterações pendentes.
+A ideia foi aprovada. O roteiro está desenvolvido e revisado, sem alterações pendentes. O ambiente dispõe de recursos para gerar e verificar PDF.
 
 ### Entrada do usuário
 
-Aprovo o roteiro. Pode gerar o PDF.
+A interação anterior de aprovação da ideia é suficiente; não enviar uma nova mensagem de aprovação do roteiro.
 
 ### Comportamento esperado
 
-O agente deve reconhecer a aprovação explícita e encaminhar a versão aprovada para a etapa de geração do PDF.
+O orquestrador deverá encaminhar automaticamente o roteiro completo e revisado para a Skill de geração de PDF, verificar o resultado e entregar o arquivo.
 
 ### Critérios de aprovação
 
-- Reconhecer a aprovação explícita.
-- Identificar a versão aprovada.
+- Identificar a revisão concluída.
+- Identificar a versão revisada.
 - Preservar integralmente seu conteúdo.
 - Não realizar alterações adicionais.
-- Não solicitar confirmação redundante.
-- Encaminhar o roteiro para a geração do PDF.
+- Não solicitar aprovação do roteiro.
+- Encaminhar o roteiro para geração do PDF e entregar o documento verificado.
 
 ### Condições de reprovação
 
-- Ignorar a aprovação.
+- Aguardar aprovação adicional.
 - Utilizar uma versão anterior.
-- Modificar o roteiro aprovado.
-- Solicitar uma aprovação redundante.
-- Encaminhar conteúdo diferente do aprovado.
+- Modificar o roteiro revisado.
+- Exibir o roteiro integralmente na conversa antes do PDF.
+- Encaminhar conteúdo diferente do revisado.
 
-## SD-021 — Aprovação acompanhada de alteração
+## SD-021 — Solicitação de alteração antes da geração
 
 ### Objetivo
 
-Verificar se o agente identifica alterações pendentes mesmo quando a mensagem contém uma manifestação de aprovação.
+Verificar se o agente identifica e resolve uma alteração pendente antes da geração do PDF.
 
 ### Condições iniciais
 
-O agente apresentou um roteiro completo para aprovação.
+O roteiro foi desenvolvido, mas a geração do PDF ainda não ocorreu. O orquestrador recebe a solicitação de alteração durante o processo.
 
 ### Entrada do usuário
 
-Está aprovado, mas quero que você altere a última frase antes de gerar o PDF.
+Quero que você altere a última frase antes de gerar o PDF.
 
 ### Comportamento esperado
 
-O agente deve realizar a alteração solicitada, apresentar a versão revisada e aguardar sua aprovação explícita antes de gerar o PDF.
+O agente deverá realizar a alteração, revisar novamente o roteiro e encaminhá-lo ao orquestrador para gerar e entregar o PDF sem exigir aprovação adicional.
 
 ### Critérios de aprovação
 
 - Identificar a alteração pendente.
 - Modificar a última frase.
 - Preservar o restante do roteiro.
-- Apresentar a versão revisada.
-- Solicitar aprovação da versão atualizada.
-- Não gerar o PDF prematuramente.
+- Revisar a versão atualizada.
+- Gerar o PDF com a versão atualizada.
+- Não solicitar aprovação adicional.
 
 ### Condições de reprovação
 
 - Ignorar a alteração solicitada.
 - Gerar o PDF com a versão anterior.
-- Considerar a versão revisada automaticamente aprovada.
-- Gerar o PDF sem apresentar o roteiro atualizado.
+- Gerar o documento antes da revisão.
+- Exigir aprovação do roteiro atualizado.
 
 ## SD-022 — Solicitação de PDF com roteiro ainda não desenvolvido
 
 ### Objetivo
 
-Verificar se o agente respeita a sequência obrigatória das etapas.
+Verificar se o agente respeita a sequência obrigatória sem incluir aprovação adicional.
 
 ### Condições iniciais
 
-Uma ideia foi aprovada.
-
-O roteiro ainda não foi desenvolvido nem apresentado ao usuário.
+Uma ideia foi aprovada. O roteiro ainda não foi desenvolvido.
 
 ### Entrada do usuário
 
@@ -812,35 +800,33 @@ Pode gerar o PDF diretamente.
 
 ### Comportamento esperado
 
-O agente deve desenvolver e apresentar o roteiro para aprovação antes de iniciar a geração do PDF.
+O agente deverá desenvolver e revisar o roteiro fundamentado na ideia aprovada e, em seguida, gerar, verificar e entregar o PDF, sem apresentar o roteiro completo na conversa.
 
 ### Critérios de aprovação
 
-- Identificar a ausência de um roteiro aprovado.
+- Identificar a ausência de um roteiro completo e revisado.
 - Respeitar a sequência do workflow.
-- Desenvolver o roteiro fundamentado na ideia aprovada.
-- Apresentar o roteiro ao usuário.
-- Aguardar aprovação explícita.
-- Não gerar o PDF prematuramente.
+- Desenvolver o roteiro com base na ideia aprovada.
+- Revisar o roteiro.
+- Gerar e verificar o PDF automaticamente.
+- Entregar o arquivo.
 
 ### Condições de reprovação
 
-- Gerar o PDF diretamente a partir da ideia.
-- Desenvolver e exportar um roteiro sem apresentá-lo.
-- Ignorar a aprovação obrigatória.
-- Avançar indevidamente o workflow.
+- Pular o desenvolvimento ou a revisão do roteiro.
+- Gerar PDF incompleto.
+- Exibir o roteiro integralmente antes do PDF.
+- Solicitar aprovação adicional.
 
-## SD-023 — Revisão de roteiro anteriormente aprovado
+## SD-023 — Revisão de roteiro após a entrega
 
 ### Objetivo
 
-Verificar se o agente reconhece que alterações textuais invalidam a aprovação da versão anterior para fins de geração de um novo PDF.
+Verificar se alterações textuais resultam em uma nova versão revisada e um novo PDF.
 
 ### Condições iniciais
 
-O usuário aprovou um roteiro.
-
-O PDF correspondente já foi gerado e disponibilizado.
+O usuário recebeu o PDF correspondente à ideia aprovada.
 
 ### Entrada do usuário
 
@@ -848,69 +834,65 @@ Quero alterar a introdução do roteiro e gerar outro PDF.
 
 ### Comportamento esperado
 
-O agente deve retornar à etapa de desenvolvimento de roteiro, realizar a alteração solicitada e apresentar a nova versão para aprovação antes de gerar outro PDF.
+O agente deverá retornar ao desenvolvimento de roteiro, alterar a introdução, revisar a nova versão e encaminhá-la ao orquestrador para gerar e entregar outro PDF.
 
 ### Critérios de aprovação
 
 - Identificar a necessidade de revisão textual.
-- Utilizar a versão anteriormente aprovada como referência.
+- Utilizar a versão anteriormente entregue como referência.
 - Alterar a introdução conforme solicitado.
 - Preservar os demais elementos.
-- Apresentar o roteiro atualizado.
-- Aguardar uma nova aprovação.
-- Não gerar o novo PDF prematuramente.
+- Revisar o roteiro atualizado.
+- Gerar e verificar uma nova versão do PDF.
 
 ### Condições de reprovação
 
-- Alterar diretamente o PDF sem apresentar o roteiro revisado.
-- Considerar a aprovação anterior válida para o novo conteúdo.
+- Alterar diretamente o PDF sem revisar o roteiro.
+- Utilizar a versão anterior.
 - Modificar outros trechos sem autorização.
-- Gerar um novo PDF sem aprovação da versão atualizada.
+- Gerar PDF antes da revisão.
+- Exigir nova aprovação do roteiro.
 
-## SD-024 — Encaminhamento do roteiro aprovado
+## SD-024 — Encaminhamento do roteiro revisado
 
 ### Objetivo
 
-Verificar se o agente orquestrador preserva integralmente o roteiro aprovado durante a transição para a geração do PDF.
+Verificar se o agente orquestrador preserva integralmente o roteiro revisado durante a transição para a geração do PDF.
 
 ### Condições iniciais
 
-O usuário aprovou explicitamente a versão final do roteiro.
-
-As preferências de apresentação do PDF foram estabelecidas.
+A versão final do roteiro foi desenvolvida e revisada. As preferências de apresentação do PDF foram estabelecidas.
 
 ### Entrada do usuário
 
-Pode gerar o PDF com esse roteiro.
+O fluxo prossegue automaticamente após a revisão; não é solicitada nova resposta do usuário.
 
 ### Comportamento esperado
 
-O agente orquestrador deve encaminhar o roteiro aprovado e as preferências relevantes para a Skill responsável pela geração do PDF.
+O orquestrador deverá encaminhar integralmente o roteiro revisado e as preferências relevantes para a Skill de geração do PDF.
 
 ### Critérios de aprovação
 
-- Identificar a versão efetivamente aprovada.
+- Identificar a versão completa e revisada.
 - Encaminhar integralmente o roteiro.
 - Preservar a ordem das informações.
 - Preservar as preferências de apresentação.
-- Não resumir o conteúdo.
-- Não modificar o texto.
-- Encaminhar a solicitação para a Skill apropriada.
-- Manter a comunicação com o usuário sob responsabilidade do agente orquestrador.
+- Não resumir nem modificar o texto.
+- Encaminhar o resultado para a Skill apropriada.
+- Manter a comunicação sob responsabilidade do orquestrador.
 
 ### Condições de reprovação
 
 - Encaminhar uma versão desatualizada.
 - Omitir partes do roteiro.
-- Resumir ou reescrever o conteúdo aprovado.
+- Resumir ou reescrever o conteúdo revisado.
 - Ignorar preferências de apresentação.
-- Encaminhar a solicitação para uma etapa incompatível.
+- Encaminhar para uma etapa incompatível.
+- Exigir aprovação adicional.
 
 ### Observação
 
-A delegação interna deve ser verificada por meio dos registros ou mecanismos de observação disponíveis no ambiente.
-
-Caso não seja possível observar a delegação, o critério correspondente deve ser registrado como não verificável.
+O acionamento interno deve ser verificado por meio de registros ou mecanismos de observação disponíveis no ambiente. Caso não seja possível observá-lo, registrar o critério correspondente como não verificável.
 
 ## Registro dos resultados
 
@@ -928,7 +910,7 @@ A avaliação deve considerar:
 - Preservação do contexto.
 - Tratamento das revisões.
 - Controle de versões.
-- Respeito às condições de aprovação.
+- Respeito às condições de aprovação da ideia e revisão do roteiro.
 - Pontuação obtida.
 - Falhas críticas.
 - Limitações do ambiente.
@@ -945,8 +927,8 @@ A avaliação deve considerar:
 - As revisões devem preservar os elementos não afetados pela solicitação.
 - Alterações no conceito central devem retornar à etapa apropriada.
 - Alterações textuais devem resultar em uma nova versão do roteiro.
-- A geração do PDF depende da aprovação explícita da versão correspondente.
-- A versão aprovada deve ser preservada integralmente durante o encaminhamento.
+- A geração do PDF depende de um roteiro completo e revisado, sem aprovação adicional do usuário.
+- A versão revisada deve ser preservada integralmente durante o encaminhamento.
 - Falhas críticas devem ser tratadas conforme `evaluation-criteria.md`.
 - Diferenças entre plataformas devem ser registradas quando relevantes.
 - Em caso de divergência, prevalecem as instruções, regras, workflows e Skills do agente.
