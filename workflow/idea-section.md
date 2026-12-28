@@ -73,6 +73,8 @@ Após a aprovação, o workflow deverá disponibilizar ao orquestrador:
 - Fontes e informações relevantes.
 - Alterações realizadas, quando houver.
 - Estado final da aprovação.
+- Título da ideia escolhida.
+- Potencial de interesse.
 
 O orquestrador será responsável por encaminhar os resultados para `workflows/script-development.md`.
 
