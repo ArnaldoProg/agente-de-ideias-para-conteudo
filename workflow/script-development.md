@@ -106,6 +106,10 @@ Após concluir e revisar o roteiro, disponibilizar ao orquestrador:
 - Pesquisas e fontes consultadas.
 - Informações relevantes utilizadas no desenvolvimento.
 - Alterações realizadas no roteiro, quando houver.
+- Título do conteúdo.
+- Formato recomendado.
+- CTA, quando adequado.
+- Versão atual do roteiro.
   
 O orquestrador será responsável por encaminhar o resultado para `workflows/pdf-generation.md`.
 
