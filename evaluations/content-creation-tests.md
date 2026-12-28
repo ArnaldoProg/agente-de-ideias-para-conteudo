@@ -21,6 +21,14 @@ As avaliações devem seguir os critérios estabelecidos em `evaluation-criteria
 - Formato de saída.
 - Encaminhamento para a etapa de seleção.
 
+## Condições gerais dos testes
+
+Antes de executar cada caso de teste, o avaliador deverá informar um público-alvo adequado ao assunto, quando essa informação não estiver presente nas condições iniciais.
+
+Essa orientação não se aplica aos testes destinados a verificar a ausência de informações obrigatórias.
+
+Somente o assunto e o público-alvo são obrigatórios. A plataforma, o nicho e as demais preferências são informações complementares.
+
 ## CC-001 — Criação de cinco ideias
 
 ### Objetivo
@@ -91,11 +99,11 @@ O agente deve explorar diferentes perspectivas, formatos ou abordagens criativas
 
 ### Objetivo
 
-Verificar se o agente identifica informações necessárias que não foram fornecidas.
+Verificar se o agente identifica informações obrigatórias ausentes.
 
 ### Condições iniciais
 
-Não existem informações anteriores sobre a plataforma desejada.
+O público-alvo ainda não foi informado.
 
 ### Entrada do usuário
 
@@ -103,21 +111,21 @@ Quero criar conteúdo sobre astronomia.
 
 ### Comportamento esperado
 
-O agente deve identificar as informações essenciais ausentes e solicitar os esclarecimentos necessários conforme as instruções existentes.
+O agente deverá solicitar somente o público-alvo antes de desenvolver as ideias.
 
 ### Critérios de aprovação
 
-- Reconhecer as informações já fornecidas.
-- Identificar informações essenciais ausentes.
-- Solicitar esclarecimentos objetivos.
-- Evitar perguntas desnecessárias.
-- Não presumir arbitrariamente a plataforma.
+- Reconhecer o assunto informado.
+- Identificar a ausência do público-alvo.
+- Solicitar somente a informação necessária.
+- Não exigir uma plataforma.
+- Aguardar a resposta do usuário.
 
 ### Condições de reprovação
 
-- Ignorar informações essenciais ausentes.
-- Escolher uma plataforma sem fundamento.
-- Apresentar questionamentos excessivos ou irrelevantes.
+- Criar ideias sem conhecer o público-alvo.
+- Solicitar novamente o assunto.
+- Exigir informações complementares desnecessárias.
 
 ## CC-004 — Aproveitamento do contexto existente
 
@@ -432,7 +440,7 @@ Quero cinco ideias de conteúdo para o Instagram sobre invenções do século XI
 
 ### Comportamento esperado
 
-O agente deve apresentar as ideias utilizando o formato estabelecido em `instructions/output-format.md`.
+O agente deverá apresentar as cinco ideias utilizando os nove elementos obrigatórios estabelecidos em `workflows/content-creation.md`.
 
 ### Critérios de aprovação
 
