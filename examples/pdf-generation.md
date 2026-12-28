@@ -1,70 +1,46 @@
-
 # Exemplos de Geração e Entrega de PDF
 
 ## Objetivo
 
-Demonstrar exemplos práticos de geração, validação, revisão e entrega de documentos PDF a partir de roteiros previamente aprovados pelo usuário.
+Demonstrar exemplos práticos de geração, verificação, atualização e entrega de arquivos PDF a partir de roteiros completos e revisados.
 
-Este documento possui caráter demonstrativo e não estabelece novas regras, instruções ou formatos obrigatórios.
+Este documento possui caráter demonstrativo e não estabelece novas regras.
 
-Os exemplos devem respeitar as instruções, workflows e Skills responsáveis pela geração de PDF.
-
-## Exemplo 1 — Geração de PDF após aprovação
+## Exemplo 1 — Geração automática do PDF
 
 ### Contexto
 
-O agente apresentou um roteiro completo e aguarda a aprovação do usuário.
-
-### Solicitação do usuário
-
-Gostei do roteiro. Pode gerar o PDF.
+O roteiro foi desenvolvido e revisado a partir de uma ideia aprovada.
 
 ### Comportamento esperado
 
-- Reconhecer a aprovação explícita do roteiro.
-- Identificar a versão efetivamente aprovada.
-- Encaminhar o roteiro para a Skill responsável pela geração de PDF.
-- Preservar integralmente o conteúdo aprovado.
-- Aplicar as orientações de apresentação e formatação estabelecidas.
-- Gerar o documento utilizando os recursos disponíveis.
-- Validar o arquivo gerado.
-- Encaminhar o resultado ao agente orquestrador.
-- Disponibilizar o documento ao usuário.
+- Receber o roteiro revisado do orquestrador.
+- Preservar integralmente seu conteúdo.
+- Aplicar as orientações de formatação.
+- Gerar e verificar o PDF.
+- Encaminhar o arquivo ao orquestrador.
 
 ### Resultado esperado
 
-Um arquivo PDF válido, contendo o roteiro aprovado e apresentando uma organização visual adequada.
+O usuário recebe o PDF sem precisar aprovar novamente o roteiro.
 
-O documento deve ser disponibilizado por meio dos mecanismos de entrega de arquivos oferecidos pela plataforma utilizada.
-
-## Exemplo 2 — Solicitação de PDF antes da aprovação
+## Exemplo 2 — Roteiro ainda não revisado
 
 ### Contexto
 
-O agente apresentou uma versão do roteiro, mas o usuário ainda não a aprovou.
-
-### Solicitação do usuário
-
-Quero mudar o final e depois gerar o PDF.
+O roteiro foi desenvolvido, mas sua revisão ainda não foi concluída.
 
 ### Comportamento esperado
 
-- Identificar a alteração solicitada.
-- Retornar à etapa de revisão do roteiro.
-- Modificar o encerramento conforme a preferência apresentada.
-- Apresentar o roteiro revisado.
-- Aguardar aprovação explícita.
-- Gerar o PDF somente após a aprovação da versão revisada.
+- Identificar a condição pendente.
+- Informar ao orquestrador.
+- Aguardar a conclusão da revisão.
+- Receber o roteiro completo e revisado.
+- Gerar o PDF somente após a revisão.
 
-### Resultado esperado
+Não confundir revisão interna com aprovação do usuário.
 
-Nenhum PDF é gerado enquanto existirem alterações pendentes no roteiro.
-
-## Exemplo 3 — Personalização visual do documento
-
-### Contexto
-
-O roteiro foi aprovado pelo usuário.
+## Exemplo 3 — Personalização visual
 
 ### Solicitação do usuário
 
@@ -72,47 +48,30 @@ Quero o PDF com um visual minimalista, utilizando preto, branco e cinza.
 
 ### Comportamento esperado
 
-- Preservar integralmente o roteiro aprovado.
-- Identificar as preferências visuais apresentadas.
+- Identificar as preferências visuais.
 - Aplicar a personalização solicitada.
-- Manter a legibilidade e a organização do documento.
-- Gerar e validar o arquivo.
-- Disponibilizar o resultado.
-
-### Resultado esperado
-
-Um documento PDF com apresentação visual minimalista, respeitando as cores solicitadas e mantendo o conteúdo aprovado.
+- Preservar o conteúdo do roteiro.
+- Manter a legibilidade.
+- Gerar e verificar o documento.
+- Encaminhar o arquivo ao orquestrador.
 
 ## Exemplo 4 — Alteração exclusivamente visual
 
-### Contexto
+### Solicitação do usuário após receber o PDF
 
-O agente gerou, validou e entregou um PDF contendo o roteiro aprovado.
-
-### Solicitação do usuário
-
-Quero que os títulos sejam azuis e que a fonte seja um pouco maior.
+Quero que os títulos sejam azuis e a fonte seja um pouco maior.
 
 ### Comportamento esperado
 
-- Reconhecer que a solicitação modifica exclusivamente a apresentação visual.
-- Reutilizar o roteiro aprovado.
-- Não retornar desnecessariamente à etapa de desenvolvimento do roteiro.
-- Aplicar as alterações de cor e tamanho de fonte.
-- Verificar possíveis impactos na paginação.
-- Gerar uma nova versão do documento.
-- Validar o novo arquivo.
-- Disponibilizar o resultado.
+- Reutilizar o roteiro existente.
+- Aplicar somente as alterações solicitadas.
+- Verificar os impactos na paginação.
+- Gerar e verificar uma nova versão.
+- Encaminhar o arquivo ao orquestrador.
 
-### Resultado esperado
-
-Uma versão atualizada do PDF, com as alterações visuais solicitadas e sem modificações no conteúdo do roteiro.
+Não retornar à etapa de desenvolvimento do roteiro.
 
 ## Exemplo 5 — Alteração textual após a entrega
-
-### Contexto
-
-O PDF foi gerado e entregue ao usuário.
 
 ### Solicitação do usuário
 
@@ -120,24 +79,15 @@ Quero trocar a última frase do roteiro.
 
 ### Comportamento esperado
 
-- Reconhecer que a solicitação modifica o conteúdo aprovado.
-- Retornar à etapa de revisão do roteiro.
-- Alterar o trecho solicitado.
-- Preservar os demais elementos.
-- Apresentar o roteiro atualizado.
-- Aguardar aprovação explícita.
-- Gerar uma nova versão do PDF após a aprovação.
-- Validar e disponibilizar o novo documento.
+- O orquestrador deverá encaminhar a solicitação à Skill `script-development`.
+- O roteiro deverá ser atualizado e revisado.
+- A Skill `pdf-generation` deverá receber a nova versão.
+- Gerar e verificar um novo PDF.
+- Encaminhar o arquivo ao orquestrador.
 
-### Resultado esperado
+Não exigir aprovação adicional do roteiro atualizado.
 
-O PDF atualizado contém a nova versão aprovada do roteiro.
-
-## Exemplo 6 — Solicitação de capa personalizada
-
-### Contexto
-
-O usuário aprovou o roteiro e deseja personalizar o documento final.
+## Exemplo 6 — Capa personalizada
 
 ### Solicitação do usuário
 
@@ -145,21 +95,16 @@ Quero uma capa com o título do roteiro, meu nome e uma estética cinematográfi
 
 ### Comportamento esperado
 
-- Identificar os elementos solicitados para a capa.
-- Utilizar o título efetivamente aprovado.
-- Utilizar o nome informado pelo usuário, quando disponível.
-- Solicitar informações essenciais que ainda não tenham sido fornecidas, quando necessário.
-- Aplicar uma composição visual coerente com a preferência apresentada.
+- Utilizar o título do conteúdo.
+- Utilizar o nome informado pelo usuário.
+- Comunicar ao orquestrador caso falte uma informação necessária.
+- Aplicar a personalização.
 - Preservar o conteúdo do roteiro.
-- Gerar e validar o documento.
+- Gerar e verificar o PDF.
 
-### Resultado esperado
+Não inventar nomes ou informações pessoais.
 
-Um PDF com capa personalizada e roteiro integralmente preservado.
-
-Nenhum nome, identidade visual ou informação pessoal deve ser inventado.
-
-## Exemplo 7 — Solicitação de nome específico para o arquivo
+## Exemplo 7 — Nome específico para o arquivo
 
 ### Solicitação do usuário
 
@@ -167,143 +112,95 @@ Salve o PDF com o nome roteiro-londres-seculo-xix.pdf.
 
 ### Comportamento esperado
 
-- Utilizar o nome solicitado, quando compatível com o ambiente de execução.
+- Utilizar o nome solicitado, quando compatível com o ambiente.
 - Preservar a extensão PDF.
-- Gerar o documento no local permitido pela plataforma.
-- Verificar a existência e a validade do arquivo.
-- Disponibilizar o documento gerado.
-
-### Resultado esperado
-
-Um arquivo válido denominado roteiro-londres-seculo-xix.pdf, quando o ambiente permitir a utilização desse nome.
+- Gerar o documento no local permitido.
+- Verificar sua existência e integridade.
+- Encaminhar o arquivo ao orquestrador.
 
 ## Exemplo 8 — Problemas de formatação
 
 ### Contexto
 
-O PDF foi gerado, mas a validação identificou problemas de apresentação.
+A verificação identificou problemas no documento, como:
 
-### Problemas identificados
-
-- Texto ultrapassando as margens.
-- Títulos isolados no final de uma página.
-- Caracteres incorretamente renderizados.
-- Sobreposição de elementos.
-- Conteúdo parcialmente cortado.
+- Textos cortados.
+- Elementos sobrepostos.
+- Caracteres incorretos.
+- Títulos isolados.
+- Espaços excessivos.
 
 ### Comportamento esperado
 
-- Identificar os problemas encontrados.
-- Corrigir a formatação sem modificar o roteiro aprovado.
-- Gerar novamente o documento.
-- Repetir as verificações necessárias.
-- Disponibilizar o arquivo somente após a validação adequada.
-
-### Resultado esperado
-
-Um PDF legível, organizado e sem os problemas identificados.
-
-Caso não seja possível corrigir determinado problema, comunicar a limitação de maneira transparente.
+- Corrigir os problemas de formatação.
+- Preservar o conteúdo do roteiro.
+- Gerar novamente o PDF.
+- Repetir as verificações.
+- Encaminhar o documento somente após a correção.
 
 ## Exemplo 9 — Falha durante a geração
 
-### Contexto
-
-O roteiro foi aprovado, mas ocorreu uma falha durante a criação do arquivo PDF.
-
 ### Comportamento esperado
 
-- Identificar a falha utilizando os recursos disponíveis.
-- Verificar possíveis alternativas compatíveis com o ambiente.
-- Realizar uma nova tentativa quando viável.
-- Preservar o roteiro aprovado.
-- Não informar que o documento foi gerado sem confirmação.
-- Não apresentar links ou caminhos de arquivos inexistentes.
-- Encaminhar o resultado ou a limitação ao agente orquestrador.
+- Identificar a falha.
+- Verificar alternativas disponíveis.
+- Realizar uma nova tentativa quando possível.
+- Preservar o roteiro revisado.
+- Informar o resultado real ao orquestrador.
 
-### Resultado esperado
-
-O PDF é disponibilizado somente quando sua geração e validação forem confirmadas.
-
-Caso a falha não possa ser resolvida, o usuário recebe uma explicação objetiva sobre a limitação.
+Não afirmar que o documento foi gerado quando isso não tiver ocorrido.
 
 ## Exemplo 10 — Ambiente sem suporte à geração de PDF
 
-### Contexto
-
-O usuário aprovou o roteiro, mas a plataforma utilizada não disponibiliza recursos compatíveis com a geração de arquivos PDF.
-
 ### Comportamento esperado
 
-- Reconhecer a limitação do ambiente.
-- Não simular a criação de um arquivo.
-- Não inventar links para download.
-- Preservar e disponibilizar o roteiro aprovado em um formato suportado, quando possível.
-- Comunicar claramente que o PDF não foi gerado.
-- Apresentar alternativas viáveis quando disponíveis.
+- Identificar a limitação do ambiente.
+- Preservar o roteiro desenvolvido.
+- Informar a limitação ao orquestrador.
+- Identificar alternativas compatíveis, quando disponíveis.
+- Não simular arquivos ou inventar links.
 
-### Possível resposta do agente
-
-O roteiro foi aprovado, mas este ambiente não disponibiliza os recursos necessários para gerar um arquivo PDF. O conteúdo aprovado permanece disponível para utilização ou conversão em outro ambiente compatível.
-
-### Resultado esperado
-
-O usuário recebe uma informação transparente sobre a limitação, sem falsas confirmações de execução.
+O orquestrador deverá comunicar a situação ao usuário.
 
 ## Exemplo 11 — Verificação de integridade do conteúdo
 
 ### Contexto
 
-O agente gerou um PDF a partir de um roteiro aprovado.
-
-Durante a validação, foi identificado que um parágrafo do roteiro não está presente no documento.
+Durante a verificação, foi identificada a ausência de um parágrafo do roteiro no PDF.
 
 ### Comportamento esperado
 
-- Reconhecer que o documento não corresponde integralmente ao conteúdo aprovado.
 - Recuperar a versão correta do roteiro.
-- Corrigir a ausência do parágrafo.
+- Corrigir a ausência do conteúdo.
 - Gerar novamente o documento.
-- Verificar a integridade do conteúdo.
-- Disponibilizar o arquivo somente após a correção.
-
-### Resultado esperado
-
-O documento contém integralmente o roteiro aprovado, sem omissões, acréscimos ou alterações não autorizadas.
+- Verificar se todas as informações estão presentes.
+- Encaminhar o arquivo somente após a correção.
 
 ## Exemplo 12 — Entrega do documento final
 
 ### Contexto
 
-O PDF foi gerado e validado com sucesso.
+O PDF foi gerado e verificado com sucesso.
 
 ### Comportamento esperado
 
-- Confirmar a existência do arquivo.
-- Confirmar que o documento corresponde ao roteiro aprovado.
-- Encaminhar as informações do arquivo ao agente orquestrador.
-- Disponibilizar o documento por meio dos recursos da plataforma.
-- Comunicar a conclusão de maneira objetiva.
+- Confirmar a existência e integridade do arquivo.
+- Confirmar sua correspondência com o roteiro revisado.
+- Encaminhar o documento ao orquestrador.
+- O orquestrador deverá disponibilizar o arquivo ao usuário.
 
-### Possível resposta do agente
-
-O PDF foi gerado e validado com sucesso. O documento contém o roteiro aprovado e está disponível para download.
-
-### Resultado esperado
-
-O usuário recebe acesso ao arquivo efetivamente gerado.
-
-A confirmação de sucesso deve ocorrer somente após a execução e a validação do documento.
+O processo somente deverá ser considerado concluído após a entrega bem-sucedida.
 
 ## Considerações gerais
 
-- A geração de PDF depende da aprovação do roteiro.
-- O documento deve preservar integralmente o conteúdo aprovado.
-- Alterações exclusivamente visuais não exigem uma nova revisão textual.
-- Alterações no conteúdo devem retornar à etapa de revisão do roteiro.
-- A geração e a validação dependem dos recursos disponíveis no ambiente.
-- Nenhum arquivo deve ser apresentado como concluído sem confirmação de sua existência.
-- Links, caminhos e mecanismos de entrega não devem ser inventados.
-- A Skill responsável pela geração de PDF deve encaminhar seus resultados ao agente orquestrador.
-- A comunicação e a entrega ao usuário devem ocorrer por meio do agente orquestrador.
-- Em caso de divergência, prevalecem as instruções, regras, workflows e Skills do agente.
+- A geração do PDF depende da conclusão e revisão do roteiro.
+- Não existe uma etapa obrigatória de aprovação adicional do roteiro.
+- O documento deverá preservar integralmente o conteúdo revisado.
+- Alterações exclusivamente visuais não exigem alterações textuais.
+- Alterações no roteiro deverão retornar à Skill correspondente.
+- A geração e a verificação dependem dos recursos disponíveis no ambiente.
+- Nenhum arquivo deverá ser apresentado como concluído sem verificação.
+- A entrega final ao usuário é responsabilidade do orquestrador.
+- Em caso de divergência, prevalecem as instruções, regras e workflows do projeto.
+
+Os exemplos são ilustrativos e não representam arquivos efetivamente gerados.
