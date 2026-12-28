@@ -1,0 +1,15 @@
+
+blank_issues_enabled: true
+
+contact_links:
+  - name: Documentação do projeto
+    url: https://github.com/ArnaldoProg/agente-de-ideias-para-conteudo#readme
+    about: Consulte a documentação, as orientações de instalação e as funcionalidades do agente.
+
+  - name: Guia de contribuição
+    url: https://github.com/ArnaldoProg/agente-de-ideias-para-conteudo/blob/main/CONTRIBUTING.md
+    about: Consulte as orientações antes de contribuir com o projeto.
+
+  - name: Política de segurança
+    url: https://github.com/ArnaldoProg/agente-de-ideias-para-conteudo/security
+    about: Consulte as orientações para comunicar vulnerabilidades de maneira responsável.
