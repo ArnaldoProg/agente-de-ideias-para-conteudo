@@ -43,9 +43,9 @@ O PDF deverá organizar o conteúdo na seguinte sequência:
 
 1. **Capa:** título do conteúdo.
 2. **Informações gerais:** público-alvo, formato recomendado e duração estimada.
-3. **Roteiro completo:** conteúdo dividido em seções organizadas.
+3. **Roteiro completo:** conteúdo dividido em seções organizadas, incluindo gancho, introdução, desenvolvimento, clímax ou revelação e conclusão, quando aplicáveis.
 4. **Indicações audiovisuais:** orientações de cenas e narração, quando aplicáveis.
-5. **CTA:** chamada para ação, quando adequada.
+5. **CTA:** destaque para a chamada para ação, quando adequada, sem duplicar seu conteúdo caso já esteja apresentado no roteiro.
 6. **Referências:** fontes consultadas, quando houver.
 
 O conteúdo deverá ser distribuído de maneira equilibrada, evitando páginas excessivamente vazias ou textos amontoados.
