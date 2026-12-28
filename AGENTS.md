@@ -62,6 +62,22 @@ A documentação não deverá ser considerada limitada aos arquivos atualmente e
 
 O agente deverá analisar os documentos relevantes disponíveis no repositório, incluindo aqueles adicionados posteriormente.
 
+### 4.1. Acionamento do agente de criação de conteúdo
+
+Quando o usuário solicitar a criação de ideias, o desenvolvimento de roteiros ou alterações em conteúdos anteriormente produzidos, o agente deverá acionar a Skill `content-agent-orchestrator`.
+
+A implementação principal está localizada em:
+
+`.agents/skills/content-agent-orchestrator/SKILL.md`
+
+O orquestrador deverá coordenar as Skills especializadas conforme as instruções definidas em `workflows/orchestration.md`.
+
+No Claude Code, deverão ser utilizados os adaptadores correspondentes disponíveis em `.claude/skills/`.
+
+Caso a plataforma não disponibilize um mecanismo de acionamento de Skills, o agente deverá consultar diretamente os arquivos de instruções correspondentes e seguir os workflows estabelecidos.
+
+As solicitações relacionadas à manutenção, documentação ou modificação do próprio repositório não deverão iniciar automaticamente o processo de criação de conteúdo.
+
 ## 5. Regras de modificação
 
 Ao modificar o projeto, o agente deverá:
