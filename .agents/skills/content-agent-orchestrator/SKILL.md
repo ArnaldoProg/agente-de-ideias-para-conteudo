@@ -114,7 +114,18 @@ Deverá identificar quando executar uma tarefa, aguardar o usuário, retomar uma
 
 Quando o usuário solicitar alterações, o orquestrador deverá identificar a etapa afetada e direcionar a solicitação à Skill correspondente.
 
-Deverá preservar os resultados que não foram afetados e evitar reiniciar o processo desnecessariamente.
+Deverá respeitar as seguintes regras:
+
+- **Alterações nas ideias:** retornar a `idea-selection` quando forem ajustes pontuais. Quando exigirem novas pesquisas ou reformulação das abordagens, retornar a `content-creation`.
+- **Troca da ideia escolhida:** retornar a `idea-selection`.
+- **Alterações no roteiro:** retornar a `script-development`.
+- **Alterações exclusivamente visuais ou de formatação:** retornar a `pdf-generation`, reutilizando o roteiro existente.
+
+O orquestrador deverá preservar os resultados que não foram afetados, atualizar somente as informações necessárias e executar novamente as etapas dependentes das alterações.
+
+Não deverá reiniciar o processo desnecessariamente.
+
+Após cada alteração, deverá verificar os resultados antes de prosseguir para a próxima etapa.
 
 ## 9. Tratamento de erros
 
