@@ -6,11 +6,20 @@ O workflow deverá receber do orquestrador:
 
 - Assunto original.
 - Público-alvo.
+- Análise do assunto e do público-alvo.
 - Ideia selecionada e aprovada.
+- Título da ideia.
 - Abordagem definida.
 - Conceito central.
-- Informações e pesquisas anteriores.
-- Alterações solicitadas pelo usuário, quando houver.
+- Desenvolvimento da proposta.
+- Gancho.
+- Formato recomendado.
+- Duração ou extensão estimada.
+- Potencial de interesse.
+- Estratégia de engajamento.
+- Fontes e informações relevantes.
+- Alterações realizadas durante a seleção, quando houver.
+- Estado final da aprovação.
 
 Caso alguma informação necessária esteja ausente, deverá informar ao orquestrador.
 
@@ -85,12 +94,19 @@ Corrigir os problemas identificados antes de considerar o roteiro concluído.
 
 Após concluir e revisar o roteiro, disponibilizar ao orquestrador:
 
-- Roteiro completo e revisado.
+- Assunto original.
+- Público-alvo.
+- Ideia escolhida e aprovada.
+- Título do conteúdo.
+- Formato recomendado.
 - Duração estimada.
+- Roteiro completo e revisado.
 - Indicações audiovisuais, quando aplicáveis.
+- CTA, quando adequado.
 - Pesquisas e fontes consultadas.
 - Informações relevantes utilizadas no desenvolvimento.
-
+- Alterações realizadas no roteiro, quando houver.
+  
 O orquestrador será responsável por encaminhar o resultado para `workflows/pdf-generation.md`.
 
 O roteiro completo não deverá ser apresentado integralmente na conversa antes da geração do PDF.
