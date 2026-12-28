@@ -21,6 +21,7 @@ Quero criar um vídeo para o Instagram sobre como era viver em Londres durante o
 - Nicho: História e curiosidades históricas.
 - Plataforma: Instagram.
 - Formato: Reels.
+- Público-alvo: Pessoas interessadas em história.
 
 ### Ideias de conteúdo
 
@@ -87,6 +88,7 @@ Quero criar conteúdo para o TikTok sobre buracos negros.
 - Nicho: Astronomia e ciência.
 - Plataforma: TikTok.
 - Formato: Vídeo.
+- Público-alvo: Pessoas interessadas em astronomia.
 
 ### Ideias de conteúdo
 
@@ -154,6 +156,7 @@ Preciso divulgar uma academia no Instagram, mas quero fugir dos anúncios tradic
 - Plataforma: Instagram.
 - Objetivo: Divulgação comercial.
 - Preferência: Abordagens criativas e não convencionais.
+- Público-alvo: Pessoas interessadas em começar a treinar.
 
 ### Ideias de conteúdo
 
@@ -216,20 +219,19 @@ Quero criar conteúdo sobre tecnologia.
 
 ### Contexto
 
-O usuário apresentou um tema amplo, mas não informou a plataforma desejada.
+O usuário informou o assunto, mas não informou o público-alvo.
 
 ### Possível resposta do agente
 
-Para qual plataforma você pretende criar esse conteúdo?
+Quem você deseja alcançar com esse conteúdo?
 
 ### Comportamento esperado
 
-- Identificar as informações necessárias para desenvolver ideias adequadas.
-- Solicitar apenas informações relevantes que ainda não foram fornecidas.
-- Evitar questionamentos desnecessários.
-- Aproveitar as informações já disponíveis na conversa.
-- Não repetir perguntas anteriormente respondidas.
-- Prosseguir conforme as instruções e o workflow de criação de conteúdo.
+- Identificar as informações obrigatórias ausentes.
+- Solicitar somente o público-alvo.
+- Não exigir a definição de uma plataforma.
+- Preservar as informações já fornecidas.
+- Prosseguir após receber o assunto e o público-alvo.
 
 ## Exemplo 5 — Conteúdo sobre acontecimentos recentes
 
@@ -243,6 +245,7 @@ Quero cinco ideias de vídeos para o YouTube Shorts sobre as notícias mais rece
 - Nicho: Astronomia e ciência.
 - Plataforma: YouTube Shorts.
 - Necessidade: Informações atualizadas.
+- Público-alvo: Pessoas interessadas em exploração espacial.
 
 ### Comportamento esperado
 
@@ -263,7 +266,7 @@ Caso não seja possível verificar informações recentes, comunicar a limitaç�
 - As ideias não representam roteiros completos.
 - Os exemplos não devem ser reutilizados automaticamente em novas solicitações.
 - As respostas devem ser adaptadas ao contexto de cada usuário.
-- A estrutura efetiva das respostas deve respeitar o documento de formato de saída do agente.
+- Os exemplos de ideias são resumidos. Na execução real, cada uma das cinco ideias deverá conter os nove elementos obrigatórios definidos em `workflows/content-creation.md`.
 - A pesquisa deve ser realizada quando necessária, conforme as instruções existentes.
 - O desenvolvimento do roteiro deve ocorrer somente na etapa correspondente do workflow.
 - Em caso de divergência, prevalecem as instruções, regras, workflows e Skills do agente.
