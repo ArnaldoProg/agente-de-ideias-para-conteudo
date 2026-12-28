@@ -39,7 +39,7 @@ O processo deverá seguir esta ordem:
 2. Utilizar `content-creation` para desenvolver cinco ideias.
 3. Utilizar `idea-selection` para conduzir a escolha do usuário.
 4. Utilizar `script-development` para desenvolver o roteiro aprovado.
-5. Utilizar `pdf-generation` para gerar e entregar o PDF.
+5. Utilizar `pdf-generation` para gerar, verificar e encaminhar o PDF ao orquestrador, que será responsável por disponibilizá-lo ao usuário.
 
 O orquestrador deverá aguardar as respostas e aprovações necessárias antes de avançar.
 
