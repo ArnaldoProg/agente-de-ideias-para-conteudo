@@ -38,7 +38,7 @@ Antes de realizar qualquer alteração, recomenda-se consultar os seguintes docu
 - [Comportamento do agente](instructions/behavior.md)
 - [Regras do agente](instructions/rules.md)
 - [Formato de saída](instructions/output-format.md)
-- [Workflow de orquestração](workflow/orchestration.md)
+- [Workflow de orquestração](workflows/orchestration.md)
 - [Critérios de avaliação](evaluations/evaluation-criteria.md)
 
 Esses documentos apresentam os fundamentos, as responsabilidades, as restrições e os procedimentos estabelecidos pelo projeto.
@@ -52,7 +52,7 @@ As contribuições devem respeitar a organização existente.
 | `.agents/skills/` | Implementações principais das Skills compartilhadas. |
 | `.claude/skills/` | Adaptadores específicos para o Claude Code. |
 | `instructions/` | Instruções, comportamento, regras e formatos de saída. |
-| `workflow/` | Procedimentos de execução e orquestração. |
+| `workflows/` | Procedimentos de execução e orquestração. |
 | `knowledge/` | Base de conhecimento complementar. |
 | `examples/` | Exemplos de utilização e resultados esperados. |
 | `evaluations/` | Critérios, casos de teste e relatórios de avaliação. |
@@ -262,7 +262,7 @@ Alterações que afetem o comportamento geral devem considerar seus impactos sob
 
 ## Contribuições para os workflows
 
-Alterações na pasta `workflow/` devem preservar:
+Alterações na pasta `workflows/` devem preservar:
 
 - A organização das etapas.
 - A responsabilidade do agente orquestrador.
