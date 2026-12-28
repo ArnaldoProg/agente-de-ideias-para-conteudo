@@ -86,10 +86,13 @@ Nenhuma informação relevante deverá ser descartada durante a transferência e
 
 A transferência deverá seguir esta sequência:
 
-1. **content-creation → idea-selection:** cinco ideias completas, abordagens, análises e fontes consultadas.
-2. **idea-selection → script-development:** ideia escolhida e aprovada, assunto, público-alvo e contexto relevante.
-3. **script-development → pdf-generation:** roteiro completo e revisado, duração estimada, indicações audiovisuais e fontes consultadas.
-4. **pdf-generation → orquestrador:** arquivo PDF gerado, resultado da verificação e informações necessárias para sua entrega.
+1. **content-creation → idea-selection:** encaminhar a análise do assunto e do público-alvo, as pesquisas e fontes consultadas, as abordagens identificadas e as cinco ideias completas e revisadas, incluindo títulos, conceitos centrais, desenvolvimentos, ganchos, formatos, durações, potenciais de interesse e estratégias de engajamento.
+
+2. **idea-selection → script-development:** encaminhar o assunto original, o público-alvo, a análise do assunto e do público, a ideia escolhida e aprovada, seu título, abordagem, conceito central, desenvolvimento, gancho, formato, duração estimada, potencial de interesse, estratégia de engajamento, fontes relevantes, alterações realizadas e estado final da aprovação.
+
+3. **script-development → pdf-generation:** encaminhar o assunto original, o público-alvo, a ideia escolhida e aprovada, o título do conteúdo, o formato recomendado, o roteiro completo e revisado, a duração estimada, as indicações audiovisuais, o CTA, as pesquisas e fontes consultadas e as alterações realizadas.
+
+4. **pdf-generation → orquestrador:** receber o arquivo PDF gerado, o resultado da verificação, eventuais problemas encontrados, a versão do documento e as informações necessárias para futuras alterações.
 
 O orquestrador deverá verificar o recebimento dos resultados antes de avançar para a próxima etapa.
 
