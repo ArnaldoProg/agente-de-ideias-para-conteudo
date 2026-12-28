@@ -4,13 +4,17 @@
 
 O workflow deverá receber do orquestrador:
 
-- Assunto do conteúdo.
+- Assunto original.
 - Público-alvo.
 - Ideia escolhida e aprovada.
+- Título do conteúdo.
+- Formato recomendado.
 - Roteiro completo e revisado.
 - Duração estimada.
 - Indicações audiovisuais, quando aplicáveis.
+- CTA, quando adequado.
 - Fontes consultadas, quando houver.
+- Alterações realizadas no roteiro, quando houver.
 
 Caso alguma informação necessária esteja ausente, deverá informar ao orquestrador.
 
