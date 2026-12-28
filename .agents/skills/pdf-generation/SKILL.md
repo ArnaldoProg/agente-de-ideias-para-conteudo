@@ -1,6 +1,6 @@
 ---
 name: pdf-generation
-description: Formata, gera e verifica PDFs de roteiros aprovados. É acionada pelo content-agent-orchestrator durante a etapa de geração do documento.
+description: Formata, gera e verifica PDFs de roteiros revisados. É acionada pelo content-agent-orchestrator durante a etapa de geração do documento.
 ---
 
 # Skill: Geração de PDF
@@ -64,7 +64,7 @@ Transformar o roteiro em um documento PDF completo.
 
 Durante a geração:
 
-- Preservar integralmente o conteúdo do roteiro aprovado.
+- Preservar integralmente o conteúdo do roteiro revisado.
 - Não modificar informações, frases ou estrutura narrativa por iniciativa própria.
 - Organizar o conteúdo conforme as orientações de formatação.
 - Garantir que todas as informações necessárias estejam presentes.
