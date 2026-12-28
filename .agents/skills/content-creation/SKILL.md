@@ -37,11 +37,33 @@ A Skill deverá:
 
 ## 4. Resultado esperado
 
-Entregar cinco ideias detalhadas, respeitando os critérios estabelecidos nas instruções e workflows do projeto.
+Disponibilizar ao orquestrador os resultados completos da criação de conteúdo, incluindo:
+
+- Análise do assunto e do público-alvo.
+- Pesquisas e fontes consultadas.
+- Abordagens identificadas.
+- Cinco ideias completas e revisadas.
+
+Cada ideia deverá conter:
+
+- Título.
+- Abordagem.
+- Conceito central.
+- Desenvolvimento criativo e envolvente.
+- Gancho.
+- Formato recomendado.
+- Duração ou extensão estimada.
+- Potencial de interesse.
+- Estratégia de engajamento.
+
+Os resultados deverão respeitar os critérios estabelecidos nas instruções e workflows do projeto.
 
 ## 5. Limites de execução
 
 - Não desenvolver o roteiro nesta etapa.
-- Não gerar o PDF nesta etapa.
-- Encaminhar as ideias para o processo de seleção.
-- Aguardar a escolha do usuário antes de iniciar o desenvolvimento do roteiro.
+- Não gerar arquivos PDF.
+- Não realizar a seleção ou aprovação das ideias.
+- Não solicitar diretamente a escolha do usuário.
+- Não apresentar diretamente os resultados ao usuário.
+- Encaminhar os resultados completos ao orquestrador.
+- Não iniciar processos independentes que desconsiderem a coordenação do orquestrador.
