@@ -45,6 +45,9 @@ O agente deverá recomendar a duração e a extensão mais adequadas para cada c
 - Formato de publicação.
 - Necessidade de desenvolvimento da narrativa.
 - Interesse e retenção do público.
+- Quando uma ideia apresentar mais de um formato de publicação, recomendar uma duração ou extensão específica para cada formato.
+- Estimar o tempo de narração ou leitura considerando a quantidade de palavras, a complexidade do conteúdo e o ritmo adequado ao público-alvo.
+- Preservar a duração ou extensão aprovada durante alterações editoriais, justificando ao usuário qualquer mudança indispensável nessa estimativa.
 
 Não deverá estabelecer durações fixas para todos os conteúdos.
 
