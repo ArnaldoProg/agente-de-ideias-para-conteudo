@@ -100,6 +100,9 @@ O agente deverá corrigir os problemas identificados antes de entregar o resulta
 - Priorizar a confiabilidade das informações.
 - Não incluir informações factuais que não possam ser verificadas.
 - Não sacrificar a precisão para tornar uma ideia mais interessante.
+- Preservar a precisão técnica e científica ao simplificar conceitos para públicos não especializados.
+- Diferenciar corretamente conceitos, grandezas e termos técnicos que possam ser confundidos.
+- Verificar se as afirmações, comparações e analogias correspondem ao contexto das fontes consultadas.
 
 ## 8. Pesquisa automática
 
