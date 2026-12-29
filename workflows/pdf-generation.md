@@ -101,7 +101,10 @@ O workflow não deverá entregar diretamente o PDF ao usuário nem considerar a 
 
 ## 7. Solicitações de alterações
 
-Caso o usuário solicite alterações após receber o PDF, o orquestrador deverá identificar a natureza da solicitação e encaminhá-la para o workflow correspondente.
+- Caso o usuário solicite alterações após receber o PDF, o orquestrador deverá identificar a natureza da solicitação e encaminhá-la para o workflow correspondente.
+- Preservar os textos, datas, informações gerais e elementos visuais que não estejam relacionados à alteração solicitada.
+- Aplicar a alteração a todos os elementos abrangidos pela solicitação.
+- Comparar a nova versão com a anterior para identificar modificações não solicitadas, excetuando as atualizações necessárias de versionamento.
 
 ### Alterações no conteúdo do roteiro
 
