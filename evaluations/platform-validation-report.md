@@ -125,4 +125,47 @@ e versionamento dos documentos PDF.
 A precisão factual e o equilíbrio entre impacto narrativo e
 confiabilidade permanecem como pontos de aprimoramento.
 
+## Terceira rodada de validação
+
+**Data:** 29 de dezembro de 2026.
+
+### Objetivo
+
+Verificar os ajustes relacionados à precisão factual,
+à preservação do grau de certeza das informações
+e à validação dos links das referências.
+
+### OpenCode
+
+**Resultado:** aprovado com ressalva.
+
+- Melhoria na precisão das afirmações científicas.
+- Preservação do caráter hipotético das informações.
+- Recuperação bem-sucedida após falha inicial de pesquisa.
+- Todos os links apresentados foram verificados e confirmados.
+- Pequena imprecisão na explicação de um conceito científico.
+
+### Google Antigravity
+
+**Resultado:** aprovado com ressalvas.
+
+- Melhoria na precisão dos ganchos.
+- Diferenciação adequada entre fatos e hipóteses.
+- Todos os cinco links apresentados foram verificados e confirmados.
+- Pequena imprecisão terminológica.
+- Ausência dos títulos e links de duas referências complementares.
+
+### Conclusão
+
+Os ajustes realizados apresentaram resultados positivos
+nas duas plataformas.
+
+As ressalvas restantes são pontuais e não comprometem
+o funcionamento geral do agente.
+
+Recomenda-se prosseguir com a utilização prática do projeto,
+registrando eventuais falhas recorrentes para melhorias futuras.
+
+A validação no Claude Code permanece pendente.
+
 A validação no Claude Code permanece pendente.
