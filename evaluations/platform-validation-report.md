@@ -93,3 +93,36 @@ Os resultados deste relatório não representam a execução integral dos 112 ca
 - Reavaliar os comportamentos afetados após futuras modificações.
 - Realizar a validação no Claude Code quando houver acesso disponível.
 - Ampliar progressivamente a cobertura dos casos de teste documentados.
+
+## Segunda rodada de validação
+
+**Data:** 29 de dezembro de 2026.
+
+### OpenCode
+
+**Resultado:** aprovado com ressalvas.
+
+- Apresentação inicial sem priorizar o nome funcional do agente.
+- Afirmações científicas excessivamente categóricas.
+- Manutenção da imprecisão científica durante a reformulação do gancho.
+
+### Google Antigravity
+
+**Resultado:** aprovado com ressalvas.
+
+- Imprecisão na apresentação de dados científicos.
+- Expressões potencialmente enganosas nos ganchos.
+- Endereço incorreto de uma referência, corrigido posteriormente.
+- Inconsistência no registro de preservação do gancho.
+- Substituição desnecessária de uma orientação durante a revisão editorial.
+
+### Conclusão
+
+As duas plataformas executaram satisfatoriamente o fluxo principal
+de criação de conteúdo, incluindo a geração, revisão, alteração
+e versionamento dos documentos PDF.
+
+A precisão factual e o equilíbrio entre impacto narrativo e
+confiabilidade permanecem como pontos de aprimoramento.
+
+A validação no Claude Code permanece pendente.
