@@ -106,6 +106,7 @@ O agente deverá corrigir os problemas identificados antes de entregar o resulta
 - Preservar a precisão técnica e científica ao simplificar conceitos para públicos não especializados.
 - Diferenciar corretamente conceitos, grandezas e termos técnicos que possam ser confundidos.
 - Verificar se as afirmações, comparações e analogias correspondem ao contexto das fontes consultadas.
+- Preservar o grau de certeza das informações fornecidas pelas fontes, inclusive em títulos, ganchos e analogias. Não transformar possibilidades, hipóteses, estimativas ou resultados condicionais em afirmações absolutas para aumentar o impacto narrativo.
 
 ## 8. Pesquisa automática
 
