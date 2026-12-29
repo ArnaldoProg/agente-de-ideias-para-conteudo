@@ -132,6 +132,7 @@ Sempre que realizar pesquisas, o agente deverá apresentar as fontes utilizadas,
 - **Nome da fonte:** identificação do site, instituição ou publicação.
 - **Título:** nome do artigo ou material consultado.
 - **Link:** endereço para acessar diretamente o conteúdo.
+- Verificar se cada link permite acessar o material citado e corresponde efetivamente ao título e à fonte apresentados. Não considerar um link válido apenas por estar formatado corretamente ou ser clicável.
 
 As referências deverão acompanhar a apresentação das ideias e ser incluídas no PDF do roteiro quando forem utilizadas na sua elaboração.
 
