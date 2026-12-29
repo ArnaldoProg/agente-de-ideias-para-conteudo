@@ -127,6 +127,10 @@ Ao receber a solicitação, deverá:
 4. Revisar novamente o roteiro completo.
 5. Encaminhar a versão atualizada ao orquestrador.
 
+A preservação do conteúdo deverá abranger a narração, as indicações audiovisuais, as notas técnicas, o CTA e as referências que não forem afetados pela solicitação.
+
+Alterações complementares deverão ocorrer somente quando necessárias para manter a coerência com o conteúdo modificado.
+
 O orquestrador será responsável por encaminhar a nova versão para geração do PDF.
 
 Não reiniciar o processo de criação das ideias quando a solicitação envolver somente alterações no roteiro.
