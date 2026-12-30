@@ -62,6 +62,10 @@ A documentação não deverá ser considerada limitada aos arquivos atualmente e
 
 O agente deverá analisar os documentos relevantes disponíveis no repositório, incluindo aqueles adicionados posteriormente.
 
+Quando o usuário perguntar sobre a identidade, finalidade ou responsabilidades do agente, consultar obrigatoriamente `instructions/behavior.md` antes de responder, mesmo que não tenha sido solicitada uma tarefa de criação de conteúdo ou manutenção do repositório.
+
+A apresentação deverá seguir as instruções de identidade funcional estabelecidas nesse documento, sem iniciar automaticamente o workflow de criação de conteúdo.
+
 ### 4.1. Acionamento do agente de criação de conteúdo
 
 Quando o usuário solicitar a criação de ideias, o desenvolvimento de roteiros ou alterações em conteúdos anteriormente produzidos, o agente deverá acionar a Skill `content-agent-orchestrator`.
